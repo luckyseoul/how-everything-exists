@@ -24,7 +24,7 @@ STEPS = [
  (12, "First cell", "By 10.3 billion years (3.5 billion years ago)", X, "Chemistry gets a wall around it and starts to live. The oldest undisputed fossils are 3.5 billion years old, and genes point to 4.2 billion. How the first cell formed is unknown.", "80 billion", "in the simplest cell grown in a lab", "A simple cell with a wall, a loop of genes and protein makers inside"),
 ]
 SHORT = {1: 'First instant', 2: 'By a trillionth of a second', 3: '20 millionths of a second', 4: '3 to 20 minutes', 5: 'By 380,000 years', 6: '100 to 200 million years', 7: 'Seen by 300 million years', 8: 'When dead stars collide', 9: '9.2 billion years', 10: 'Already in asteroids', 11: 'Date unknown', 12: 'By 10.3 billion years'}
-ZERO = ("Nothing and everything", "Before step 1", "Every part is already here, but nothing is apart from anything else. There’s no space between the dots. They’re only a way to draw it.")
+ZERO = ("Nothing and everything", "From outside", "Every part is here, but nothing is apart from anything else. There’s no space between the dots. They’re only a way to draw it.")
 
 
 def badge(n, how, d=44, fs=26):
@@ -150,7 +150,7 @@ def sheet_board():
 <section style="border-top: 2px solid {INK}; padding-top: 9px; display: flex; align-items: center; gap: 18px">
 <svg viewBox="0 0 420 48" width="420" height="48" role="img" aria-label="A perfectly even grid of all three parts" style="display: block; flex: none">{art.s0(420, 48, 12)}</svg>
 <div style="display: flex; flex-direction: column; gap: 3px"><div style="display: flex; align-items: center; gap: 7px">{badge("0", X, 27, 16)}<h2 style="margin: 0; font-family: {HEAD}; font-weight: 700; font-size: 20px; line-height: 1">{ZERO[0]}</h2></div>
-<p style="margin: 0; font-family: {HEAD}; font-weight: 600; font-size: 16px; line-height: 1.2; color: {GREY}">Before step 1. Nothing is apart from anything else.</p></div>
+<p style="margin: 0; font-family: {HEAD}; font-weight: 600; font-size: 16px; line-height: 1.2; color: {GREY}">From outside, nothing is apart from anything else.</p></div>
 </section>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 38px">
 {cells}</div>

@@ -16,6 +16,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Moreva and co-authors, 2013](https://arxiv.org/abs/1310.4691): a photon pair that stays static from outside and changes inside.
 - [Godet, 2026](https://arxiv.org/abs/2605.05317): if space wraps around like a doughnut, a start with no edge favors a large universe.
 - [Vilenkin, 1984](https://inspirehep.net/literature/207363): an early worked example of a universe tunneling out of nothing.
+- [Wheeler, 1977](https://link.springer.com/doi/10.1007/978-94-010-1141-9_1): a universe that gives rise to its own observers, who make it real. He meant living ones. Here a witness is anything that gets hit.
 
 **Cuts against**
 

@@ -75,7 +75,7 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 ### 5. Why there are rules
 
 - **Have:** [Müller](https://arxiv.org/abs/1712.01826) starts from a witness alone and finds a world with simple laws. It still takes one rule to get going, about how a witness should bet on what comes next.
-- **Missing:** why the undivided state follows quantum rules, or any rules.
+- **Missing:** why the undivided state follows quantum rules, or any rules. This is all that's left of the first mover: a reason it can come apart at all. A mover that acted first is out, because acting on something takes separation and time.
 - **Would settle it:** no known test.
 - **Next:** leave it until there is a new idea.
 

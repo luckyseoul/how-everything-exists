@@ -10,7 +10,7 @@ A speculative framework that runs from nothing to first life in one chain. It ke
 
 ## The short version
 
-1. Everything starts as one undivided thing. From outside it has a single possible state, and from inside it holds every possibility.
+1. Everything adds up to one undivided thing. From outside it has a single possible state, and from inside it holds every possibility.
 2. A region lets go. The parting makes the forces: light breaks loose and pulls, and dark energy stays put and pushes.
 3. Dark energy is the receipt, the part that never separated.
 4. Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell.

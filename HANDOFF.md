@@ -2,6 +2,16 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 23, 2026, later that evening: no "before"
+
+**What was learned.** Nick said the start still needs a first mover. It can't have one that came first, because moving something takes separation and time, and those are the things being started. By his own witness rule, a nothing that never came apart never existed. So nothing isn't what came before. It's what the whole looks like from outside. Nick agreed.
+
+**What changed.** The first section of `framework.md` is now called Outside, with two new paragraphs and a note that our own universe can still have had a before. The first mover is under "Considered and left out", and what's left of it is in gap 5. The graphic's first panel says "From outside". `papers.md` credits John Wheeler, who had a cousin of the idea in 1977. The live document and the graphic match.
+
+**Keep in mind.** "Before" is fine for our own universe and wrong for the whole.
+
+**Next.** Still job 1.
+
 ## December 23, 2026, evening: empty space
 
 **What set it off.** Nick sent a screenshot of three 2026 results on empty space: X-rays from a magnetar, jitter photographed in cold atoms, and matched pairs of particles at Brookhaven.

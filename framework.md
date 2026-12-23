@@ -4,9 +4,9 @@ Nicholas Perry · Dec 23, 2026
 
 ## Summary
 
-Everything starts as one undivided thing. From outside it has only one possible state, so there is nothing to say about it. To a witness inside, that same state holds every possibility at once.
+Everything adds up to one undivided thing. From outside it has only one possible state, so there is nothing to say about it. To a witness inside, that same state holds every possibility at once.
 
-Then a region lets go, and the parting itself makes the forces. What breaks loose is light, whose gravity pulls. What stays put is dark energy, whose gravity pushes, and it is still here as the receipt.
+Inside, a region lets go, and the parting itself makes the forces. What breaks loose is light, whose gravity pulls. What stays put is dark energy, whose gravity pushes, and it is still here as the receipt.
 
 Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell. Black holes take some of it partway back. In this picture ours is one universe among many, and the whole is far older than our 13.8 billion years.
 
@@ -35,9 +35,11 @@ Every step uses what the earlier steps made, and the count of pieces climbs from
 
 ![Thirteen panels: nothing and everything, the first ripple, quarks and electrons, protons and neutrons, helium nuclei, first atoms, first stars, carbon to iron, gold and uranium, Sun and Earth, one letter of RNA, a chain that copies itself, and the first cell](figures/from-a-ripple-to-a-cell.png)
 
-## Before: nothing and everything
+## Outside: nothing and everything
 
-**Speculative.** Spacetime is separation: here apart from there, now apart from later. Before it, nothing was apart from anything else. Every building block was already there, but with no way to tell one from another.
+**Speculative.** Spacetime is separation: here apart from there, now apart from later. Take it away, and nothing is apart from anything else. Every building block is there, but with no way to tell one from another.
+
+That isn’t a time before the universe. Before and after are already a separation, so there was never an earlier moment when nothing sat waiting to be set off. It’s how the whole looks from outside, where there’s nobody to look.
 
 Three recent calculations say what that would mean. They use simplified models of gravity, so they are support on paper and not evidence:
 
@@ -45,18 +47,22 @@ Three recent calculations say what that would mean. They use simplified models o
 - **From inside, it is everything.** [Add a witness](https://arxiv.org/abs/2505.14771), and the same starting state becomes an even mix of every possible state.
 - **Nothing has to push it.** [The odds of getting from nothing to any closed universe](https://arxiv.org/abs/2602.02682) come out at almost exactly 1.
 
-So the first step needs no trigger. The whole never changes from outside, and being split is how it looks from inside. [An experiment with two entangled photons](https://arxiv.org/abs/1310.4691) shows the same thing in miniature: the pair as a whole stayed static, while one photon served as a clock and the other one changed.
+So there is no first step to trigger. The whole never changes from outside, and being split is how it looks from inside. [An experiment with two entangled photons](https://arxiv.org/abs/1310.4691) shows the same thing in miniature: the pair as a whole stayed static, while one photon served as a clock and the other one changed.
 
-There were no forces yet, so nothing was being held still, balanced or pushed. Not even a rule kept it empty, because a rule would already be something. That sets what could come out of it:
+The witness rule says the same. If existence needs a witness, a nothing that never came apart has none, so it never existed on its own. The only start that can exist is one already coming apart, because each side witnesses the other. [John Wheeler](https://link.springer.com/doi/10.1007/978-94-010-1141-9_1) had a cousin of this idea in 1977: a universe that grows its own observers, who make it real.
 
-- **It has to add up to nothing.** Any leftover would need its own cause. Equal and opposite isn’t a law that came later. It’s the only way out.
-- **It takes two sides.** One thing alone isn’t different from anything. Each side of a difference is the other’s witness.
+From outside there are no forces, so nothing is held still, balanced or pushed. Not even a rule keeps it empty, because a rule would already be something. That sets what the inside can look like:
+
+- **It has to add up to nothing.** Any leftover would need its own cause. Equal and opposite isn’t a law that came later. It’s the only way it can be.
+- **It takes two sides.** One thing alone isn’t different from anything.
+
+Our own universe can still have had a before. If it went off inside an older sky, that sky already had time in it. It’s the whole that has none.
 
 Not everyone accepts the single state. [A rival calculation](https://arxiv.org/abs/2509.14327) gives a large closed universe many states of its own.
 
 ## The separation: push, pull and the first ripples
 
-**Speculative.** A region of it lets go. Stuck energy doesn’t seem able to stay stuck, and three lines of work point that way:
+**Speculative.** Inside it, a region lets go. Stuck energy doesn’t seem able to stay stuck, and three lines of work point that way:
 
 - **It can’t last.** [One proposed rule of quantum gravity](https://arxiv.org/abs/1909.11063) forbids long-lived stuck states and allows only short ones.
 - **It wears out.** [Quantum effects](https://arxiv.org/abs/1701.08776) give every stuck state a finite life.
@@ -294,7 +300,7 @@ Four links have a worked-out answer that is waiting for a test:
 
 Four holes have no answer yet:
 
-1. **Why there are rules.** The undivided state already follows quantum rules. The nearest try [starts from a witness alone](https://arxiv.org/abs/1712.01826) and finds simple laws appearing around it.
+1. **Why there are rules.** The undivided state already follows quantum rules, and they are what lets it come apart. If there is a first mover, that’s where it lives. The nearest try [starts from a witness alone](https://arxiv.org/abs/1712.01826) and finds simple laws appearing around it.
 2. **Why the receipt is so small.** Leaving field jitter out of the count would remove the worst of the mismatch, but nobody can say why what’s left is the size it is. Survivor bias misses by about 500. [One idea treats it as the remainder of a near-perfect cancellation](https://arxiv.org/abs/astro-ph/0209274) and gets the size about right, but it [has trouble with the oldest light](https://arxiv.org/abs/2307.13743).
 3. **How chemistry became life.** Many of the joints have been shown in a lab, one at a time, but never the whole run.
 4. **What is inside a black hole.** Light goes in, but none comes back to say.
@@ -316,6 +322,7 @@ Chance alone produces a 2 sigma lean about once in 22 tries, and 3 sigma about o
 
 ## Considered and left out
 
+- **A first mover that came first.** To move something, it would have to be apart from it and come before it, and that’s already a separation.
 - **A balance of push and pull before the start.** The forces didn’t exist until they parted, so there was nothing to balance.
 - **A mirror universe running backward in time.** Gravity run backward still clumps, so it wouldn’t be the opposite of ours.
 - **A cycle.** Nothing gathers the whole back together.

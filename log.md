@@ -13,7 +13,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | Idea | From | When | Where it stands |
 | --- | --- | --- | --- |
 | Existence needs a witness, meaning anything that gets hit and keeps a record. No mind needed | Nick | November | Kept. The first ripples were their own witnesses |
-| Before the start was a "nothing" made of the most basic building blocks, perfectly still and perfectly spread out | Nick | November, sharpened Dec 21 | Kept as one undivided state. Fields can do this, particles can't |
+| Before the start was a "nothing" made of the most basic building blocks, perfectly still and perfectly spread out | Nick | November, sharpened Dec 21 | Kept as one undivided state. Fields can do this, particles can't. Changed Dec 23: it is how the whole looks from outside, and it never came first |
 | It is nothing and everything at once | Nick | Dec 22 | Kept, and it became the starting point. Papers from 2025 and 2026 say much the same in their own terms |
 | Spacetime is separation, and its opposite is no separation | Claude, from the line above | Dec 22 | Kept |
 | Real light always falls short of its limit, and the difference is spacetime, by too little to measure | Nick | by Dec 19 | Kept for the part that gravity causes, which has been measured. The rest is matter in the way, plus a sliver from empty space itself that so far exists only on paper |
@@ -30,6 +30,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | Science needs something measurable and repeatable | Nick | Dec 22 | Kept, with one change: the measurement has to repeat, not the event |
 | Survivor bias, in layers: our universe, our solar system, our life | Nick | Dec 22 | Kept. It has one good call on record and one bad miss |
 | One push for the burst and dark energy, plus three neutrino partners | Papers, pulled together by Claude | Dec 23 | Kept. This is what cut the guesses down to two |
+| Nothing isn't what came before. It is what the whole adds up to from outside, because a nothing with no witness never existed | Nick's witness rule, followed through by Claude after Nick asked for a first mover. Nick agreed: "I'm still thinking linear" | Dec 23 | Kept as a guess. John Wheeler had a cousin of it in 1977 |
 | Empty space's own jitter doesn't push, because there is nothing for it to be apart from | Nick's rule that forces come from separation, turned on the jitter by Claude. Volovik (2006) and Maggiore (2010) argued much the same | Dec 23 | Kept as a guess. It accounts for the 10¹²⁴, but not for the size of what's left |
 | A push that only fades, in an open bubble, fits the data | Claude's fits, and papers from 2025 | Dec 23 | Kept. It took away the main evidence against the receipt |
 
@@ -45,6 +46,7 @@ Don't reopen these without new evidence.
 | A warp bubble, or a phase shift that beats light | Nick | by Dec 19 | A bubble needs far more negative energy than anyone can make. A phase can outrun light, but it carries nothing |
 | A freeze: the stillness sets, like supercooled water | Claude | Dec 22, by Nick | Too simple, and it points to a cycle |
 | A twin universe with time running backward | Claude | Dec 22, by Nick | Gravity run backward still clumps, so it isn't the opposite |
+| A first mover that came before everything | Nick | Dec 23, by both | Moving something takes being apart from it and coming first, and both are already a separation. What's left of it is the question of why there are rules |
 | Push and pull in balance before the start | Claude | Dec 22, by Nick | The forces didn't exist until they parted |
 | A cycle | Came up in passing | Dec 22 | Nothing gathers the whole back together |
 | Black holes turn matter back into dark energy | Papers | Dec 23 | It would have closed the loop, but the data reject it at over 10 sigma |
@@ -58,4 +60,4 @@ Don't reopen these without new evidence.
 | Dec 21 | First framework document, and the graphic from the first ripple to the first cell |
 | Dec 22 | Rebuilt around separation and the receipt. Fireworks and survivor bias added |
 | Dec 23 | 272 paper searches, five fits, two unseen parts in place of a guess at every gap. This repo |
-| Dec 23, evening | Three results on empty space that Nick sent. The jitter left out of the receipt, and a fit with the floor left free |
+| Dec 23, evening | Three results on empty space that Nick sent. The jitter left out of the receipt, and a fit with the floor left free. "Before" became "outside" |
