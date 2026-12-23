@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 616" width="440" height="616" role="img" aria-label="Only two parts of the chain are new" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title>Only two parts of the chain are new</title>
+<rect width="440" height="616" rx="6" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3a198"/></marker></defs>
+<text x="220" y="24" font-size="16" font-weight="600" fill="#1d1d1b" text-anchor="middle">Only two parts of the chain are new</text>
+<path d="M220 114V146" fill="none" stroke="#a3a198" stroke-width="1.25"/>
+<path d="M103 146H327" fill="none" stroke="#a3a198" stroke-width="1.25"/>
+<path d="M103 146V172" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M327 146V172" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M103 246V276" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M309 246V276" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M103 350V380" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M250 350V365H160V380" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M198 417H222" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M103 454V484" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M198 521H222" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M416 246V484" fill="none" stroke="#a3a198" stroke-width="1.25" marker-end="url(#a)"/>
+<rect x="100" y="40" width="240" height="74" rx="8" fill="none" stroke="#a3a198" stroke-width="1.25" stroke-dasharray="5 4"/>
+<text x="220.0" y="65" font-size="14" font-weight="600" fill="#1d1d1b" text-anchor="middle">Nothing and everything</text>
+<text x="220.0" y="85" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">One state from outside,</text>
+<text x="220.0" y="102" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">every state from inside</text>
+<text x="230" y="135" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="start">lets go: odds, but no trigger</text>
+<rect x="8" y="172" width="190" height="74" rx="8" fill="none" stroke="#a3a198" stroke-width="1.25"/>
+<text x="103.0" y="197" font-size="14" font-weight="600" fill="#1d1d1b" text-anchor="middle">Light breaks loose</text>
+<text x="103.0" y="217" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">Its gravity pulls</text>
+<text x="103.0" y="234" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">things together</text>
+<rect x="222" y="172" width="210" height="74" rx="8" fill="#e6eefb" stroke="#2a6fd6" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="327.0" y="197" font-size="14" font-weight="600" fill="#1d1d1b" text-anchor="middle">One push that fades</text>
+<text x="327.0" y="217" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">First the burst,</text>
+<text x="327.0" y="234" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">then dark energy</text>
+<rect x="8" y="276" width="190" height="74" rx="8" fill="#e6eefb" stroke="#2a6fd6" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="103.0" y="301" font-size="14" font-weight="600" fill="#1d1d1b" text-anchor="middle">Neutrino partners</text>
+<text x="103.0" y="321" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">Two tip it toward matter,</text>
+<text x="103.0" y="338" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">one may be dark matter</text>
+<rect x="222" y="276" width="174" height="74" rx="8" fill="none" stroke="#1d1d1b" stroke-width="2"/>
+<text x="309.0" y="301" font-size="14" font-weight="600" fill="#1d1d1b" text-anchor="middle">First ripples</text>
+<text x="309.0" y="321" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">The seeds of every</text>
+<text x="309.0" y="338" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">star and galaxy</text>
+<rect x="8" y="380" width="190" height="74" rx="8" fill="none" stroke="#1d1d1b" stroke-width="2"/>
+<text x="103.0" y="405" font-size="14" font-weight="600" fill="#1d1d1b" text-anchor="middle">Atoms and stars</text>
+<text x="103.0" y="425" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">Each step is built</text>
+<text x="103.0" y="442" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">from the last one</text>
+<rect x="222" y="380" width="174" height="74" rx="8" fill="none" stroke="#a3a198" stroke-width="1.25" stroke-dasharray="5 4"/>
+<text x="309.0" y="405" font-size="14" font-weight="600" fill="#1d1d1b" text-anchor="middle">First life</text>
+<text x="309.0" y="425" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">A chain copies itself,</text>
+<text x="309.0" y="442" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">then gets a wall</text>
+<text x="113" y="473" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="start">gravity gathers it</text>
+<rect x="8" y="484" width="190" height="74" rx="8" fill="none" stroke="#1d1d1b" stroke-width="2"/>
+<text x="103.0" y="509" font-size="14" font-weight="600" fill="#1d1d1b" text-anchor="middle">Black holes</text>
+<text x="103.0" y="529" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">Hide what fell in,</text>
+<text x="103.0" y="546" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">then leak faint light</text>
+<rect x="222" y="484" width="210" height="74" rx="8" fill="none" stroke="#a3a198" stroke-width="1.25" stroke-dasharray="5 4"/>
+<text x="327.0" y="509" font-size="14" font-weight="600" fill="#1d1d1b" text-anchor="middle">Thin, even and dark</text>
+<text x="327.0" y="529" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">Space keeps spreading</text>
+<text x="327.0" y="546" font-size="12.5" font-weight="400" fill="#1d1d1b" text-anchor="middle">the leak until it is even</text>
+<rect x="8" y="588" width="24" height="16" rx="8" fill="none" stroke="#1d1d1b" stroke-width="2"/>
+<text x="38" y="600" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="start">Measured</text>
+<rect x="112" y="588" width="24" height="16" rx="8" fill="none" stroke="#a3a198" stroke-width="1.25"/>
+<text x="142" y="600" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="start">Supported</text>
+<rect x="224" y="588" width="24" height="16" rx="8" fill="none" stroke="#a3a198" stroke-width="1.25" stroke-dasharray="5 4"/>
+<text x="254" y="600" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="start">Guess</text>
+<rect x="312" y="588" width="24" height="16" rx="8" fill="#e6eefb" stroke="#2a6fd6" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="342" y="600" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="start">Not seen yet</text>
+</svg>

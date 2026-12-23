@@ -1,0 +1,27 @@
+1. The ledger of a flat universe, per comoving volume (contents + expansion = 0)
+   contents of the visible universe today: 2.66e+71 J
+   size 1.00e-04: contents +1.235300e+00, expansion -1.235300e+00, sum/contents +2.3e-09
+   size 9.17e-04: contents +4.156720e-01, expansion -4.156720e-01, sum/contents +6.3e-08
+   size 1.00e-01: contents +3.169046e-01, expansion -3.169017e-01, sum/contents +9.1e-06
+   size 1.00e+00: contents +1.000000e+00, expansion -9.999713e-01, sum/contents +2.9e-05
+   size 1.50e+00: contents +2.625913e+00, expansion -2.625870e+00, sum/contents +1.6e-05
+   light alone has lost 99.91% of its energy since it was set free
+   dark energy vs gravity: speeding up began at size 0.613; push/pull ratio then 1, today 4.34
+   that was 6.1 billion years ago
+
+2. Counter-fields: 48 matter fields, 12 force fields, N extra fields (dimension zero)
+   N = 35: vacuum push -2, anomaly a +28, anomaly c +8
+   N = 36: vacuum push +0, anomaly a +0, anomaly c +0
+   N = 37: vacuum push +2, anomaly a -28, anomaly c -8
+   families of matter from 1 to 4 (16 fields each, 12 force fields): N that would zero each sum
+   1: vacuum 4.00, a 29.71, c 24.00
+   2: vacuum 20.00, a 32.86, c 30.00
+   3: vacuum 36.00, a 36.00, c 36.00
+   4: vacuum 52.00, a 39.14, c 42.00
+   with a fundamental Higgs (4 ordinary scalars): vacuum 4  a 4  c 4
+
+3. Two futures from one middle: 40 bodies, total energy 0, no spin, gravity only
+   forward  size   1.69   1.99   3.04   4.98   8.52  14.87 | clumpiness  0.46  0.50  0.52  0.58  0.79  1.35
+      energy at the end +1.0e-07 (started at 0; potential then -0.27)
+   backward size   1.69   1.99   3.03   5.00   8.78  16.07 | clumpiness  0.46  0.50  0.55  0.70  1.02  2.28
+      energy at the end +1.2e-08 (started at 0; potential then -0.27)

@@ -1,0 +1,16 @@
+A. Equal and opposite, with no space or time assumed
+   a random whole of 10 two-level parts: information in the whole = -0.0 bits
+   all 511 ways to split it: part and rest hold 1.00 to 4.34 bits, and match to 3e-15
+   so 'the rest, given the part' carries minus the same amount, and the sum is zero every time
+
+B. Time inside a whole that never changes
+   correlation -0.00 bits: seen from outside, overlap with itself later = 1.000000; inside, biggest change = 0.00; obeys the usual law to 2e-16
+   correlation 0.46 bits: seen from outside, overlap with itself later = 1.000000; inside, biggest change = 0.35; obeys the usual law to 2e-15
+   correlation 0.94 bits: seen from outside, overlap with itself later = 1.000000; inside, biggest change = 0.92; obeys the usual law to 4e-15
+   correlation 1.00 bits: seen from outside, overlap with itself later = 1.000000; inside, biggest change = 1.00; obeys the usual law to 5e-15
+
+C. Space out of fields at rest, positions thrown away
+   144 points: 528 of 528 true neighbours picked out by correlation strength alone
+   rebuilt layout vs the real grid: distances agree with correlation 0.9876; typical miss 0.26 of a grid step
+   share of the layout captured by two dimensions: 0.80; next largest direction 0.082 of the first
+   same points with the correlations switched off: strongest link 0.0e+00 -> no neighbours, no map

@@ -1,0 +1,15 @@
+clock:  age at release of light 371306 yr of 1.380e+10 yr = 0.0027% of history
+light travel (conformal time): 2.0% of the total
+space:  every distance 1091 times shorter; today's 46.1 Gly horizon was 42 Mly
+
+hits of light on one always-free electron
+  at 1 second      : 9.8e+16 per second (one every 1.0e-17 s)
+  at 3 minutes     : 1.8e+14 per second (one every 5.6e-15 s)
+  at 380,000 years : 1.1e-02 per second (one every 9.4e+01 s)
+  at today         : 8.2e-12 per second (one every 3869 yr)
+  total, 1 s to 380,000 yr: 5.7e+17;  380,000 yr to today: 1.5e+11
+  share that happened in the first 380,000 years: 99.999974%
+  rate at 1 s over rate today: 1e+28
+
+doublings of size since 1 s: 32, of which 22 before light went free
+a one-second event at that time reaches us stretched over 18 minutes

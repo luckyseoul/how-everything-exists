@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+"""Recomputes every number framework.md calls "calculated for this document", and checks that the text still says it.
+
+A line fails if the recomputed value is off, or if the words in quotes are no longer in framework.md.
+Exits 1 on any failure. Needs numpy and scipy. The fits themselves are in fits/; this reads their saved results.
+"""
+import csv
+import json
+import math
+import os
+import re
+import sys
+
+from scipy import integrate, stats
+from scipy.special import zeta
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TEXT = re.sub(r'\]\(https?://[^)\s]+\)', ']', open(os.path.join(HERE, 'framework.md'), encoding='utf8').read())
+TEXT = re.sub(r'[\[\]*]', '', TEXT)
+bad = 0
+
+
+def head(t):
+    print('\n'+t)
+
+
+def check(name, value, ok, *said):
+    """name: what it is. value: what came out. ok: is it what the text claims. said: the words that must be in the text."""
+    global bad
+    missing = [s for s in said if s not in TEXT]
+    good = bool(ok) and not missing
+    bad += not good
+    print(f"  {'ok  ' if good else 'FAIL'} {name}: {value}" + (f"   not in framework.md: {missing}" if missing else ''))
+
+
+def near(x, y, tol):
+    return abs(x/y-1) <= tol
+
+
+# ---------------------------------------------------------------- constants (SI unless noted) and the standard universe
+c, G, hbar, kB = 299792458.0, 6.6743e-11, 1.054571817e-34, 1.380649e-23
+Msun, yr, Mpc, Gly = 1.98892e30, 3.15576e7, 3.0856775815e22, 9.4607304725808e24
+MP = 2.435e18                                         # reduced Planck mass, GeV
+H0, Om, Or = 67.36e3/Mpc, 0.3153, 9.2e-5              # Planck 2018
+OL = 1-Om-Or
+As = 2.1e-9                                           # strength of the ripples
+
+
+def E(z):
+    return math.sqrt(Om*(1+z)**3+Or*(1+z)**4+OL)
+
+
+def age(z):                                           # years since the start
+    return integrate.quad(lambda x: 1/E(math.exp(x)-1), math.log(1+z), 60, limit=500)[0]/H0/yr
+
+
+def path(a, b):                                       # light's path between two redshifts, in units of c/H0
+    return integrate.quad(lambda u: math.exp(u)/E(math.exp(u)-1), math.log(1+a), math.log(1+b), limit=800)[0]
+
+
+now = age(0)
+head('The clock')
+check('age of the universe', f'{now/1e9:.2f} billion years', near(now, 13.8e9, .005), '13.8 billion years')
+check('Sun and Earth form', f'{now/1e9-4.567:.1f} billion years in', near(now-4.567e9, 9.2e9, .01), '9.2 billion years in', '4.6 billion years ago')
+check('light is set free', f'{age(1090):,.0f} years', 3.6e5 < age(1090) < 3.8e5, 'By 380,000 years')
+check('its temperature then', f'{2.7255*1091:.0f} K', near(2.7255*1091, 3000, .02), 'About 3,000 kelvin')
+check('helium catches its electrons, z = 2000', f'{age(2000):,.0f} years', near(age(2000), 1.3e5, .03), 'at about 130,000 years')
+check('share of history before that light', f'{100*age(1090)/now:.4f}%', f'{100*age(1090)/now:.4f}' == '0.0027', '0.0027% of history')
+check('stretch since then', '1,091 times; 1 second becomes %.0f minutes' % (1091/60), round(1091/60) == 18, '1,091 times shorter', 'stretched to 18 minutes')
+check('first stars, z = 30 to 20', f'{age(30)/1e6:.0f} to {age(20)/1e6:.0f} million years', 9e7 < age(30) < 1.1e8 and 1.6e8 < age(20) < 2.1e8, '100 to 200 million years')
+check('oxygen galaxy, z = 14.18', f'{age(14.18)/1e6:.0f} million years', age(14.18) < 3e8, 'from before 300 million years')
+check('oldest fossils, 3.5 billion years ago', f'{now/1e9-3.5:.1f} billion years in', near(now-3.5e9, 10.3e9, .01), 'within about ten billion years')
+zeq = Om/Or-1
+check('dark matter starts clumping', f'{age(zeq):,.0f} years', near(age(zeq), 5.1e4, .03), 'about 51,000 years')
+T = 156e6/8.617333e-5
+t = 2.42/math.sqrt(30)/0.156**2*1e-6
+check('quarks lock up at 156 MeV', f'{T:.1e} K after {t:.0e} s', near(T, 2e12, .12) and near(t, 2e-5, .15), 'About 2 trillion kelvin', 'About 20 millionths of a second')
+
+head('The burst')
+th = path(1090, 1e12)/path(0, 1090)
+n = 2/(1-math.cos(th))
+check('patches that never touched', f'{n:,.0f}', 9000 < n < 10000, 'nearly 10,000 patches')
+V4 = (1.5*math.pi**2*As*0.033)**0.25*MP
+check('most energy the burst can have had, waves below 0.033', f'{V4:.1e} GeV', f'{V4:.1e}' == '1.4e+16', '1.4 × 10¹⁶ GeV')
+check('compared with a 13.6 TeV collision', f'{V4/13600:.1e} times', near(V4/13600, 1e12, .1), 'roughly a trillion times a collision at the Large Hadron Collider')
+rho_now = 3*(1.4377e-42)**2*MP**2*OL                  # GeV^4; H0 = 1.4377e-42 GeV
+drop = math.log10(V4**4/rho_now)
+check('how far the push has weakened', f'10^{drop:.1f}', round(drop) == 111, 'up to 10¹¹¹ times weaker')
+check('pull of light and push of dark energy, same energy (rho + 3p)', f'{1+3/3:+.0f} and {1-3:+.0f}', 1+3/3 == -(1-3), 'dark energy pushes as hard as light pulls')
+z = (2*OL/Om)**(1/3)-1
+back = integrate.quad(lambda x: 1/((1+x)*E(x)), 0, z)[0]/H0/yr/1e9
+check('the push takes the lead again', f'{back:.1f} billion years ago', near(back, 6, .05), 'took the lead again about 6 billion years ago')
+H = V4**2/math.sqrt(3)/MP
+S0 = 8*math.pi**2*(MP/H)**2
+check('room for disorder at the start', f'{S0:.0e}', 10.9 < math.log10(S0) < 11.5, 'about 10¹¹ units of disorder')
+hor = integrate.quad(lambda x: 1/E(x), -1, 0)[0]*c/H0
+S1 = math.pi*hor**2/(hbar*G/c**3)
+check('room for disorder now', f'{S1:.0e}', 122 <= math.log10(S1) < 122.5, 'room for about 10¹²²')
+N = 4+48-4*12                                         # ordinary scalars, matter fields with neutrino partners, force fields
+cut = MP*math.sqrt(96*math.pi**2/N)                   # cutoff at which field jitter alone gives gravity its strength
+push = abs(4+2*12-2*48)*cut**4/(64*math.pi**2)
+check('field jitter over the push we see', f'10^{math.log10(push/rho_now):.1f}', round(math.log10(push/rho_now)) == 124, 'about 10¹²⁴ times harder')
+
+head('The books')
+V = 4/3*math.pi*(path(0, 1e12)*c/H0)**3
+U = 3*H0**2/(8*math.pi*G)*c**2*V
+check('everything in the part we can see', f'{U:.2e} J', near(U, 2.7e71, .03), '2.7 × 10⁷¹ joules')
+ng = 2*zeta(3)/math.pi**2*(kB*2.7255/(hbar*c))**3
+nb = 0.02237*3*(1e5/Mpc)**2/(8*math.pi*G)/1.6735e-27
+check('photons per proton or neutron', f'{ng/nb/1e9:.2f} billion', near(ng/nb, 1.6e9, .04), 'about 1.6 billion photons', 'About one particle in a billion')
+
+head('Light')
+for name, M, R, say, tol in (("Earth's surface", 5.972e24, 6.371e6, 1.4e-9, .02), ("the Sun's surface", Msun, 6.957e8, 4.2e-6, .02), ('a neutron star, 1.4 Suns, 12 km', 1.4*Msun, 1.2e4, 1/3, .05)):
+    f = 2*G*M/(R*c*c)
+    check('light falls short at '+name, f'{f:.2g}', near(f, say, tol), '1.4 parts in a billion', '4 parts in a million', 'About a third')
+
+
+def klein(x):                                         # how much weaker a hit is at high energy
+    if x < 1e-3:
+        return 1-2*x+5.2*x*x
+    ln = math.log(1+2*x)
+    return .75*((1+x)/x**3*(2*x*(1+x)/(1+2*x)-ln)+ln/(2*x)-(1+3*x)/(1+2*x)**2)
+
+
+T0 = 2.7255*8.617333262e-5                            # eV
+
+
+def hits(z):                                          # per second, on one free electron
+    T = T0*(1+z)
+    k = 1.
+    if T > 50:
+        g = [integrate.quad(lambda y: y*y/math.expm1(y)*w(y), 1e-6, 40, limit=200)[0] for w in (lambda y: klein(y*T/510998.95), lambda y: 1)]
+        k = g[0]/g[1]
+    return 410.7*(1+z)**3*6.6524587e-25*2.99792458e10*k
+
+
+z1 = .86e6/T0                                         # one second after the start
+tot = [integrate.quad(lambda u: hits(math.exp(u)-1)/(H0*E(math.exp(u)-1)), math.log(1+a), math.log(1+b), limit=400)[0] for a, b in ((1090, z1), (0, 1090))]
+check('strikes on an electron at one second', f'{hits(z1):.0e} a second', near(hits(z1), 1e17, .1), 'about 10¹⁷ times a second')
+check('share of strikes before atoms', f'{100*tot[0]/sum(tot):.5f}%', f'{100*tot[0]/sum(tot):.5f}' == '99.99997', '99.99997% of all the strikes')
+
+head('Pieces: quarks and electrons')
+el = {'H': (1, 1), 'He': (2, 4), 'C': (6, 12), 'N': (7, 14), 'O': (8, 16), 'P': (15, 31), 'U': (92, 238)}
+
+
+def pieces(f):
+    return sum(n*(3*el[e][1]+el[e][0]) for e, n in f.items())
+
+
+got = [pieces(f) for f in ({'He': 1}, {'C': 1}, {'U': 1}, {'C': 10, 'H': 14, 'N': 5, 'O': 7, 'P': 1})]
+check('helium, carbon, uranium, one letter of RNA', got, got == [14, 42, 806, 1221])
+letters = ({'C': 10, 'H': 12, 'N': 5, 'O': 6, 'P': 1}, {'C': 9, 'H': 11, 'N': 2, 'O': 8, 'P': 1}, {'C': 10, 'H': 12, 'N': 5, 'O': 7, 'P': 1}, {'C': 9, 'H': 12, 'N': 3, 'O': 7, 'P': 1})
+chain = sum(pieces(f) for f in letters)/4*45
+check('a 45-letter chain', f'{chain:,.0f}', near(chain, 51000, .01), 'about 51,000 quarks and electrons')
+cell = 4/3*math.pi*(200e-7)**3*1.1*6.022e23*3.55
+check('the simplest lab-grown cell', f'{cell:.1e}', near(cell, 8e10, .03), 'about 80 billion', 'roughly 80 billion')
+
+head('Neutrinos')
+d21, d31 = 7.388e-5, 2.509e-3                         # JUNO, arXiv:2609.37895
+total = math.sqrt(d21)+math.sqrt(d31)
+check('all three, if the lightest weighs nothing', f'{total:.4f} eV', f'{total:.3f}' == '0.059', '0.059 electronvolts')
+seesaw = [y*y*246.22**2/2/(math.sqrt(d31)*1e-9) for y in (.04, 1)]
+check('partner weight from the 0.05 eV neutrino, coupling 0.04 to 1', f'{seesaw[0]:.0e} to {seesaw[1]:.0e} GeV', seesaw[0] < 1.2e14 < seesaw[1], 'points to an overlapping range')
+
+head('The fits (fits/results.jsonl, fits/profiles.json, fits/curves.csv)')
+fits = {(r['sn'], r['model']): r for r in map(json.loads, open(os.path.join(HERE, 'fits', 'results.jsonl')))}
+
+
+def sigma(d):                                         # two extra dials
+    return stats.norm.isf(stats.chi2.sf(d, 2)/2)
+
+
+ahead = 0
+for sn, row in (('Pantheon+', 'Pantheon+'), ('Union3', 'Union3'), ('DES-Dovekie', 'Dark Energy Survey, recalibrated'), ('DESY5', 'Dark Energy Survey, original'), ('none', 'None')):
+    base = fits[sn, 'constant flat']['chi2']
+    a, b = (base-fits[sn, m]['chi2'] for m in ('fading curved', 'w0wa flat'))
+    ahead += b > a
+    s = f'{sigma(a):.1f} sigma | {sigma(b):.1f} sigma'
+    check(row, f'{s}   (chi2 better by {a:.2f} and {b:.2f})', fits[sn, 'fading curved']['x'][3] > 0, f'| {row} | {s} |')
+check('sets where the usual formula is ahead', ahead, ahead == 4, 'four of the five fits')
+d = fits['none', 'constant flat']['chi2']-fits['none', 'w0wa flat']['chi2']
+check("same as the DESI paper's own result without supernovae, 8.0", f'{d:.1f}', abs(d-8.0) < .2, 'They match the survey’s own published result')
+check('supernovae in the recalibrated set', fits['DES-Dovekie', 'fading curved']['N'], fits['DES-Dovekie', 'fading curved']['N'] == 1820, '1,820 recalibrated Dark Energy Survey supernovae')
+prof = json.load(open(os.path.join(HERE, 'fits', 'profiles.json')))
+k = prof['Omega_k']
+check('curve of space', f"{k['best']:.4f} +{k['plus']:.4f} -{k['minus']:.4f}", round(k['best'], 4) == .0028 and round(k['plus'], 4) == round(k['minus'], 4) == .0012, '0.0028 ± 0.0012', 'Our fit gives 0.0028')
+curve = [tuple(map(float, r)) for r in list(csv.reader(open(os.path.join(HERE, 'fits', 'curves.csv'))))[1:]]
+fall = 1-1/curve[-1][1]
+check('the push is down over 12 billion years', f'{100*fall:.1f}%', curve[-1][0] == 12 and round(100*fall) == 9, 'down about 9% over the last 12 billion years')
+check('it only ever falls', all(a[1] <= b[1] for a, b in zip(curve, curve[1:])), all(a[1] <= b[1] for a, b in zip(curve, curve[1:])), 'a leftover can only run down')
+top = max(curve, key=lambda r: r[2])[0]
+check('the usual formula peaks', f'{top:.1f} billion years ago', 4 <= top <= 4.5, 'growing until about 4 billion years ago')
+
+head('One dial, two ends')
+lam = prof['lambda']
+r = {}
+for name, v in (('low', lam['best']+lam['plus']), ('best', lam['best']), ('high', lam['best']-lam['minus'])):
+    r[name] = 12*(2/(3*v*v))/63**2                    # alpha = 2/(3 lambda^2), r = 12 alpha/N^2, N = 63
+check('gravitational waves from the fade rate', f"{r['low']:.4f} to {r['high']:.4f}, best {r['best']:.4f}", round(r['low'], 3) == .003 and round(r['high'], 3) == .009, '0.003 to 0.009 of the ripples’ power')
+tilt = [1-2/N for N in (61.5, 66)]                    # restart temperature 1e8 down to 1e2 GeV
+check('tilt of the ripples', f'{tilt[0]:.4f} to {tilt[1]:.4f}', round(tilt[0], 3) == .967 and round(tilt[1], 3) == .970, '0.967 to 0.970')
+
+head('Endings and odds')
+gone = 5120*math.pi*G**2*(1e11*Msun)**3/(hbar*c**4)/yr
+check('a black hole of 100 billion Suns is gone after', f'{gone:.0e} years', 99 < math.log10(gone) < 101, 'roughly 10¹⁰⁰ years')
+check('coupling black holes can have, over what dark energy needs', f'{.48/3:.2f}', .48/3 <= 1/6, 'at most a sixth of the growth it needs')
+odds = [1/(2*stats.norm.sf(s)) for s in (2, 3)]
+check('chance alone gives 2 and 3 sigma once in', f'{odds[0]:.0f} and {odds[1]:.0f} tries', [round(o) for o in odds] == [22, 370], 'once in 22 tries', 'once in 370')
+
+print(f"\n{'all checks passed' if not bad else str(bad)+' FAILED'}")
+sys.exit(bool(bad))

@@ -1,0 +1,273 @@
+source	link	query
+inspire	0 the whole chain at once	abstracts.value:"complete cosmological" and abstracts.value:"inflation" and abstracts.value:"dark energy"
+inspire	0 the whole chain at once	abstracts.value:"inflation" and abstracts.value:"dark energy" and abstracts.value:"baryon asymmetry"
+inspire	0 the whole chain at once	abstracts.value:"inflation" and abstracts.value:"dark energy" and abstracts.value:"leptogenesis"
+inspire	0 the whole chain at once	abstracts.value:"inflation" and abstracts.value:"dark energy" and abstracts.value:"reheating" and abstracts.value:"dark matter"
+inspire	0 the whole chain at once	abstracts.value:"inflation" and abstracts.value:"dark matter" and abstracts.value:"baryon asymmetry" and abstracts.value:"neutrino masses"
+inspire	0 the whole chain at once	abstracts.value:"inflation" and abstracts.value:"dark matter" and abstracts.value:"dark energy" and abstracts.value:"baryogenesis"
+inspire	0 the whole chain at once	abstracts.value:"inflation" and abstracts.value:"dark matter" and abstracts.value:"leptogenesis" and abstracts.value:"neutrino"
+inspire	0 the whole chain at once	abstracts.value:"matter-antimatter asymmetry" and abstracts.value:"dark matter" and abstracts.value:"inflation"
+inspire	0 the whole chain at once	abstracts.value:"no new particles" and abstracts.value:"dark matter"
+inspire	0 the whole chain at once	abstracts.value:"origin of dark matter" and abstracts.value:"origin of matter"
+inspire	0 the whole chain at once	abstracts.value:"origin of the universe"
+inspire	0 the whole chain at once	abstracts.value:"unified description" and abstracts.value:"inflation" and abstracts.value:"dark energy"
+inspire	0 the whole chain at once	abstracts.value:"without new physics" and abstracts.value:"inflation"
+inspire	1 nothing and everything	abstracts.value:"Page-Wootters"
+inspire	1 nothing and everything	abstracts.value:"baby universe" and abstracts.value:"Hilbert space"
+inspire	1 nothing and everything	abstracts.value:"bubble of nothing"
+inspire	1 nothing and everything	abstracts.value:"closed universe" and abstracts.value:"Hilbert space"
+inspire	1 nothing and everything	abstracts.value:"closed universes" and abstracts.value:"observer"
+inspire	1 nothing and everything	abstracts.value:"cobordism conjecture"
+inspire	1 nothing and everything	abstracts.value:"created from nothing"
+inspire	1 nothing and everything	abstracts.value:"creation from nothing"
+inspire	1 nothing and everything	abstracts.value:"creation of the universe"
+inspire	1 nothing and everything	abstracts.value:"emergence of spacetime" and entanglement
+inspire	1 nothing and everything	abstracts.value:"emergence of time" and entanglement
+inspire	1 nothing and everything	abstracts.value:"emergent space" and abstracts.value:"Hilbert space"
+inspire	1 nothing and everything	abstracts.value:"emergent spacetime" and entanglement
+inspire	1 nothing and everything	abstracts.value:"entanglement equilibrium"
+inspire	1 nothing and everything	abstracts.value:"global symmetries in quantum gravity"
+inspire	1 nothing and everything	abstracts.value:"locality" and abstracts.value:"tensor factorization"
+inspire	1 nothing and everything	abstracts.value:"no boundary wavefunction"
+inspire	1 nothing and everything	abstracts.value:"no global symmetries" and abstracts.value:"quantum gravity"
+inspire	1 nothing and everything	abstracts.value:"no-boundary proposal"
+inspire	1 nothing and everything	abstracts.value:"problem of time" and relational
+inspire	1 nothing and everything	abstracts.value:"thermodynamics of spacetime"
+inspire	1 nothing and everything	abstracts.value:"total energy of the universe"
+inspire	1 nothing and everything	abstracts.value:"tunneling from nothing"
+inspire	1 nothing and everything	abstracts.value:"universe from nothing"
+inspire	1 nothing and everything	abstracts.value:"wave function of the universe" and closed
+inspire	1 nothing and everything	abstracts.value:"zero total energy"
+arxiv	1 nothing and everything	abs:"Page-Wootters" AND abs:experiment*
+arxiv	1 nothing and everything	abs:"closed universe" AND abs:observer
+arxiv	1 nothing and everything	abs:"from nothing" AND abs:universe
+arxiv	1 nothing and everything	abs:"one-dimensional Hilbert space"
+arxiv	1 nothing and everything	abs:"spacetime" AND abs:"from entanglement"
+inspire	2 stuck energy lets go	abstracts.value:"beginning of the universe"
+inspire	2 stuck energy lets go	abstracts.value:"de Sitter conjecture"
+inspire	2 stuck energy lets go	abstracts.value:"de Sitter" and abstracts.value:"quantum break"
+inspire	2 stuck energy lets go	abstracts.value:"decay of de Sitter"
+inspire	2 stuck energy lets go	abstracts.value:"decay of the cosmological constant"
+inspire	2 stuck energy lets go	abstracts.value:"initial conditions for inflation"
+inspire	2 stuck energy lets go	abstracts.value:"instability of de Sitter"
+inspire	2 stuck energy lets go	abstracts.value:"past incomplete"
+inspire	2 stuck energy lets go	abstracts.value:"past-incomplete"
+inspire	2 stuck energy lets go	abstracts.value:"trans-Planckian censorship"
+inspire	3 the burst and its ripples	abstracts.value:"BICEP/Keck"
+inspire	3 the burst and its ripples	abstracts.value:"CMB anomalies" and review
+inspire	3 the burst and its ripples	abstracts.value:"Higgs inflation"
+inspire	3 the burst and its ripples	abstracts.value:"Starobinsky inflation" and date > 2024
+inspire	3 the burst and its ripples	abstracts.value:"alternative to inflation"
+inspire	3 the burst and its ripples	abstracts.value:"alternatives to inflation"
+inspire	3 the burst and its ripples	abstracts.value:"homogeneity" and abstracts.value:"gravitational entropy"
+inspire	3 the burst and its ripples	abstracts.value:"horizon problem" and entropy
+inspire	3 the burst and its ripples	abstracts.value:"inflation" and abstracts.value:"observational status"
+inspire	3 the burst and its ripples	abstracts.value:"large-angle" and abstracts.value:"lack of correlation"
+inspire	3 the burst and its ripples	abstracts.value:"large-angle" and suppression and abstracts.value:"cosmic microwave background" and Planck
+inspire	3 the burst and its ripples	abstracts.value:"low quadrupole"
+inspire	3 the burst and its ripples	abstracts.value:"primordial gravitational waves" and abstracts.value:"upper limit" and date > 2024
+inspire	3 the burst and its ripples	abstracts.value:"spectral index" and abstracts.value:"Atacama Cosmology Telescope" and inflation
+arxiv	3 the burst and its ripples	abs:"no inflaton"
+arxiv	3 the burst and its ripples	abs:"spectral index" AND abs:"SPT-3G"
+arxiv	3 the burst and its ripples	abs:"tensor-to-scalar ratio" AND abs:constraint AND abs:"BICEP3"
+arxiv	3 the burst and its ripples	abs:inflation AND abs:"gravitational waves" AND abs:"scalar perturbations" AND abs:"second order" AND abs:"de Sitter"
+arxiv	3 the burst and its ripples	abs:inflation AND abs:"without an inflaton"
+inspire	4 the bubble and the receipt	abstracts.value:"Coleman-De Luccia" and inflation
+inspire	4 the bubble and the receipt	abstracts.value:"DESI" and abstracts.value:"dynamical dark energy"
+inspire	4 the bubble and the receipt	abstracts.value:"DESI" and abstracts.value:"evolving dark energy"
+inspire	4 the bubble and the receipt	abstracts.value:"Dark Energy Survey" and date > 2025
+inspire	4 the bubble and the receipt	abstracts.value:"Hubble-induced" and reheating
+inspire	4 the bubble and the receipt	abstracts.value:"Ricci reheating"
+inspire	4 the bubble and the receipt	abstracts.value:"anthropic" and abstracts.value:"cosmological constant"
+inspire	4 the bubble and the receipt	abstracts.value:"bubble universe" and curvature
+inspire	4 the bubble and the receipt	abstracts.value:"causal set" and abstracts.value:"cosmological constant"
+inspire	4 the bubble and the receipt	abstracts.value:"cosmological constant problem" and review
+inspire	4 the bubble and the receipt	abstracts.value:"cosmological coupling" and abstracts.value:"black holes"
+inspire	4 the bubble and the receipt	abstracts.value:"cosmologically coupled black holes"
+inspire	4 the bubble and the receipt	abstracts.value:"curvature" and quintessence and abstracts.value:"open universe"
+inspire	4 the bubble and the receipt	abstracts.value:"dark energy" and abstracts.value:"black hole interiors"
+inspire	4 the bubble and the receipt	abstracts.value:"everpresent"
+inspire	4 the bubble and the receipt	abstracts.value:"holographic dark energy" and DESI
+inspire	4 the bubble and the receipt	abstracts.value:"inflation and dark energy" and abstracts.value:"single field"
+inspire	4 the bubble and the receipt	abstracts.value:"kination" and Higgs
+inspire	4 the bubble and the receipt	abstracts.value:"low multipoles" and abstracts.value:"open" and inflation
+inspire	4 the bubble and the receipt	abstracts.value:"negative spatial curvature" and date > 2024
+inspire	4 the bubble and the receipt	abstracts.value:"neutrino mass" and DESI
+inspire	4 the bubble and the receipt	abstracts.value:"number of e-folds" and abstracts.value:"landscape" and curvature
+inspire	4 the bubble and the receipt	abstracts.value:"observational consequences of a landscape"
+inspire	4 the bubble and the receipt	abstracts.value:"open inflation"
+inspire	4 the bubble and the receipt	abstracts.value:"open universe" and date > 2024
+inspire	4 the bubble and the receipt	abstracts.value:"phantom crossing" and DESI
+inspire	4 the bubble and the receipt	abstracts.value:"quintessential inflation"
+inspire	4 the bubble and the receipt	abstracts.value:"smallness of the cosmological constant"
+inspire	4 the bubble and the receipt	abstracts.value:"spatial curvature" and DESI
+inspire	4 the bubble and the receipt	abstracts.value:"stiff" and reheating and Higgs and inflation
+inspire	4 the bubble and the receipt	abstracts.value:"swampland" and abstracts.value:"dark energy" and DESI
+inspire	4 the bubble and the receipt	abstracts.value:"unimodular gravity" and abstracts.value:"cosmological constant"
+inspire	4 the bubble and the receipt	abstracts.value:"vacuum energy" and abstracts.value:"black hole" and abstracts.value:"effective field theory" and bound
+inspire	4 the bubble and the receipt	titles.title:"observational consequences of a landscape"
+inspire	4 the bubble and the receipt	titles.title:"quintessential inflation"
+arxiv	4 the bubble and the receipt	abs:"black holes" AND abs:"source of dark energy"
+arxiv	4 the bubble and the receipt	abs:"causal set" AND abs:"dark energy"
+arxiv	4 the bubble and the receipt	abs:"cosmological coupling" AND abs:"black hole"
+arxiv	4 the bubble and the receipt	abs:"cosmologically coupled"
+arxiv	4 the bubble and the receipt	abs:"dark energy" AND abs:"DESI" AND abs:"weakening"
+arxiv	4 the bubble and the receipt	abs:"dark energy" AND abs:"DR3"
+arxiv	4 the bubble and the receipt	abs:"dynamical dark energy" AND abs:evidence
+arxiv	4 the bubble and the receipt	abs:"everpresent"
+arxiv	4 the bubble and the receipt	abs:"matter conversion" AND abs:"dark energy"
+arxiv	4 the bubble and the receipt	abs:"phantom" AND abs:"DESI" AND abs:evidence
+arxiv	4 the bubble and the receipt	abs:"thawing" AND abs:"DESI"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"CP violation" and abstracts.value:"neutrino oscillations" and T2K and date > 2024
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"CPT symmetric universe"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"CPT-symmetric universe"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"KATRIN" and date > 2024
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"LEGEND-200"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"SMASH" and axion
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"Standard Model" and inflation and abstracts.value:"dark matter" and abstracts.value:"baryogenesis" and minimal
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"T2K" and abstracts.value:"NOvA" and joint
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"baryon asymmetry" and inflaton
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"cosmological particle creation" and analogue
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"cosmological particle production" and simulator
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"five problems" and inflation
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"gravitational leptogenesis"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"gravitational leptogenesis" and date > 2020
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"gravitational particle production"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"gravitational production" and inflation
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"gravitational reheating"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"hierarchical right-handed neutrinos"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"leptogenesis" and review
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"leptonic CP violation" and date > 2024
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"lightest neutrino" and massless and leptogenesis
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"neutrino mass ordering" and JUNO and date > 2025
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"neutrino minimal standard model"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"neutrinoless double beta decay" and date > 2024 and result
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"normal ordering" and date > 2025
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"nuMSM"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"particle creation" and abstracts.value:"expanding universe"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"preheating" and abstracts.value:"Standard Model"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"reheating after inflation"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"right-handed neutrino" and abstracts.value:"gravitational production"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"right-handed neutrinos" and abstracts.value:"dark matter" and abstracts.value:"baryon asymmetry"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"right-handed neutrinos" and abstracts.value:"gravitational particle production"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"superheavy" and abstracts.value:"right-handed neutrino" and abstracts.value:"dark matter"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"three right-handed neutrinos" and inflation
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"two right-handed neutrinos"
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"unified" and inflation and abstracts.value:"dark matter" and abstracts.value:"dark energy" and abstracts.value:"baryogenesis"
+inspire	5 the jolt, matter and neutrinos	titles.title:"baryogenesis"
+inspire	5 the jolt, matter and neutrinos	titles.title:"leptogenesis"
+inspire	5 the jolt, matter and neutrinos	titles.title:"reheating" and review
+arxiv	5 the jolt, matter and neutrinos	abs:"baryon asymmetry" AND abs:"gravitational waves" AND abs:chiral
+arxiv	5 the jolt, matter and neutrinos	abs:"cosmological particle" AND abs:condensate
+arxiv	5 the jolt, matter and neutrinos	abs:"expanding universe" AND abs:condensate AND abs:simulat*
+arxiv	5 the jolt, matter and neutrinos	abs:"gravitational reheating"
+arxiv	5 the jolt, matter and neutrinos	abs:"right-handed neutrino" AND abs:"dark matter" AND abs:"massless"
+inspire	6 dark matter	abstracts.value:"Planckian interacting dark matter"
+inspire	6 dark matter	abstracts.value:"WIMP" and abstracts.value:"LUX-ZEPLIN" and result
+inspire	6 dark matter	abstracts.value:"asteroid-mass" and abstracts.value:"primordial black holes"
+inspire	6 dark matter	abstracts.value:"dark matter" and abstracts.value:"gravitational production"
+inspire	6 dark matter	abstracts.value:"dark matter" and review and date > 2024
+inspire	6 dark matter	abstracts.value:"gravitationally produced dark matter"
+inspire	6 dark matter	abstracts.value:"primordial black holes" and abstracts.value:"dark matter" and constraints
+inspire	6 dark matter	abstracts.value:"sterile neutrino dark matter"
+inspire	6 dark matter	abstracts.value:"subsolar" and abstracts.value:"primordial black holes" and date > 2024
+inspire	6 dark matter	abstracts.value:"superheavy dark matter"
+arxiv	6 dark matter	abs:"primordial black holes" AND abs:"all of the dark matter"
+arxiv	6 dark matter	abs:"purely gravitational" AND abs:"dark matter"
+arxiv	6 dark matter	abs:"sub-solar" AND abs:"black hole"
+inspire	7 black holes	abstracts.value:"GW250114"
+inspire	7 black holes	abstracts.value:"Hawking radiation" and analogue and observation
+inspire	7 black holes	abstracts.value:"Page curve" and islands
+inspire	3 the burst and its ripples	abstracts.value:"arrow of time" and abstracts.value:"initial conditions"
+inspire	3 the burst and its ripples	abstracts.value:"arrow of time" and cosmology
+inspire	7 black holes	abstracts.value:"black hole spectroscopy" and abstracts.value:"no-hair" and date > 2024
+inspire	7 black holes	abstracts.value:"black hole" and abstracts.value:"closed universe" and interior
+inspire	7 black holes	abstracts.value:"black hole" and abstracts.value:"white hole" and bounce
+inspire	7 black holes	abstracts.value:"cosmological natural selection"
+inspire	3 the burst and its ripples	abstracts.value:"entropy of the universe"
+inspire	3 the burst and its ripples	abstracts.value:"entropy" and abstracts.value:"observable universe"
+inspire	7 black holes	abstracts.value:"gravastar"
+inspire	7 black holes	abstracts.value:"information paradox" and review
+inspire	7 black holes	abstracts.value:"inside a black hole" and universe
+inspire	3 the burst and its ripples	abstracts.value:"low entropy" and abstracts.value:"initial state" and universe
+inspire	7 black holes	abstracts.value:"new universe" and abstracts.value:"black hole"
+inspire	3 the burst and its ripples	abstracts.value:"past hypothesis"
+inspire	7 black holes	abstracts.value:"regular black holes" and abstracts.value:"de Sitter core"
+arxiv	7 black holes	abs:"GW250114"
+arxiv	3 the burst and its ripples	abs:"arrow of time" AND abs:entanglement
+arxiv	7 black holes	abs:"black hole" AND abs:"baby universe" AND abs:interior
+arxiv	7 black holes	abs:"black hole" AND abs:"vacuum energy" AND abs:interior
+arxiv	3 the burst and its ripples	abs:"past hypothesis"
+inspire	8 other universes and survivor bias	abstracts.value:"Hoyle state" and abstracts.value:"fine-tuning"
+inspire	8 other universes and survivor bias	abstracts.value:"age of the multiverse"
+inspire	8 other universes and survivor bias	abstracts.value:"anthropic" and abstracts.value:"star formation"
+inspire	8 other universes and survivor bias	abstracts.value:"bubble collisions" and abstracts.value:"cosmic microwave background"
+inspire	8 other universes and survivor bias	abstracts.value:"bubble universe"
+inspire	8 other universes and survivor bias	abstracts.value:"eternal inflation" and abstracts.value:"past"
+inspire	8 other universes and survivor bias	abstracts.value:"eternal inflation" and curvature
+inspire	8 other universes and survivor bias	abstracts.value:"eternal inflation" and measure
+inspire	8 other universes and survivor bias	abstracts.value:"fine-tuned" and abstracts.value:"observers" and constants
+inspire	8 other universes and survivor bias	abstracts.value:"fine-tuning" and life and constants
+inspire	8 other universes and survivor bias	abstracts.value:"multiverse" and abstracts.value:"black holes" and bubbles and abstracts.value:"primordial black holes"
+inspire	8 other universes and survivor bias	abstracts.value:"multiverse" and prediction
+inspire	8 other universes and survivor bias	abstracts.value:"multiverse" and test
+inspire	8 other universes and survivor bias	abstracts.value:"string landscape" and abstracts.value:"cosmological constant"
+inspire	8 other universes and survivor bias	abstracts.value:"triple-alpha" and abstracts.value:"fundamental constants"
+inspire	8 other universes and survivor bias	abstracts.value:"youngness paradox"
+arxiv	8 other universes and survivor bias	abs:"bubble collision" AND abs:CMB
+europepmc	9 chemistry and life	"Hadean" AND "origin of life"
+europepmc	9 chemistry and life	"RNA polymerase ribozyme"
+europepmc	9 chemistry and life	"RNA world" AND review AND "origin of life"
+europepmc	9 chemistry and life	"RNA" AND "peptide" AND "coevolution" AND prebiotic
+europepmc	9 chemistry and life	"RNA" AND ice AND "ribozyme" AND eutectic
+europepmc	9 chemistry and life	"asteroid Bennu" AND (nucleobases OR sugars OR phosphate OR "amino acids" OR tryptophan)
+europepmc	9 chemistry and life	"autocatalytic" AND "origin of life" AND networks
+europepmc	9 chemistry and life	"basaltic glass" AND RNA
+europepmc	9 chemistry and life	"chemical evolution" AND "origin of life" AND experiment
+europepmc	9 chemistry and life	"last universal common ancestor" AND (age OR dating OR "billion years")
+europepmc	9 chemistry and life	"minimal cell" AND JCVI
+europepmc	9 chemistry and life	"mirror strand" OR "QT45"
+europepmc	9 chemistry and life	"nonenzymatic RNA replication"
+europepmc	9 chemistry and life	"oldest" AND fossils AND "billion years" AND life
+europepmc	9 chemistry and life	"open-ended evolution" AND RNA AND "origin of life"
+europepmc	9 chemistry and life	"origin of life" AND "hydrothermal" AND experiment AND carbon AND fixation
+europepmc	9 chemistry and life	"origin of life" AND thermodynamics AND "self-replication"
+europepmc	9 chemistry and life	"prebiotic synthesis" AND nucleotides
+europepmc	9 chemistry and life	"prebiotic synthesis" AND ribonucleotides AND "plausible"
+europepmc	9 chemistry and life	"prebiotic" AND "ribozyme" AND ligation AND "phosphorimidazolide"
+europepmc	9 chemistry and life	"self-replicating RNA"
+europepmc	9 chemistry and life	"synthetic cell" AND "self-reproduction"
+europepmc	9 chemistry and life	"template copying" AND RNA AND prebiotic
+europepmc	9 chemistry and life	"wet-dry" AND (RNA OR nucleotides) AND prebiotic
+europepmc	9 chemistry and life	abiogenesis AND (Bayesian OR probability OR rapid)
+europepmc	9 chemistry and life	aminoacylation AND prebiotic AND RNA
+europepmc	9 chemistry and life	borate AND ribose AND prebiotic
+europepmc	9 chemistry and life	protocell AND RNA AND vesicles AND prebiotic
+europepmc	9 chemistry and life	protocells AND "origin of life" AND (growth AND division)
+europepmc	9 chemistry and life	thioester AND prebiotic AND (RNA OR peptide)
+inspire	10 rules, gravity and witnesses	abstracts.value:"Bell inequality" and inflation
+inspire	10 rules, gravity and witnesses	abstracts.value:"decoherence" and abstracts.value:"cosmological perturbations"
+inspire	10 rules, gravity and witnesses	abstracts.value:"decoherence" and abstracts.value:"primordial perturbations"
+inspire	10 rules, gravity and witnesses	abstracts.value:"decoherence" and inflation
+inspire	10 rules, gravity and witnesses	abstracts.value:"gravitational decoherence"
+inspire	10 rules, gravity and witnesses	abstracts.value:"quantum Darwinism"
+inspire	10 rules, gravity and witnesses	abstracts.value:"quantum to classical transition"
+inspire	10 rules, gravity and witnesses	abstracts.value:"quantum-to-classical transition"
+arxiv	10 rules, gravity and witnesses	abs:"derivation of quantum theory" AND abs:axioms
+arxiv	10 rules, gravity and witnesses	abs:"it from bit"
+arxiv	10 rules, gravity and witnesses	abs:"laws of nature" AND abs:universe AND abs:origin
+arxiv	10 rules, gravity and witnesses	abs:"minimal decoherence"
+arxiv	10 rules, gravity and witnesses	abs:"origin of physical laws" OR abs:"origin of the laws of physics" OR abs:"emergence of physical laws"
+arxiv	10 rules, gravity and witnesses	abs:"participatory universe"
+arxiv	10 rules, gravity and witnesses	abs:"quantum theory" AND abs:"from information" AND abs:principles
+arxiv	10 rules, gravity and witnesses	abs:"rather than nothing"
+arxiv	10 rules, gravity and witnesses	abs:"soft gravitons" AND abs:decoherence
+arxiv	10 rules, gravity and witnesses	abs:"spontaneous creation" AND abs:universe
+arxiv	10 rules, gravity and witnesses	abs:decoherence AND abs:"primordial" AND abs:gravitational
+arxiv	10 rules, gravity and witnesses	all:"law without law"
+inspire	11 atoms, stars and planets	abstracts.value:"Hubble tension" and review and date > 2024
+inspire	11 atoms, stars and planets	abstracts.value:"JWST" and abstracts.value:"early galaxies" and cosmology
+inspire	11 atoms, stars and planets	abstracts.value:"Population III" and JWST and candidate
+inspire	11 atoms, stars and planets	abstracts.value:"cosmic microwave background" and abstracts.value:"isotropic" and test and date > 2024
+inspire	11 atoms, stars and planets	abstracts.value:"little red dots" and abstracts.value:"primordial black holes"
+inspire	11 atoms, stars and planets	abstracts.value:"recombination" and abstracts.value:"cosmic neutrino background" and detection

@@ -1,0 +1,70 @@
+
+The clock
+  ok   age of the universe: 13.80 billion years
+  ok   Sun and Earth form: 9.2 billion years in
+  ok   light is set free: 371,306 years
+  ok   its temperature then: 2974 K
+  ok   helium catches its electrons, z = 2000: 131,155 years
+  ok   share of history before that light: 0.0027%
+  ok   stretch since then: 1,091 times; 1 second becomes 18 minutes
+  ok   first stars, z = 30 to 20: 99 to 178 million years
+  ok   oxygen galaxy, z = 14.18: 290 million years
+  ok   oldest fossils, 3.5 billion years ago: 10.3 billion years in
+  ok   dark matter starts clumping: 50,318 years
+  ok   quarks lock up at 156 MeV: 1.8e+12 K after 2e-05 s
+
+The burst
+  ok   patches that never touched: 9,793
+  ok   most energy the burst can have had, waves below 0.033: 1.4e+16 GeV
+  ok   compared with a 13.6 TeV collision: 1.0e+12 times
+  ok   how far the push has weakened: 10^111.2
+  ok   pull of light and push of dark energy, same energy (rho + 3p): +2 and -2
+  ok   the push takes the lead again: 6.1 billion years ago
+  ok   room for disorder at the start: 2e+11
+  ok   room for disorder now: 3e+122
+  ok   field jitter over the push we see: 10^123.9
+
+The books
+  ok   everything in the part we can see: 2.67e+71 J
+  ok   photons per proton or neutron: 1.64 billion
+
+Light
+  ok   light falls short at Earth's surface: 1.4e-09
+  ok   light falls short at the Sun's surface: 4.2e-06
+  ok   light falls short at a neutron star, 1.4 Suns, 12 km: 0.34
+  ok   strikes on an electron at one second: 1e+17 a second
+  ok   share of strikes before atoms: 99.99997%
+
+Pieces: quarks and electrons
+  ok   helium, carbon, uranium, one letter of RNA: [14, 42, 806, 1221]
+  ok   a 45-letter chain: 50,839
+  ok   the simplest lab-grown cell: 7.9e+10
+
+Neutrinos
+  ok   all three, if the lightest weighs nothing: 0.0587 eV
+  ok   partner weight from the 0.05 eV neutrino, coupling 0.04 to 1: 1e+12 to 6e+14 GeV
+
+The fits (fits/results.jsonl, fits/profiles.json, fits/curves.csv)
+  ok   Pantheon+: 2.3 sigma | 2.3 sigma   (chi2 better by 7.70 and 7.61)
+  ok   Union3: 2.6 sigma | 3.3 sigma   (chi2 better by 9.33 and 13.84)
+  ok   Dark Energy Survey, recalibrated: 2.6 sigma | 2.8 sigma   (chi2 better by 9.10 and 10.83)
+  ok   Dark Energy Survey, original: 3.4 sigma | 3.8 sigma   (chi2 better by 14.64 and 18.03)
+  ok   None: 1.6 sigma | 2.4 sigma   (chi2 better by 4.60 and 8.08)
+  ok   sets where the usual formula is ahead: 4
+  ok   same as the DESI paper's own result without supernovae, 8.0: 8.1
+  ok   supernovae in the recalibrated set: 1820
+  ok   curve of space: 0.0028 +0.0012 -0.0012
+  ok   the push is down over 12 billion years: 9.4%
+  ok   it only ever falls: True
+  ok   the usual formula peaks: 4.5 billion years ago
+
+One dial, two ends
+  ok   gravitational waves from the fade rate: 0.0030 to 0.0090, best 0.0045
+  ok   tilt of the ripples: 0.9675 to 0.9697
+
+Endings and odds
+  ok   a black hole of 100 billion Suns is gone after: 2e+100 years
+  ok   coupling black holes can have, over what dark energy needs: 0.16
+  ok   chance alone gives 2 and 3 sigma once in: 22 and 370 tries
+
+all checks passed

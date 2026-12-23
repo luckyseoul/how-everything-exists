@@ -1,0 +1,59 @@
+# Where the ideas came from
+
+A dated record of what was proposed, by whom, and what happened to it. "Nick" is Nicholas Perry. "Claude" is the AI he worked it out with. Dates are 2026.
+
+## Before this framework
+
+**November 21.** Nick's 26-page write-up, [Witnesses, the Pull and the Lock](archive/2026-11-21-witnesses-the-pull-and-the-lock.pdf). An even, connected "nothing" tips over. Building blocks come out in pairs, each piece of matter with a dark-matter receipt. Gravity is the drive back toward the even state, light is the witness, and spacetime is a symptom of something underneath.
+
+**Late November.** A cold review killed it. It came back in pieces, starting with the one part that needed no new physics: a universe without light.
+
+## What was kept
+
+| Idea | From | When | Where it stands |
+| --- | --- | --- | --- |
+| Existence needs a witness, meaning anything that gets hit and keeps a record. No mind needed | Nick | November | Kept. The first ripples were their own witnesses |
+| Before the start was a "nothing" made of the most basic building blocks, perfectly still and perfectly spread out | Nick | November, sharpened Dec 21 | Kept as one undivided state. Fields can do this, particles can't |
+| It is nothing and everything at once | Nick | Dec 22 | Kept, and it became the starting point. Papers from 2025 and 2026 say much the same in their own terms |
+| Spacetime is separation, and its opposite is no separation | Claude, from the line above | Dec 22 | Kept |
+| Real light always falls short of its limit, and the difference is spacetime | Nick | by Dec 19 | Kept for the part that gravity causes, which has been measured. The rest is matter in the way |
+| The beginning and end of existence as a flash of light, with us in the tail | Nick | by Dec 19 | Kept in the edges: the first moment and a black hole's rim are both surfaces of light |
+| Gravity and light are footprints of a first mover, the way a lit room is a footprint of a switch | Nick | Dec 21 | Kept. The parting is the switch. It has odds and no trigger, like a uranium atom |
+| The first 380,000 years were "compressed" from outside and normal from inside | Nick | Dec 21 | Kept, with numbers: 1,091 times shorter, and one second stretched to 18 minutes |
+| Every reaction has an equal and opposite reaction | Nick | Dec 22 | Kept. Whatever comes out has to add up to nothing |
+| The forces came into being by being separated | Nick | Dec 22 | Kept. This is the hinge of the whole thing |
+| The opposite of gravity would repel where gravity clumps | Nick | Dec 22 | Kept. Space already does this, and it is called dark energy |
+| Dark energy is the receipt, the part that never separated | Both | Dec 22 | Kept. In November the receipt was dark matter |
+| There is a limit to how heavy things get, and it means something | Nick | Dec 22 | Kept. Elements, then dead stars, then black holes |
+| Black holes return everything to the nothing | Nick | Dec 22 | Half kept. They gather, but they also leak |
+| Other universes go off like fireworks and may bump. Hundreds or thousands of them, over hundreds of billions of years | Nick | Dec 22 | Kept as a guess. A bump would leave a mark, and none has been seen |
+| Science needs something measurable and repeatable | Nick | Dec 22 | Kept, with one change: the measurement has to repeat, not the event |
+| Survivor bias, in layers: our universe, our solar system, our life | Nick | Dec 22 | Kept. It has one good call on record and one bad miss |
+| One push for the burst and dark energy, plus three neutrino partners | Papers, pulled together by Claude | Dec 23 | Kept. This is what cut the guesses down to two |
+| A push that only fades, in an open bubble, fits the data | Claude's fits, and papers from 2025 | Dec 23 | Kept. It took away the main evidence against the receipt |
+
+## What was dropped, and why
+
+Don't reopen these without new evidence.
+
+| Idea | From | Dropped | Why |
+| --- | --- | --- | --- |
+| The lock: a still point where every pull cancels | Nick | November, by Nick | With no gravity before the universe, there was nothing to lock |
+| Light's own time dilation gave early galaxies extra time | Nick | by Dec 19 | A galaxy's clock runs at the normal rate. We see it in slow motion because space stretches |
+| It's a simulation | Nick | by Dec 19, by Nick | It only moves the question to who built it |
+| A warp bubble, or a phase shift that beats light | Nick | by Dec 19 | A bubble needs far more negative energy than anyone can make. A phase can outrun light, but it carries nothing |
+| A freeze: the stillness sets, like supercooled water | Claude | Dec 22, by Nick | Too simple, and it points to a cycle |
+| A twin universe with time running backward | Claude | Dec 22, by Nick | Gravity run backward still clumps, so it isn't the opposite |
+| Push and pull in balance before the start | Claude | Dec 22, by Nick | The forces didn't exist until they parted |
+| A cycle | Came up in passing | Dec 22 | Nothing gathers the whole back together |
+| Black holes turn matter back into dark energy | Papers | Dec 23 | It would have closed the loop, but the data reject it at over 10 sigma |
+| A burst with no new push at all | Papers | Dec 23 | It needs a billion or more hidden kinds of particle |
+
+## Versions
+
+| Date | What changed |
+| --- | --- |
+| Dec 19 | A universe without light, as its own note and repo |
+| Dec 21 | First framework document, and the graphic from the first ripple to the first cell |
+| Dec 22 | Rebuilt around separation and the receipt. Fireworks and survivor bias added |
+| Dec 23 | 272 paper searches, five fits, two unseen parts in place of a guess at every gap. This repo |

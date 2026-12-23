@@ -1,0 +1,59 @@
+# How everything exists
+
+Nicholas Perry ([ORCID 0009-0006-4412-4445](https://orcid.org/0009-0006-4412-4445)) · Council Bluffs, Iowa · started November 2026
+
+A speculative framework that runs from nothing to first life in one chain. It keeps as much as science can currently back up, and every guess is marked as a guess.
+
+**This is a private working copy and isn't ready to publish.** Four links have an answer on paper that nobody has tested, and four have no answer at all. [gaps.md](gaps.md) is the list to work from.
+
+![The chain from nothing to the end](figures/chain.svg)
+
+## The short version
+
+1. Everything starts as one undivided thing. From outside it has a single possible state, and from inside it holds every possibility.
+2. A region lets go. The parting makes the forces: light breaks loose and pulls, and dark energy stays put and pushes.
+3. Dark energy is the receipt, the part that never separated.
+4. Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell.
+5. Black holes take some of it partway back. Space spreads the rest until it's thin, even and dark.
+6. Ours is one universe among many, and the whole is far older than our 13.8 billion years.
+
+Only two parts of the chain haven't been seen: one push that fades, and three partners for the neutrinos.
+
+## Where to look
+
+| File | What it's for |
+| --- | --- |
+| [framework.md](framework.md) | The whole framework, with a source or a calculation behind each claim |
+| [gaps.md](gaps.md) | What is missing, what would settle it, and what to do next |
+| [papers.md](papers.md) | Papers behind each link: what helps and what cuts against it |
+| [log.md](log.md) | Where each idea came from, and why some were dropped |
+| [HANDOFF.md](HANDOFF.md) | Where things stand today. Start here to pick up the work |
+| [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
+| `check.py` | Recomputes every number the framework calls its own |
+| `fits/` | Dark energy and the curve of space, fitted to public data |
+| `scan/` | The 272 paper searches, the 14,404 papers they found, and a script that finds new ones |
+| `figures/`, `graphic/` | The drawings, and the code that makes them |
+| `workings/` | Earlier calculations, kept as they were run |
+| `archive/` | The November 2026 write-up this grew out of |
+
+The easiest version to read is the [live document](https://claude.ai/artifact/722iy8jHivVK3Vc1Gi2poE). The [graphic](https://claude.ai/artifact/7vVhipaJUU14TndU6jVZz4) shows the steps from the first ripple to the first cell. Both are private.
+
+A related note, on what a universe with no light would do, has [its own repo](https://github.com/luckyseoul/universe-without-light).
+
+## Run it
+
+~~~sh
+pip install -r requirements.txt
+python3 check.py              # a few seconds; exits 1 if any number is off
+
+./fits/get_data.sh            # 285 MB of public distance data
+python3 fits/fit.py           # about a minute on two cores; needs gcc
+python3 fits/profiles.py      # error bars
+python3 figures/draw.py       # redraws the chain and the chart
+
+python3 scan/scan.py --since 2026-12-23    # papers that came out after the last scan
+~~~
+
+## Status
+
+Working draft, prepared with AI assistance. Nobody independent has reviewed it.

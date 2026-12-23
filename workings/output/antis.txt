@@ -1,0 +1,9 @@
+1. Electron + anti-electron: charge -1 +1 = 0, but energy left = 1.022 MeV
+2. A light wave seen by 100,000 random moving witnesses (units c = 1)
+   light           electric minus magnetic, relative: -0.000 to +0.000; magnetic share seen: 0.500 to 0.500
+   a still charge  electric minus magnetic, relative: +0.001 to +1.000; magnetic share seen: 0.000 to 0.499
+   a still magnet  electric minus magnetic, relative: -1.000 to -0.001; magnetic share seen: 0.501 to 1.000
+3. The receipt: photons per surviving proton or neutron
+   photons 411 per cc, protons+neutrons 0.251 per cubic metre -> 1.64 billion to one
+   surplus of quarks over antiquarks when hot: 1.9e-09 of the total, i.e. about 4 extra per billion pairs
+4. Why gravity runs the show although it is weakest: two protons, electric push / gravity pull = 1.2e+36

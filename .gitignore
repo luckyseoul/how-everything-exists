@@ -1,0 +1,6 @@
+__pycache__/
+*.so
+fits/data/
+scan/*.db
+graphic/out/main-phone.png
+graphic/out/.*.html

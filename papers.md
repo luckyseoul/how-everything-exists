@@ -1,0 +1,198 @@
+# Papers behind each link
+
+On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14,404 papers. About 200 abstracts were read, and the dozen papers that carry the most weight were opened in full text. The ones that shaped the chain are listed here by link, with what helps it and what cuts against it.
+
+## 1. Nothing and everything
+
+**Helps**
+
+- [Harlow, Usatyuk and Zhao, 2025](https://arxiv.org/abs/2501.02359): a closed universe has one state, yet anyone inside still sees ordinary quantum physics.
+- [Abdalla and co-authors, 2025](https://arxiv.org/abs/2501.02632): counted from an observer’s point of view, the one state opens into an enormous number.
+- [Blommaert, Kudler-Flam and Urbach, 2025](https://arxiv.org/abs/2505.14771): with an observer added, the starting state is an even mix of everything.
+- [Abdalla and co-authors, 2026](https://arxiv.org/abs/2602.02682): the odds of any closed universe come out at nearly 1, or exactly 1.
+- [Zhao, 2026](https://arxiv.org/abs/2602.05939): one state from outside and many from inside don’t conflict.
+- [Nomura and Ugajin, 2026](https://arxiv.org/abs/2602.13387): ordinary predictions survive because observers see only part of the whole.
+- [Wei, 2025](https://arxiv.org/abs/2506.21489): the single state and the missing time are two separate problems, and an observer helps with both.
+- [Moreva and co-authors, 2013](https://arxiv.org/abs/1310.4691): a photon pair that stays static from outside and changes inside.
+- [Godet, 2026](https://arxiv.org/abs/2605.05317): if space wraps around like a doughnut, a start with no edge favors a large universe.
+- [Vilenkin, 1984](https://inspirehep.net/literature/207363): an early worked example of a universe tunneling out of nothing.
+
+**Cuts against**
+
+- [Liu, 2025](https://arxiv.org/abs/2509.14327): a large closed universe should have many states, not one.
+- [Blommaert and Levine, 2025](https://arxiv.org/abs/2505.24633): without an observer, a start with no edge predicts a small universe, which isn’t what we see.
+- [Feldbrugge, Lehners and Turok, 2017](https://arxiv.org/abs/1705.00192): finds a basic obstacle to any smooth start from nothing.
+- [Carroll, 2018](https://arxiv.org/abs/1802.02231): why anything exists may have no answer at all.
+
+## 2. Stuck energy lets go
+
+**Helps**
+
+- [Bedroya and Vafa, 2019](https://arxiv.org/abs/1909.11063): a proposed rule that forbids long-lived stuck states and allows short ones.
+- [Ooguri and co-authors, 2018](https://arxiv.org/abs/1810.05506): ties a similar ban to the limit on how much a region of space can hold.
+- [Dvali, Gomez and Zell, 2017](https://arxiv.org/abs/1701.08776): quantum effects give every stuck state a finite life.
+- [Kinney, 2026](https://arxiv.org/abs/2604.20809): an expanding universe can’t reach back forever, and neither can a leading cyclic model.
+- [McNamara and Vafa, 2019](https://arxiv.org/abs/1909.10355): argues that in a consistent theory no kind of space is cut off from the rest.
+- [Harlow and Ooguri, 2018](https://arxiv.org/abs/1810.05337): quantum gravity protects no exact count except those tied to a force, so matter is free to win.
+- [Blanco-Pillado, Ramadhan and Shlaer, 2011](https://arxiv.org/abs/1104.5229) and [Cespedes and co-authors, 2023](https://arxiv.org/abs/2307.13614): a universe can appear from nothing.
+
+**Cuts against**
+
+- [Brown and Dahlen, 2011](https://arxiv.org/abs/1111.0301): the route behind the 2011 result above doesn’t create a universe after all.
+
+## 3. The burst and its ripples
+
+**Helps**
+
+- [Burgess and co-authors, 2022](https://arxiv.org/abs/2211.11046): gravity alone lets short ripples keep a record of the long ones.
+- [Balkenhol and co-authors, 2025](https://arxiv.org/abs/2512.10613): burst waves stay below 0.034, and the tilt moves from 0.968 to 0.973 once galaxy distances are added.
+- [Nemtinova and co-authors, 2026](https://arxiv.org/abs/2612.16093): tightens the wave limit to 0.033.
+- [Hawking, 1985](https://inspirehep.net/literature/214363): a beginning with no edge is smooth while small, which gives time its direction.
+- [Egan and Lineweaver, 2009](https://arxiv.org/abs/0909.3983): how much disorder the universe holds now, and the most it can hold.
+
+**Cuts against**
+
+- [Sudarsky, 2009](https://arxiv.org/abs/0906.0315): argues that records alone don’t explain how one outcome gets picked.
+- [Haque and Underwood, 2026](https://arxiv.org/abs/2606.07663): puts tight limits on how the recording can have happened.
+
+**The rival with no new push**
+
+- [Bertacca and co-authors, 2024](https://arxiv.org/abs/2412.14265): the stuck state’s own gravitational waves can make the ripples.
+- [Traforetti and co-authors, 2025](https://arxiv.org/abs/2511.11808): that would tie the size of the ripples to the strength of the burst.
+- [Bertacca and co-authors, 2026](https://arxiv.org/abs/2611.12772): how the stuck state would end and turn into radiation.
+- [Jimenez and co-authors, 2026](https://arxiv.org/abs/2610.20378): matching the tilt takes a billion or more hidden kinds of particle.
+
+## 4. The bubble and the receipt
+
+**Helps**
+
+- [Freivogel and co-authors, 2005](https://arxiv.org/abs/hep-th/0505232): a universe born as a bubble curves open, with about 1 chance in 10 of a curve we could see.
+- [Chudaykin and co-authors, 2026](https://arxiv.org/abs/2607.28445): an open curve at 2.7 sigma, which also eases the misfit in the tilt.
+- [Chen and Zaldarriaga, 2025](https://arxiv.org/abs/2505.00659): an open curve at about 2 sigma.
+- [Turner and co-authors, 2026](https://arxiv.org/abs/2609.22470): a formula-free check that mildly favors open space.
+- [Akrami, Alestas and Nesseris, 2025](https://arxiv.org/abs/2504.04226): a fading push and an open curve, each at about 3 sigma.
+- [Dinda and Maartens, 2025](https://arxiv.org/abs/2504.15190): the growth of dark energy comes from the formula, not the data.
+- [Dark Energy Survey, 2026](https://arxiv.org/abs/2605.27221): a changing push at 3.0 sigma with everything combined.
+- [Popovic and co-authors, 2025](https://arxiv.org/abs/2511.07517): recalibrated supernovae bring that hint from 4.2 sigma down to 3.2.
+- [Gialamas and co-authors, 2025](https://arxiv.org/abs/2506.21542): strong evidence that dark energy is fading now, weaker evidence that it ever grew.
+- [Kallosh and co-authors, 2026](https://arxiv.org/abs/2608.19781): one field for the burst and dark energy, updated to stay within current limits.
+- [Akrami and co-authors, 2017](https://arxiv.org/abs/1712.09693): one dial sets both the burst’s waves and how dark energy behaves late on.
+- [Zhumabek, Denissenya and Linder, 2023](https://arxiv.org/abs/2306.03154): works out that link in full, so finding neither end would rule the model out.
+- [Borys, Masias and Scalisi, 2026](https://arxiv.org/abs/2606.02701): today’s fade rate puts the dial close to 1, where theory likes it.
+- [Pulido-Hernández and Cervantes-Cota, 2026](https://arxiv.org/abs/2603.13208): a curve in space eases the clash over how much neutrinos weigh.
+- [DESI, 2025](https://arxiv.org/abs/2503.14738): the galaxy distances used in our fits.
+
+**Cuts against**
+
+- [Wu, 2026](https://arxiv.org/abs/2604.23492): the open curve disappears in more flexible models.
+- [Kessler and co-authors, 2026](https://arxiv.org/abs/2606.05853): a free-form reading of the data still shows a past hump.
+- [Omori and co-authors, 2026](https://arxiv.org/abs/2608.31136): a sharper map brings both hints down to about 2 sigma.
+- [Jing, Alestas and Kuroyanagi, 2026](https://arxiv.org/abs/2605.00735): the simplest one-push models leave too many gravitational waves.
+- [Li and co-authors, 2026](https://arxiv.org/abs/2601.07361): dark matter and dark energy trading energy fits as well or better.
+- [Zhang, 2026](https://arxiv.org/abs/2612.04947): a review that says a changing dark energy hasn’t been detected yet.
+- [Cai and Wang, 2026](https://arxiv.org/abs/2606.20434): space near us seems to be spreading faster than this picture allows.
+
+## 5. The jolt, matter and neutrinos
+
+**Helps**
+
+- [Parker, 1969](https://inspirehep.net/literature/55157): worked out how an expanding universe creates particles.
+- [Viermann and co-authors, 2022](https://arxiv.org/abs/2202.10399): cold atoms that mimic an expanding universe make pairs of particles.
+- [Kolb and Long, 2023](https://arxiv.org/abs/2312.09042): a review of what the expansion could have made.
+- [Hashiba and Yokoyama, 2019](https://arxiv.org/abs/1905.12423): one push plus three neutrino partners covers the burst, dark energy, dark matter and the matter excess.
+- [Fujikura, Hashiba and Yokoyama, 2022](https://arxiv.org/abs/2210.05214): the same chain, with the Higgs field making the heat.
+- [Opferkuch, Schwaller and Stefanek, 2019](https://arxiv.org/abs/1905.06823) and [Laverda and Rubio, 2023](https://arxiv.org/abs/2307.03774): how a field that feels curved space can heat the universe.
+- [Chowdhury and co-authors, 2026](https://arxiv.org/abs/2605.05304): the jolt can make enough heavy partners to explain the matter excess.
+- [Barman and co-authors, 2022](https://arxiv.org/abs/2210.05716): gravity, with one extra coupling, could make the heat, the dark matter and the excess.
+- [JUNO, 2026](https://arxiv.org/abs/2609.37895): a first hint, at about 2 sigma, of the neutrino ordering this chain needs.
+- [Jin and co-authors, 2026](https://arxiv.org/abs/2610.12208): the same ordering at 3.9 sigma with more data combined.
+- [Qu and co-authors, 2026](https://arxiv.org/abs/2607.24742): caps the neutrinos’ total weight at 0.056 or 0.152, depending on dark energy.
+
+**Cuts against**
+
+- [Machado and Pinheiro, 2026](https://arxiv.org/abs/2611.13629): the ordering hint comes from small preferences that partly disagree.
+
+**Rivals**
+
+- [Ballesteros and co-authors, 2016](https://arxiv.org/abs/1610.01639): the same three partners plus an axion solve five problems at once, but not dark energy.
+- [Berghaus, Drewes and Zell, 2025](https://arxiv.org/abs/2503.18829): known forces could make the heat during the burst. [Mojahed](https://arxiv.org/abs/2611.31600) and [Mukaida and co-authors](https://arxiv.org/abs/2612.07872) found trouble with that in late 2026.
+
+## 6. Dark matter
+
+- [Ema, Nakayama and Tang, 2019](https://arxiv.org/abs/1903.10973): the jolt can make dark matter that feels only gravity.
+- [Boyle, Finn and Turok, 2018](https://arxiv.org/abs/1803.08928): one symmetry would make a heavy third partner stable, with no helper.
+- [Koutroulis and co-authors, 2023](https://arxiv.org/abs/2310.15906): gravity’s own quantum effects could make light partners right after the burst.
+- [LUX-ZEPLIN, 2024](https://arxiv.org/abs/2410.17036): the most sensitive search of its time for heavy particles bumping into xenon found none.
+- [Carr and co-authors, 2026](https://arxiv.org/abs/2601.06024): small black holes could still be all or part of it.
+- [Magaraggia and Cappelluti, 2026](https://arxiv.org/abs/2602.21295) and [Haque, Iocco and Visinelli, 2026](https://arxiv.org/abs/2603.25795): a November 2025 signal may be a black hole lighter than the Sun.
+- [LIGO, Virgo and KAGRA, 2026](https://arxiv.org/abs/2605.05444): earlier data show no such black holes, which limits how much of the dark matter they can be.
+
+## 7. Black holes
+
+- [LIGO, Virgo and KAGRA, 2025](https://arxiv.org/abs/2509.08054): the loudest collision supports the rule that a black hole’s surface only grows.
+- [The same teams, 2025](https://arxiv.org/abs/2509.08099): its ringing matches theory, to within tens of percent.
+- [The same teams, 2026](https://arxiv.org/abs/2607.19293): tests of Einstein’s theory on 168 events.
+- [Steinhauer, 2015](https://arxiv.org/abs/1510.00621) and [Muñoz de Nova and co-authors, 2018](https://arxiv.org/abs/1809.00913): a stand-in made of cold atoms leaks the way black holes should.
+- [Almheiri and co-authors, 2020](https://arxiv.org/abs/2006.06872) and [Raju, 2020](https://arxiv.org/abs/2012.05770): what falls in is still recorded outside.
+
+**Do they feed dark energy?**
+
+- For: [Farrah and co-authors, 2023](https://arxiv.org/abs/2302.07878), [Croker and co-authors, 2024](https://arxiv.org/abs/2405.12282), [Ahlen and co-authors, 2025](https://arxiv.org/abs/2504.20338).
+- Against: [Andrae and El-Badry, 2023](https://arxiv.org/abs/2305.01307), [Lei and co-authors, 2023](https://arxiv.org/abs/2305.03408), [Lei and co-authors, 2025](https://arxiv.org/abs/2506.19589), [Wu, Sun and Li, 2026](https://arxiv.org/abs/2612.06749).
+- Next test: [Croker and co-authors, 2026](https://arxiv.org/abs/2611.24949) propose timing a pulsar that circles a black hole.
+
+## 8. Other universes and survivor bias
+
+**Helps**
+
+- [Weinberg, 1987](https://inspirehep.net/literature/22604) and [Martel, Shapiro and Weinberg, 1997](https://arxiv.org/abs/astro-ph/9701099): survivor bias makes a small, nonzero dark energy a reasonable thing to find.
+- [Ahmed and co-authors, 2002](https://arxiv.org/abs/astro-ph/0209274): dark energy as the small remainder of a near-perfect cancellation.
+- [Kipping, 2025](https://arxiv.org/abs/2504.05993): life likely starts fast on planets like Earth, by about 13 to 1.
+
+**Cuts against**
+
+- [Sorini, Peacock and Lombriser, 2024](https://arxiv.org/abs/2411.07301) and [Barnes and co-authors, 2018](https://arxiv.org/abs/1801.08781): survivor bias alone doesn’t explain how weak dark energy is.
+- [Das, Nasiri and Yazdi, 2023](https://arxiv.org/abs/2307.13743): the cancellation idea fits the oldest light badly.
+- [Feeney and co-authors, 2010](https://arxiv.org/abs/1012.3667): no need for a bump with another universe.
+- [Guth, 2000](https://arxiv.org/abs/astro-ph/0002156): timing every universe by one clock leads to paradoxes.
+
+## 9. Chemistry and life
+
+**Helps**
+
+- [Hirakawa and co-authors, 2026](https://doi.org/10.1038/s41586-026-11329-2): phosphate bonded to carbon chemistry in the Bennu samples, made without life.
+- [Oba and co-authors, 2026](https://doi.org/10.1038/s42004-026-01966-z): how much of each genetic base Bennu holds.
+- [Rout and co-authors, 2025](https://doi.org/10.1038/s41467-025-60359-3): amino acids speed up RNA assembly more than a hundredfold.
+- [Singh and co-authors, 2025](https://doi.org/10.1038/s41586-025-09388-y): amino acids attach to RNA in water.
+- [Attwater and co-authors, 2025](https://doi.org/10.1038/s41557-025-01830-y): RNA copied again and again by another RNA.
+- [Gianni and co-authors, 2026](https://doi.org/10.1126/science.adt2760): a 45-letter RNA that builds itself and its mirror strand, at yields of about 0.2%.
+- [Kent and co-authors, 2026](https://doi.org/10.1073/pnas.2606892123): a copying RNA that also repairs its own mistakes.
+- [Abramov and co-authors, 2026](https://doi.org/10.1038/s41467-026-76978-3): Earth’s surface was ready for RNA by about 4.33 billion years ago.
+- [Higgs, 2026](https://doi.org/10.3390/life16101633): a review of how strong the case for RNA is.
+
+**Cuts against**
+
+- [Kahana, 2026](https://doi.org/10.3390/life16050837): being able to form on early Earth doesn’t show that RNA came first.
+- [Black, 2026](https://doi.org/10.1002/bies.70207): a team of peptides, RNA and membranes may have come before any self-copier.
+
+## 10. Rules, gravity and witnesses
+
+- [Müller, 2017](https://arxiv.org/abs/1712.01826): start from a witness alone, and a world with simple laws appears around it.
+- [Chiribella, D’Ariano and Perinotti, 2012](https://arxiv.org/abs/1209.5533): quantum rules follow from a few plain statements about information.
+- [Alexander and co-authors, 2021](https://arxiv.org/abs/2104.03902): the universe as something that learns its own laws.
+- [Jacobson, 2015](https://arxiv.org/abs/1505.04753): gravity from a balance between parts.
+- [Van Raamsdonk, 2010](https://arxiv.org/abs/1005.3035): space held together by shared quantum links.
+- [Chen and co-authors, 2018](https://arxiv.org/abs/1808.07388) and [Ciampini and co-authors, 2018](https://arxiv.org/abs/1803.01913): lab tests of how records turn a quantum blur into a shared fact.
+- [Bose and co-authors, 2025](https://arxiv.org/abs/2509.01586): the planned test of whether gravity is quantum.
+
+## 11. Atoms, stars and planets
+
+- [Brookhaven National Laboratory](https://www.bnl.gov/newsroom/news.php?a=119023): matter from colliding light.
+- [CERN](https://home.cern/news/news/physics/new-piece-matter-antimatter-puzzle): matter and antimatter decaying differently.
+- [Hau Lab, Harvard](https://groups.seas.harvard.edu/haulab/slow_light_project/ultra_slow_light/ultra_slow_light.htm): slowed and stopped light.
+- [Follin and co-authors, 2015](https://arxiv.org/abs/1503.07863): the mark of the first neutrinos.
+- [Alvey and co-authors, 2020](https://link.springer.com/article/10.1140/epjc/s10052-020-7727-y): the strength of gravity in the first minutes.
+- [European Southern Observatory](https://www.eso.org/public/news/eso2507/): early oxygen.
+- [Simons Foundation](https://www.simonsfoundation.org/2025/04/29/flares-from-magnetized-stars-can-forge-planets-worth-of-gold-other-heavy-elements/): where gold and uranium come from.
+- [Nanowerk](https://www.nanowerk.com/news2/space/newsid=70788.php): the Bennu samples.
+- [Scientific American](https://www.scientificamerican.com/article/life-on-earth-emerged-twice-study/): the oldest fossils and the last shared ancestor.

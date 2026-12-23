@@ -1,0 +1,11 @@
+# Everything except the optional tools below
+numpy>=2.0
+scipy>=1.14
+requests>=2.32
+
+# Only to check the expansion code or rebuild its small table: fits/camb_check.py, workings/head_start.py
+camb>=2.0
+
+# Only to redraw the graphic: graphic/build.py and graphic/shoot.py
+rdkit>=2025.3
+playwright>=1.50

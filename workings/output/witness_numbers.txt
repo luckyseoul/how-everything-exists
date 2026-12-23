@@ -1,0 +1,69 @@
+
+1. Curvature: what an open bubble at the measured value would mean
+------------------------------------------------------------------
+  Omega_k = 0.0026 +- 0.0011: 2.4 sigma, curvature radius 285 Gly, our horizon scale left 3.0 e-folds after inflation began
+  Omega_k = 0.0019 +- 0.0015: 1.3 sigma, curvature radius 333 Gly, our horizon scale left 3.1 e-folds after inflation began
+  Omega_k = 0.0007 +- 0.0019: 0.4 sigma, curvature radius 548 Gly, our horizon scale left 3.6 e-folds after inflation began
+  comoving distance to the CMB shell: 45.2 Gly = 0.16 of that curvature radius
+
+2. When the first light expires (constant Lambda)
+-------------------------------------------------
+  de Sitter horizon radius 17.5 Gly, e-fold time 17.5 Gyr
+  mean CMB photon wavelength 1.95 mm; needs 66.6 e-folds to outgrow the horizon
+  that happens 1.18 trillion years after the bang
+  CMB photons inside the horizon drop below one at 1.20 trillion years
+  leftover horizon temperature 2.2e-30 K
+  horizon entropy (cap on all records) 3.3e+122 nats = 4.8e+122 bits
+  black hole of 1e+10 Msun evaporates in 2e+97 yr
+  black hole of 1e+11 Msun evaporates in 2e+100 yr
+  last second of evaporation: 2.28e+05 kg -> 2.1e+22 J
+
+3. Ideal light versus real light (the trace)
+--------------------------------------------
+  electron-photon plasma at MeV temperatures: trace = -2.5e-06 T^4, i.e. 1.4e-06 of its energy density
+  photons today: 5.4e-05 of the energy budget, zero classical trace
+  trace today from matter + Lambda: 3.06 x critical density; so scalar curvature R = 9.17 H0^2/c^2
+  R = 4.87e-52 m^-2
+
+4. Anomaly-driven inflation: the size problem
+---------------------------------------------
+  N=50: M = 1.41e-05 MP = 3.43e+13 GeV, R^2 coefficient 4.2e+08, n_s = 0.9600, r = 0.0048
+  N=55: M = 1.28e-05 MP = 3.12e+13 GeV, R^2 coefficient 5.1e+08, n_s = 0.9636, r = 0.0040
+  N=60: M = 1.18e-05 MP = 2.86e+13 GeV, R^2 coefficient 6.0e+08, n_s = 0.9667, r = 0.0033
+  Standard Model fields give ~2.3e-04; shortfall ~10^12
+
+5. First light through the gap: scalaron decay
+----------------------------------------------
+  gluons            : 9.0e-04 of the Higgs channel
+  SU(2) bosons      : 6.0e-05 of the Higgs channel
+  hypercharge boson : 2.7e-05 of the Higgs channel
+  massless force carriers together: 9.9e-04, all of it through the trace anomaly
+  reheating temperature ~ 4.9e+09 GeV
+
+6. How much of the witnessing is light
+--------------------------------------
+  a free electron today scatters a CMB photon every 3869 yr
+  relic neutrinos (336/cm^3, massless): every 5e+41 yr -> light is 1e+38 times busier
+  with a neutrino mass of 0.05 eV: light is 2e+36 times busier
+  with a neutrino mass of 0.1 eV: light is 9e+35 times busier
+
+7. The edge: one bounce off a wall moving at Lorentz factor gamma
+-----------------------------------------------------------------
+  gamma = 1e+01: light keeps 2.5e-03 of its energy (1/(4 gamma^2) = 2.5e-03)
+  gamma = 1e+03: light keeps 2.5e-07 of its energy (1/(4 gamma^2) = 2.5e-07)
+  gamma = 1e+06: light keeps 2.5e-13 of its energy (1/(4 gamma^2) = 2.5e-13)
+
+8. The M-theory vacuum: decay to nothing
+----------------------------------------
+  circle of circumference 122.6 l11: Witten exponent pi^2 R^2 M4^2 = 1.4e+18
+  circle of circumference 185.3 l11: Witten exponent pi^2 R^2 M4^2 = 3.2e+18
+  circle of circumference 187 l11: Witten exponent pi^2 R^2 M4^2 = 3.2e+18
+  circle of circumference 196.5 l11: Witten exponent pi^2 R^2 M4^2 = 3.6e+18
+  Hawking-Moss exponent quoted earlier: 5.2e34
+  horizon radius c/H = 1.7e-17 m; proton radius 8.4e-16 m; horizon temperature 1.9 GeV
+
+9. A light ray at the edge (Witten's bubble of nothing, traced)
+---------------------------------------------------------------
+  null condition residual: 0 -> the ray reaches r = R at tau0 and comes back out
+  frequency ratio for an approaching edge 2.2026e+04; double Doppler (1+b)/(1-b) at gamma=74.21: 2.2026e+04
+  a receding edge gives the inverse: 4.54e-05 = 1/(4 gamma^2) = 4.54e-05

@@ -1,0 +1,12 @@
+Induced gravity (one loop, proper-time cutoff L): the fields' fuzz gives, in order,
+  L^4 term: uniform push (cosmological constant); L^2 term: R/(16 pi G) = gravity; log term: R^2, Weyl^2, trace anomaly
+  Standard Model: N_eff = 1; right strength needs cutoff 7.5e+19 GeV = 3e-36 m; the push then comes out ~10^125 too strong
+  with right-handed neutrinos: N_eff = 4; right strength needs cutoff 3.7e+19 GeV = 5e-36 m; the push then comes out ~10^124 too strong
+
+How far light could have travelled by 380,000 years: 1.16 degrees on today's sky
+  so spots more than 2.3 degrees apart never shared a signal; about 9793 separate patches
+
+How hard the switch was flipped: V^(1/4) from the gravitational-wave share r
+  r = 0.034: 1.4e+16 GeV
+  r = 0.004: 8.1e+15 GeV
+  r = 0.001: 5.7e+15 GeV

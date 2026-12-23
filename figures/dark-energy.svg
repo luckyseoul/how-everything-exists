@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 352" width="440" height="352" role="img" aria-label="The data don’t need dark energy to have grown" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title>The data don’t need dark energy to have grown</title>
+<rect width="440" height="352" rx="6" fill="#ffffff"/>
+<text x="8" y="24" font-size="16" font-weight="600" fill="#1d1d1b" text-anchor="start">The data don’t need dark energy to have grown</text>
+<text x="8" y="44" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="start">Strength compared with today, in two fits to the same data</text>
+<line x1="46" x2="424" y1="252.2" y2="252.2" stroke="#e4e2da" stroke-width="1"/>
+<text x="40" y="256.2" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="end">60%</text>
+<line x1="46" x2="424" y1="192.5" y2="192.5" stroke="#e4e2da" stroke-width="1"/>
+<text x="40" y="196.5" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="end">80%</text>
+<line x1="46" x2="424" y1="132.8" y2="132.8" stroke="#a3a198" stroke-width="1.25"/>
+<text x="40" y="136.8" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="end">100%</text>
+<text x="46.0" y="300" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="middle">12</text>
+<text x="140.5" y="300" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="middle">9</text>
+<text x="235.0" y="300" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="middle">6</text>
+<text x="329.5" y="300" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="middle">3</text>
+<text x="424.0" y="300" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="end">now</text>
+<text x="235.0" y="318" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="middle">Billions of years ago</text>
+<polyline points="424.0,132.8 408.2,127.5 392.5,122.7 376.8,118.4 361.0,114.7 345.2,111.7 329.5,109.4 313.8,107.8 298.0,106.9 282.2,106.9 266.5,107.8 250.8,109.5 235.0,112.3 219.2,116.1 203.5,121.1 187.8,127.2 172.0,134.8 156.2,143.8 140.5,154.4 124.8,166.9 109.0,181.4 93.2,198.4 77.5,218.3 61.8,241.6 46.0,269.1" fill="none" stroke="#b3b1a8" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="424.0,132.8 408.2,130.7 392.5,128.7 376.8,126.7 361.0,124.8 345.2,122.9 329.5,121.2 313.8,119.4 298.0,117.8 282.2,116.2 266.5,114.7 250.8,113.2 235.0,111.8 219.2,110.5 203.5,109.3 187.8,108.2 172.0,107.1 156.2,106.2 140.5,105.3 124.8,104.5 109.0,103.8 93.2,103.2 77.5,102.7 61.8,102.2 46.0,101.8" fill="none" stroke="#2a6fd6" stroke-width="3" stroke-linejoin="round"/>
+<text x="108" y="210" font-size="12.5" font-weight="400" fill="#5f5e58" text-anchor="start">Usual formula, in flat space: 2.8 sigma</text>
+<text x="50" y="86" font-size="12.5" font-weight="600" fill="#1d1d1b" text-anchor="start">Push that only fades, in an open bubble: 2.6 sigma</text>
+<text x="8" y="340" font-size="12" font-weight="400" fill="#5f5e58" text-anchor="start">Sigma is how strongly each one beats a push that never changes.</text>
+</svg>

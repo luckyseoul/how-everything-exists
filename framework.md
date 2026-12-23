@@ -1,0 +1,328 @@
+# How everything exists: a speculative framework
+
+Nicholas Perry · Dec 23, 2026
+
+## Summary
+
+Everything starts as one undivided thing. From outside it has only one possible state, so there is nothing to say about it. To a witness inside, that same state holds every possibility at once.
+
+Then a region lets go, and the parting itself makes the forces. What breaks loose is light, whose gravity pulls. What stays put is dark energy, whose gravity pushes, and it is still here as the receipt.
+
+Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell. Black holes take some of it partway back. In this picture ours is one universe among many, and the whole is far older than our 13.8 billion years.
+
+Only two parts of the chain are new, in the sense that nobody has seen them yet:
+
+1. **One push that fades.** It drives the first burst, and what is left of it is dark energy.
+2. **Three partners for the neutrinos.** Two heavy ones tip the scale toward matter, and a much lighter third may be dark matter.
+
+Every step below carries one of three labels:
+
+- **Measured:** seen directly, or made in a lab.
+- **Supported:** fits the evidence, but not seen directly.
+- **Speculative:** a best guess, or still unknown.
+
+Most of the middle, from the first second to the first rocks, is measured. The guesses sit at the edges: how anything began, how chemistry came alive, how it all ends, and what lies outside our own universe.
+
+## The chain in one drawing
+
+![The chain from nothing to the end, with border styles that show the evidence](figures/chain.svg)
+
+The two blue boxes are the new parts. Everything with a solid border has been measured or fits the evidence, and the dashed parts are still guesses.
+
+## The picture: simple parts to first life
+
+Every step uses what the earlier steps made, and the count of pieces climbs from 1 to about 80 billion. A [larger version with notes on each step](https://claude.ai/artifact/7vVhipaJUU14TndU6jVZz4) is easier to read on a phone.
+
+![Thirteen panels: nothing and everything, the first ripple, quarks and electrons, protons and neutrons, helium nuclei, first atoms, first stars, carbon to iron, gold and uranium, Sun and Earth, one letter of RNA, a chain that copies itself, and the first cell](figures/from-a-ripple-to-a-cell.png)
+
+## Before: nothing and everything
+
+**Speculative.** Spacetime is separation: here apart from there, now apart from later. Before it, nothing was apart from anything else. Every building block was already there, but with no way to tell one from another.
+
+Three recent calculations say what that would mean. They use simplified models of gravity, so they are support on paper and not evidence:
+
+- **From outside, it is nothing.** [A closed universe has only one possible state](https://arxiv.org/abs/2501.02359), which leaves nothing to say about it.
+- **From inside, it is everything.** [Add a witness](https://arxiv.org/abs/2505.14771), and the same starting state becomes an even mix of every possible state.
+- **Nothing has to push it.** [The odds of getting from nothing to any closed universe](https://arxiv.org/abs/2602.02682) come out at almost exactly 1.
+
+So the first step needs no trigger. The whole never changes from outside, and being split is how it looks from inside. [An experiment with two entangled photons](https://arxiv.org/abs/1310.4691) shows the same thing in miniature: the pair as a whole stayed static, while one photon served as a clock and the other one changed.
+
+There were no forces yet, so nothing was being held still, balanced or pushed. Not even a rule kept it empty, because a rule would already be something. That sets what could come out of it:
+
+- **It has to add up to nothing.** Any leftover would need its own cause. Equal and opposite isn’t a law that came later. It’s the only way out.
+- **It takes two sides.** One thing alone isn’t different from anything. Each side of a difference is the other’s witness.
+
+Not everyone accepts the single state. [A rival calculation](https://arxiv.org/abs/2509.14327) gives a large closed universe many states of its own.
+
+## The separation: push, pull and the first ripples
+
+**Speculative.** A region of it lets go. Stuck energy doesn’t seem able to stay stuck, and three lines of work point that way:
+
+- **It can’t last.** [One proposed rule of quantum gravity](https://arxiv.org/abs/1909.11063) forbids long-lived stuck states and allows only short ones.
+- **It wears out.** [Quantum effects](https://arxiv.org/abs/1701.08776) give every stuck state a finite life.
+- **It had a start.** [A region that has always been growing](https://arxiv.org/abs/2604.20809) can’t reach back forever.
+
+Letting go has odds but no trigger, the way a uranium atom decays at no particular moment. The parting doesn’t release the forces, it makes them:
+
+- **Light is what breaks loose.** Its gravity pulls. At that heat every particle moves at nearly light speed and pulls the way light does, so all of it counts.
+- **Dark energy is what stays put.** Its gravity pushes. It’s perfectly even, it doesn’t clump or move, and nobody can see it, which is how the undivided state would look.
+
+For the same amount of energy, dark energy pushes as hard as light pulls. They are a true pair, and dark energy is the receipt: the part that never separated, still here.
+
+At first almost all of it was stuck, so the push ruled. Then it broke loose as light and matter, and the pull took over. What stayed stuck is now up to 10¹¹¹ times weaker than that first push.
+
+**Supported.** The push stretched space enormously in a tiny fraction of a second. It also stretched quantum jitter into ripples as wide as the visible universe. Two clues in the oldest light point that way:
+
+- **The ripples are in step.** Every ripple of a given size is at the same point in its swing. That fits one event, where many scattered triggers would have left a jumble.
+- **The ripples match across the whole sky.** Without that burst, the sky would be made of nearly 10,000 patches that had never been in contact, with no reason to look alike.
+
+The ripples were also their own first witnesses. [Gravity alone](https://arxiv.org/abs/2211.11046) lets the short ones carry off a record of the long ones, and that record turned jitter into fact. Nothing outside had to look.
+
+**Measured.** The ripples themselves are on record, at about one part in 100,000. They are why anything exists besides thin, even gas.
+
+One footprint is still missing. The burst should also have made gravitational waves, and nobody has found them. Their absence caps its energy at about 1.4 × 10¹⁶ GeV, roughly a trillion times a collision at the Large Hadron Collider.
+
+## The bubble and the receipt
+
+**Supported.** A region that lets go inside a stuck sky is a bubble. From outside it is finite. From inside it is [endless and curves open](https://arxiv.org/abs/hep-th/0505232), like a saddle rather than a ball. Two hints in the data now point that way:
+
+- **Space may curve open.** [A July 2026 analysis](https://arxiv.org/abs/2607.28445) finds a slight open curve at 2.7 sigma.
+- **The push may be fading.** [The full Dark Energy Survey](https://arxiv.org/abs/2605.27221), combined with other data, departs from a constant push at 3.0 sigma.
+
+One thing seemed to count against a leftover. The usual formula has dark energy growing until about 4 billion years ago, and a leftover can only run down. The data turn out not to need that growth:
+
+![The data don’t need dark energy to have grown: two fits to the same data](figures/dark-energy.svg)
+
+*Our fits: DESI galaxy distances, the oldest light and 1,820 recalibrated Dark Energy Survey supernovae. The numbers are in [fits/curves.csv](fits/curves.csv).*
+
+The result holds up with other supernova sets, though the usual formula stays a little ahead in four of the five fits. Each number says how strongly that version beats flat space with constant dark energy, and both versions have two extra dials:
+
+| Supernovae used | Push that only fades, open bubble | Usual formula, flat space |
+| --- | --- | --- |
+| Pantheon+ | 2.3 sigma | 2.3 sigma |
+| Union3 | 2.6 sigma | 3.3 sigma |
+| Dark Energy Survey, recalibrated | 2.6 sigma | 2.8 sigma |
+| Dark Energy Survey, original | 3.4 sigma | 3.8 sigma |
+| None | 1.6 sigma | 2.4 sigma |
+
+The fit puts the curve at 0.0028 ± 0.0012 and has the push down about 9% over the last 12 billion years. [A separate 2025 study](https://arxiv.org/abs/2504.15190) reached the same conclusion with one of these sets.
+
+The same small curve eases two other misfits:
+
+- **The tilt of the ripples.** The simplest one-push models predict 0.967 to 0.970. [The measured tilt](https://arxiv.org/abs/2607.28445) comes out at 0.969 ± 0.004 once space may curve, against [0.973 in flat space](https://arxiv.org/abs/2512.10613).
+- **The weight of the neutrinos.** In flat space with constant dark energy, surveys want them lighter than lab experiments allow, by 2.6 sigma. [A curve cuts that to 1.2](https://arxiv.org/abs/2603.13208).
+
+Neither hint is settled. The data can’t yet fully tell a curve from a fading push, so allowing for one weakens the other. [One 2026 paper](https://arxiv.org/abs/2604.23492) argues that the curve isn’t real.
+
+**Speculative.** One push can do both jobs. [Models updated in August 2026](https://arxiv.org/abs/2608.19781) use a single field for the first burst and for today’s dark energy, and they stay within current limits. In the simplest ones [a single dial sets both ends](https://arxiv.org/abs/1712.09693), so how fast the push fades today also fixes how strong the burst’s gravitational waves were.
+
+Our fit calls for waves at 0.003 to 0.009 of the ripples’ power. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
+
+## Gravity: the pull back together
+
+**Speculative.** Things got separated, and gravity is the reaction that pulls them back together.
+
+**Supported.** One result leans that way. [Einstein’s equation can be derived](https://arxiv.org/abs/1505.04753), with some assumptions about the fields involved, from a balance between parts that holds steady in every small patch of space. Add matter, and space has to bend to keep the balance.
+
+The books balance, too. Expansion counts as negative energy and everything in space as positive. If space is flat the two cancel exactly, at about 2.7 × 10⁷¹ joules each way for the part we can see.
+
+So nothing never had to become something. The total is still nothing, and “something” is how the parts look to each other.
+
+## Light, witnesses and the speed limit
+
+**Measured.** Nothing about light itself sets its speed limit. It has no mass, so it goes as fast as anything can. The limit belongs to spacetime, and it is what keeps here from being there and now from being later.
+
+Along light’s own path, the separation between start and finish is exactly zero. In Einstein’s theory, two edges of spacetime are made of such paths:
+
+- **The edge of a black hole** is light aimed straight out that never escapes and never falls in.
+- **Our first moment**, if the universe began as a bubble, [is also a surface of light](https://ar5iv.labs.arxiv.org/html/1012.3667) when seen from inside.
+
+Real light falls short of the limit in two ways. Matter slows it by an amount that depends on its color. Spacetime slows it too, with nothing in the way and every color by the same amount, as timed from far away:
+
+| Where the light sets out | How far short it falls |
+| --- | --- |
+| Earth’s surface | 1.4 parts in a billion |
+| The Sun’s surface | 4 parts in a million |
+| A neutron star’s surface | About a third |
+| A black hole’s edge | All of it |
+
+A witness right beside the light still clocks it at full speed. The shortfall exists only between witnesses in different places, and what it measures is gravity.
+
+**Supported.** A witness is anything that gets hit and carries away a record of it. No mind is needed. The record turns an event that could still be undone into a settled fact that the rest of the universe agrees on.
+
+[A lab test with six photons](https://arxiv.org/abs/1808.07388) has watched this happen. As more photons carried off copies of the record, the quantum blur gave way to one shared fact.
+
+Light is by far the busiest witness. One second in, it struck each electron about 10¹⁷ times a second. For an electron left on its own, 99.99997% of all the strikes since then came before atoms formed.
+
+Light is also the plainest case of the rule. It travels as a spread-out shape and lands whole, in one spot. [When light is stopped in a cloud of cold atoms](https://groups.seas.harvard.edu/haulab/slow_light_project/ultra_slow_light/ultra_slow_light.htm), only its imprint is left, and the atoms can turn that back into light.
+
+**Speculative.** A universe without light is the control experiment. It could still have space, gravity and neutrinos, so it would be barely witnessed rather than unwitnessed. It would never build an atom, because the force that carries light is also the force that holds atoms together.
+
+## First matter, first atoms
+
+**Speculative.** When the push let go, space changed pace suddenly. A jolt like that shakes particles out of empty space, and [cold atoms set up to mimic an expanding universe](https://arxiv.org/abs/2202.10399) do the same. [Worked through for the real one](https://arxiv.org/abs/2210.05214), the known Higgs field can fill it with light and heat, if it also feels the bending of space.
+
+**Measured.** Light and matter trade places. [Brookhaven collided light with light and got electrons and anti-electrons](https://www.bnl.gov/newsroom/news.php?a=119023), and when such a pair meets, it turns back into light. The two halves are one field with opposite signs.
+
+That split wasn’t quite even. About one particle in a billion had no partner to cancel with, and that remainder is everything we see. For every proton or neutron left, there are about 1.6 billion photons.
+
+The tilt still shows up today. [CERN’s LHCb experiment](https://home.cern/news/news/physics/new-piece-matter-antimatter-puzzle) found that a heavy relative of the proton and its anti-version decay differently, by 2.45%. Known effects like this are far too small to explain the leftover, so something still unknown tipped the scale.
+
+**Speculative.** The best suspects are the neutrinos’ missing partners. Every other matter particle comes in left-handed and right-handed versions, but only left-handed neutrinos have ever been seen. Heavy right-handed partners would also explain why neutrinos weigh so little.
+
+[The same jolt can make them](https://arxiv.org/abs/2605.05304), and they would fall apart with a slight lean toward matter. For that, [one of them has to weigh](https://arxiv.org/abs/2210.05214) between about 10¹⁰ and 10¹⁴ GeV. The neutrinos’ own measured weight points to an overlapping range.
+
+Two partners are enough, which leaves the third free to be dark matter. The lightest neutrino would then weigh almost nothing, and all three together 0.059 electronvolts. [Surveys cap the total](https://arxiv.org/abs/2607.24742) somewhere between 0.056 and 0.152, depending on how dark energy behaves.
+
+**Measured.** From there, one rule carries the story: as things cool, weaker bonds can hold.
+
+| What holds | When | Temperature |
+| --- | --- | --- |
+| Quarks lock into protons and neutrons | About 20 millionths of a second | About 2 trillion kelvin |
+| Protons and neutrons fuse into helium | 3 to 20 minutes | About a billion kelvin |
+| Nuclei hold electrons and become atoms | By 380,000 years | About 3,000 kelvin |
+
+Nuclei came first and whole atoms much later. Helium caught its electrons first, at about 130,000 years, and hydrogen followed. With the loose electrons gone, light could finally travel, and it is the oldest light we can see.
+
+Three checks reach back before that light. Colliders make tiny drops of the quark soup today. [Neutrinos that broke free at about one second](https://arxiv.org/abs/1503.07863) left their mark on the oldest light. [The helium and deuterium made in the first minutes](https://link.springer.com/article/10.1140/epjc/s10052-020-7727-y) show that gravity already had today’s strength, to within about 6%.
+
+Seen from now, this era is squeezed almost flat. It fills 0.0027% of history so far, distances were 1,091 times shorter when it ended, and one second of it reaches us stretched to 18 minutes. For anything inside it, time ran at its normal rate.
+
+## Stars and the heavier elements
+
+**Supported.** Dark matter gave gravity a head start. Light’s pressure held ordinary matter smooth until atoms formed, but dark matter ignores light. It began clumping at about 51,000 years, and its clumps were waiting when the gas came loose.
+
+That head start matters, because the Webb telescope sees bright galaxies less than 300 million years in. Ordinary matter alone couldn’t have built them in time.
+
+The first stars lit up at about 100 to 200 million years, made of nothing but hydrogen, helium and a trace of lithium. No direct sighting has been confirmed.
+
+**Measured.** Stars reverse the cooling. Gravity squeezes gas until it is hot enough to fuse again, and each new element becomes fuel for the next:
+
+1. Hydrogen fuses into helium.
+2. Three helium nuclei make carbon, and a fourth makes oxygen.
+3. The biggest stars go on through silicon to iron.
+4. Iron gives back no energy, so the core collapses and the star explodes.
+
+This started early. [Astronomers found oxygen](https://www.eso.org/public/news/eso2507/) in a galaxy from before 300 million years, with about ten times more heavy elements than expected. Big stars there had already lived and died.
+
+Gold and uranium need a flood of loose neutrons, which takes something more violent. [Colliding neutron stars were caught making such elements in 2017](https://www.simonsfoundation.org/2025/04/29/flares-from-magnetized-stars-can-forge-planets-worth-of-gold-other-heavy-elements/), and flares from magnetized neutron stars may add another 1 to 10%.
+
+## Earth, chemistry and the first life
+
+**Measured.** The Sun and Earth formed 9.2 billion years in, or about 4.6 billion years ago, from gas that earlier stars had already seasoned with every element.
+
+Life’s ingredients don’t need life. [Samples from the asteroid Bennu](https://www.nanowerk.com/news2/space/newsid=70788.php) contain all five bases that carry genetic code, the sugars ribose and glucose, 14 of life’s 20 amino acids and short chains of phosphate. A base, a sugar and a phosphate make one letter of RNA. The finished letter hasn’t turned up in an asteroid yet, but [the kind of bond that ties phosphate to the rest has](https://doi.org/10.1038/s41586-026-11329-2), made without life.
+
+**Speculative.** Somewhere, letters joined into a chain that could copy itself. The lab has both halves of that, in two different molecules:
+
+- **One that builds itself.** [A 45-letter RNA](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618777) can build its mirror strand and also build itself, each in its own 72-day run in ice. Yields are well under 1%.
+- **One that copies well.** [A longer RNA](https://doi.org/10.1038/s41557-025-01830-y) copies both strands again and again through cycles of freezing and thawing, including a piece of itself.
+
+RNA may have had help from the start. [Amino acids speed up its assembly](https://doi.org/10.1038/s41467-025-60359-3) more than a hundredfold, and [they can attach to it in plain water](https://doi.org/10.1038/s41586-025-09388-y).
+
+Then a copying chain ended up inside a wall and became a cell. Nobody knows how, and one contested 2026 study argues that it happened twice. It is also the biggest jump in the whole story: about 51,000 quarks and electrons in that chain, against roughly 80 billion in the simplest cell grown in a lab.
+
+**Measured.** What is certain is that it happened. [The oldest undisputed fossils](https://www.scientificamerican.com/article/life-on-earth-emerged-twice-study/) are 3.5 billion years old. Comparing the genes of living things suggests that their last shared ancestor lived even earlier, about 4.2 billion years ago.
+
+That would have been quick. [One 2026 model](https://doi.org/10.1038/s41467-026-76978-3) has the surface settling down enough for RNA only about 4.33 billion years ago, once the worst of the impacts stopped.
+
+## The way back: black holes
+
+**Measured.** Building has a ceiling, and gravity is what breaks through it:
+
+1. Elements give out around uranium. The glue in a nucleus reaches only its neighbors, while the electric push adds up across the whole thing.
+2. Gravity can crush a dead star into something like one giant nucleus, until that gives out at a bit over two Suns.
+3. Past that is a black hole. By the standard theory, nothing outside says what fell in, beyond its mass, spin and charge. [The loudest collision on record](https://arxiv.org/abs/2509.08099) rang the way that predicts, to within tens of percent.
+
+**Speculative.** That makes a black hole the nearest thing today to the undivided state: everything in it, and nothing to tell apart. Whatever falls in looks frozen at the edge from outside, while its own time runs normally.
+
+It’s only half the way back, though. Black holes gather, then should leak away as faint light, by the same kind of leak that lets a piece out of a uranium nucleus. [A stand-in made of cold atoms](https://arxiv.org/abs/1809.00913) leaks this way, but nobody has caught a real one at it.
+
+[Recent calculations](https://arxiv.org/abs/2006.06872) say the leak carries the record out too, scrambled, so nothing is truly erased. Space keeps spreading that light until it’s even again, and the last black holes are gone in roughly 10¹⁰⁰ years.
+
+This isn’t a cycle. The push took the lead again about 6 billion years ago, and space now spreads faster than gravity can gather it. The first gas agrees: hydrogen, helium and a trace of lithium, with no ash from an earlier round.
+
+It has a direction, but it doesn’t need a purpose. Rivers return water to the sea, and nobody has to plan it.
+
+The direction comes from the start. [A beginning with no edge is smooth while it’s small](https://inspirehep.net/literature/214363) and gets lumpier as it grows. If the burst was as strong as it could have been, it had room for about 10¹¹ units of disorder, and [today’s space has room for about 10¹²²](https://arxiv.org/abs/0909.3983).
+
+## Other universes: the fireworks
+
+**Speculative.** If one region can break loose, so can others, and there could be hundreds or thousands by now. The part that stays stuck keeps pushing, so it acts like a dark sky that never stops growing, with universes going off in it like fireworks. Each goes off once, and some may bump as their light spreads outward.
+
+In that picture, our first moment wasn’t the first moment. The sky came first, and ours went off inside it.
+
+Each universe could have its own spacetime, most of them close to ours and a few of them wild. One that only ran slower would look no different from inside, because its clocks would slow down with it. What would really differ is how the forces compare, and small changes go a long way: shift the nuclear glue by a few percent, and most of the carbon or most of the oxygen is gone.
+
+**How old is everything?** Ours is 13.8 billion years old, and that is measured. The guess here is that the whole is far older, into the hundreds of billions of years by our clock. Nothing yet can test that number, but it shouldn’t be infinite, because [a sky that has always been growing](https://arxiv.org/abs/2604.20809) must have had a start.
+
+It also comes with a catch. No clock runs in all of them, and [timing them all by one clock leads to paradoxes](https://arxiv.org/abs/astro-ph/0002156). Years don’t carry over from one universe to another, but order does wherever one thing led to another, so the age of the whole may be better counted in generations than in years.
+
+**Survivor bias, in layers.** We can only find ourselves in a universe that can grow witnesses, so ours is a survivor by definition. The same filter runs again on our solar system, on life here, and on every line of ancestors behind us. Each layer hides its duds, so the whole chain looks more likely than it was.
+
+The idea has a track record, and it is mixed:
+
+- **Dark energy.** [In 1987 Steven Weinberg](https://inspirehep.net/literature/22604) worked out that survivor bias allows dark energy up to a limit, and would leave it somewhere near that limit instead of at zero. It turned up 11 years later. [A 2024 count](https://arxiv.org/abs/2411.07301) says it should have come out about 500 times stronger, though, and gives ours odds of 1 in 200.
+- **The curve of space.** [In 2005 four physicists](https://arxiv.org/abs/hep-th/0505232) gave it about 1 chance in 10 of landing between 0.0004 and 0.02. Our fit gives 0.0028.
+
+Survivor bias also changes how to read one clue. Life started early on Earth, which sounds like a sign that it’s easy, but we would only be here to notice if it had.
+
+[An analysis that allows for this](https://arxiv.org/abs/2504.05993) still favors a fast start on planets like ours, by about 13 to 1. It also says such planets may be rare. So the luck may sit one layer up, in the planet.
+
+One thing can be checked. A bump would leave a round mark on the oldest light, and [a search of that light](https://ar5iv.labs.arxiv.org/html/1012.3667) found no need for one. That doesn’t rule the idea out.
+
+A mark would settle something else, too. Universes that each came straight out of nothing would share no sky, so they could never bump.
+
+## Where the gaps are, and what would prove it wrong
+
+Four links have a worked-out answer that is waiting for a test:
+
+1. **Why it comes apart.** Stuck energy wears out, and the odds of a universe come out near 1. Both rest on theory alone, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
+2. **How stuck energy became particles.** The Higgs field can do it. The push itself needs an odd shape, with a bump, a long flat stretch, a cliff and a gentle tail, and nobody knows why it would have one.
+3. **Why matter won.** Heavy neutrino partners can do it, but none has been seen.
+4. **What dark matter is.** The third partner is the tidiest guess and the weakest link. [X-ray and other searches have ruled out the simplest version](https://arxiv.org/abs/2210.05214), so it needs an extra helper. [A heavier particle that feels only gravity](https://arxiv.org/abs/1903.10973) or [small black holes](https://arxiv.org/abs/2601.06024) could also do the job.
+
+Four holes have no answer yet:
+
+1. **Why there are rules.** The undivided state already follows quantum rules. The nearest try [starts from a witness alone](https://arxiv.org/abs/1712.01826) and finds simple laws appearing around it.
+2. **Why the receipt is so small.** Field jitter alone should make it push about 10¹²⁴ times harder, and survivor bias misses by about 500. [One idea treats it as the remainder of a near-perfect cancellation](https://arxiv.org/abs/astro-ph/0209274) and gets the size about right, but it [has trouble with the oldest light](https://arxiv.org/abs/2307.13743).
+3. **How chemistry became life.** Many of the joints have been shown in a lab, one at a time, but never the whole run.
+4. **What is inside a black hole.** Light goes in, but none comes back to say.
+
+One known misfit isn’t helped by any of this. Space near us seems to be spreading faster than the fit allows, and [that mismatch](https://arxiv.org/abs/2606.20434) has stood for a decade.
+
+None of this puts the framework outside science. What has to repeat is the measurement, not the event. Nobody can rerun the start, but anyone can measure what it left:
+
+| What to measure | What would break the framework | Where it stands |
+| --- | --- | --- |
+| Dark energy now | It holds perfectly constant. Then every new bit of space brings its own, and it isn’t a leftover. | [Leans toward fading](https://arxiv.org/abs/2605.27221), at about 3 sigma |
+| Dark energy in the past | It was clearly weaker than it is today. A leftover can only run down. | [A free-form reading of the data](https://arxiv.org/abs/2606.05853) shows a past hump at about 2 sigma, but a push that only fades fits about as well |
+| Shape of space | Space curves closed, like a ball. The inside of a bubble has to curve the other way. | Leans open at 2 to 3 sigma, and [at about 2 with the newest map](https://arxiv.org/abs/2608.31136) |
+| Gravitational waves from the burst | They aren’t at 0.003 to 0.009 of the ripples’ power. That breaks the one-dial version. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
+| Weight of the three neutrinos | They total well above 0.06 electronvolts. The lightest should weigh almost nothing. | [Capped between 0.056 and 0.152](https://arxiv.org/abs/2607.24742) |
+| Gravity between two tiny crystals | Gravity alone can’t entangle them. Then it isn’t a balance between quantum parts. | [Experiments are designed](https://arxiv.org/abs/2509.01586) but not done |
+
+Chance alone produces a 2 sigma lean about once in 22 tries, and 3 sigma about once in 370. Physicists usually wait for 5.
+
+## Considered and left out
+
+- **A balance of push and pull before the start.** The forces didn’t exist until they parted, so there was nothing to balance.
+- **A mirror universe running backward in time.** Gravity run backward still clumps, so it wouldn’t be the opposite of ours.
+- **A cycle.** Nothing gathers the whole back together.
+- **Black holes that turn matter back into dark energy.** That would have closed the loop, and it fitted the galaxy data in [2024](https://arxiv.org/abs/2405.12282) and [2025](https://arxiv.org/abs/2504.20338). [Webb’s distant black holes](https://arxiv.org/abs/2506.19589) now reject it at more than 10 sigma, and [259 collisions](https://arxiv.org/abs/2612.06749) allow at most a sixth of the growth it needs.
+- **A burst with no new push at all.** [The stuck state could push on its own](https://arxiv.org/abs/2611.12772), with its own gravitational waves making the ripples. To match them it needs [a billion or more hidden kinds of particle](https://arxiv.org/abs/2610.20378).
+
+## Sources
+
+Every paper and page used is sorted by link here, with what helps and what cuts against it: [papers.md](papers.md)
+
+The fits use [DESI’s second data release](https://arxiv.org/abs/2503.14738), its compact version of the numbers from the oldest light, and four public supernova sets. They match the survey’s own published result where the two overlap.
+
+Standard results, used without opening a page:
+
+- How the gravity of light and dark energy compare.
+- The ripples’ size and timing, and the 13.8 billion years.
+- The temperatures and times for quarks, nuclei and atoms, how stars build elements up to iron, and where elements and dead stars give out.
+- The one-in-a-billion matter surplus, how carbon and oxygen depend on the nuclear glue, and the size and mass of the simplest lab-grown cell.
+
+Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the light shortfall table, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, and the 10¹²⁴.
