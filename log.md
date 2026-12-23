@@ -62,6 +62,7 @@ Nothing rules these out. None of them takes a guess away, so they stay here unti
 | A timeless reason the whole can come apart | Nick | Dec 23 | It would sit in the gap about why there are rules. The framework can't say yes or no |
 | The end makes the start, as in Asimov's "The Last Question" | Nick | Dec 23 | A loop, not a cycle. With no clock outside, it isn't a paradox. [Gott and Li](https://arxiv.org/abs/astro-ph/9712344) explored a version in 1997. Our chain ends with nothing left that could do it |
 | Something crossing an older sky set universes off along its path. Nick pictured a snake-shaped creature of tachyon energy | Nick, with the trail worked out by Claude | Dec 23 | [A black hole can set off a stuck state early](https://arxiv.org/abs/1401.0017), on paper. To leave a string of universes the visitor would have to outrun light, or the first one it set off would swallow it. Our nearest neighbors would then sit in a line, with bump marks on opposite sides of the sky. No mark has been found, and nothing faster than light has ever been seen |
+| The same visitor can move between spacetime and dark energy, so it could separate them and pick a side | Nick | Dec 23 | Works if the visitor is the bubble's own edge. Only the edge touches both sides, both sides hit it, and it can close up or run outward depending on its size. It adds no new part, since the bubble already has an edge. Waiting on Nick before it goes into the framework |
 
 ## Versions
 
