@@ -23,6 +23,7 @@ The burst
   ok   room for disorder at the start: 2e+11
   ok   room for disorder now: 3e+122
   ok   field jitter over the push we see: 10^123.9
+  ok   a push falling as 1/time² from the Planck density, over the push we see: 13.5
 
 The books
   ok   everything in the part we can see: 2.67e+71 J
@@ -32,6 +33,8 @@ Light
   ok   light falls short at Earth's surface: 1.4e-09
   ok   light falls short at the Sun's surface: 4.2e-06
   ok   light falls short at a neutron star, 1.4 Suns, 12 km: 0.34
+  ok   a magnetar's field, at its waist and its poles: 1.4e-03 and 3.3e-03
+  ok   gain between mirrors a micrometer apart: 1.6e-32
   ok   strikes on an electron at one second: 1e+17 a second
   ok   share of strikes before atoms: 99.99997%
 
@@ -56,6 +59,7 @@ The fits (fits/results.jsonl, fits/profiles.json, fits/curves.csv)
   ok   curve of space: 0.0028 +0.0012 -0.0012
   ok   the push is down over 12 billion years: 9.4%
   ok   it only ever falls: True
+  ok   how much worse with a floor of 90% and 100%: 0.84 and 3.88 in chi2
   ok   the usual formula peaks: 4.5 billion years ago
 
 One dial, two ends

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Recomputes every number framework.md calls "calculated for this document", and checks that the text still says it.
 
-A line fails if the recomputed value is off, or if the words in quotes are no longer in framework.md.
+A line fails if the recomputed value is off, or if the words in quotes are no longer in framework.md. A few numbers in gaps.md
+are checked the same way.
 Exits 1 on any failure. Needs numpy and scipy. The fits themselves are in fits/; this reads their saved results.
 """
 import csv
@@ -15,8 +16,11 @@ from scipy import integrate, stats
 from scipy.special import zeta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TEXT = re.sub(r'\]\(https?://[^)\s]+\)', ']', open(os.path.join(HERE, 'framework.md'), encoding='utf8').read())
-TEXT = re.sub(r'[\[\]*]', '', TEXT)
+FRAME, GAPS = 'framework.md', 'gaps.md'
+TEXT = {}
+for page in (FRAME, GAPS):
+    TEXT[page] = re.sub(r'\]\(https?://[^)\s]+\)', ']', open(os.path.join(HERE, page), encoding='utf8').read())
+    TEXT[page] = re.sub(r'[\[\]*]', '', TEXT[page])
 bad = 0
 
 
@@ -24,13 +28,13 @@ def head(t):
     print('\n'+t)
 
 
-def check(name, value, ok, *said):
+def check(name, value, ok, *said, page=FRAME):
     """name: what it is. value: what came out. ok: is it what the text claims. said: the words that must be in the text."""
     global bad
-    missing = [s for s in said if s not in TEXT]
+    missing = [s for s in said if s not in TEXT[page]]
     good = bool(ok) and not missing
     bad += not good
-    print(f"  {'ok  ' if good else 'FAIL'} {name}: {value}" + (f"   not in framework.md: {missing}" if missing else ''))
+    print(f"  {'ok  ' if good else 'FAIL'} {name}: {value}" + (f"   not in {page}: {missing}" if missing else ''))
 
 
 def near(x, y, tol):
@@ -100,6 +104,8 @@ N = 4+48-4*12                                         # ordinary scalars, matter
 cut = MP*math.sqrt(96*math.pi**2/N)                   # cutoff at which field jitter alone gives gravity its strength
 push = abs(4+2*12-2*48)*cut**4/(64*math.pi**2)
 check('field jitter over the push we see', f'10^{math.log10(push/rho_now):.1f}', round(math.log10(push/rho_now)) == 124, 'about 10¹²⁴ times harder')
+steady = c**5/(hbar*G**2)*(math.sqrt(hbar*G/c**5)/(now*yr))**2/(3*H0**2/(8*math.pi*G)*OL)
+check('a push falling as 1/time² from the Planck density, over the push we see', f'{steady:.1f}', 10 < steady < 15, 'a little over ten times what we see', page=GAPS)
 
 head('The books')
 V = 4/3*math.pi*(path(0, 1e12)*c/H0)**3
@@ -113,6 +119,19 @@ head('Light')
 for name, M, R, say, tol in (("Earth's surface", 5.972e24, 6.371e6, 1.4e-9, .02), ("the Sun's surface", Msun, 6.957e8, 4.2e-6, .02), ('a neutron star, 1.4 Suns, 12 km', 1.4*Msun, 1.2e4, 1/3, .05)):
     f = 2*G*M/(R*c*c)
     check('light falls short at '+name, f'{f:.2g}', near(f, say, tol), '1.4 parts in a billion', '4 parts in a million', 'About a third')
+alpha = 7.2973525693e-3
+
+
+def slowed(b):                                        # light crossing a magnetic field at a right angle, one-loop QED, in its slower polarization
+    def f(x):                                         # b: field over 4.414e13 gauss. For a weak field this gives 7 alpha b^2/(90 pi)
+        return math.exp(-x/b)*(7*x/45 if x < 1e-3 else 1/math.tanh(x)/3-(1/math.tanh(x)-x/math.sinh(x)**2)/(2*x*x))
+    return alpha/(2*math.pi)*(integrate.quad(f, 0, 30, limit=400)[0]+integrate.quad(lambda x: math.exp(-x/b)*(1/3-1/(2*x*x)), 30, math.inf)[0])
+
+
+waist, pole = slowed(2.2e14/4.414e13), slowed(4.4e14/4.414e13)      # 1E 1547.0-5408, arXiv:2509.19446
+check("a magnetar's field, at its waist and its poles", f'{waist:.1e} and {pole:.1e}', near(slowed(.01), 7*alpha*1e-4/(90*math.pi), .01) and 1e-3 < waist < pole < 4e-3, 'up to a few parts in a thousand')
+gain = 11*math.pi**2/8100*alpha**2*(hbar/(9.1093837e-31*c)/1e-6)**4
+check('gain between mirrors a micrometer apart', f'{gain:.1e}', round(math.log10(gain)) == -32, 'about one part in 10³²', 'a thousandth of a millimeter apart')
 
 
 def klein(x):                                         # how much weaker a hit is at high energy
@@ -189,6 +208,8 @@ fall = 1-1/curve[-1][1]
 check('the push is down over 12 billion years', f'{100*fall:.1f}%', curve[-1][0] == 12 and round(100*fall) == 9, 'down about 9% over the last 12 billion years')
 check('it only ever falls', all(a[1] <= b[1] for a, b in zip(curve, curve[1:])), all(a[1] <= b[1] for a, b in zip(curve, curve[1:])), 'a leftover can only run down')
 top = max(curve, key=lambda r: r[2])[0]
+floor = {q['share']: q['worse_by'] for q in json.load(open(os.path.join(HERE, 'fits', 'floor.json')))['points']}
+check('how much worse with a floor of 90% and 100%', f'{floor[.9]:.2f} and {floor[1]:.2f} in chi2', all(v < 1 for s, v in floor.items() if s <= .9) and round(math.sqrt(floor[1])) == 2, 'anything from none to 90% of today', 'by about 2 sigma', page=GAPS)
 check('the usual formula peaks', f'{top:.1f} billion years ago', 4 <= top <= 4.5, 'growing until about 4 billion years ago')
 
 head('One dial, two ends')

@@ -11,30 +11,31 @@ static void S(const C*c,double N,double*s,double*ds){
   double nu=onu*(2+fnu(y))/a4, dnu=-4*nu+onu*dfnu(y)/a4;
   double g=c->Og/a4,m=c->Om/(a2*a),k=c->Ok/a2;
   *s=g+nu+m+k; *ds=-4*g+dnu-3*m-2*k;}
+static double Uf=0; // the floor: a part of the push that never runs down
 static void deriv(const C*c,double N,double ph,double p,double lam,double U0,double*dp,double*E2){
-  double s,ds; S(c,N,&s,&ds); double U=U0*exp(-lam*ph);
+  double s,ds; S(c,N,&s,&ds); double V=U0*exp(-lam*ph),U=V+Uf;
   double e2=(s+U)/(1-p*p/6); double de2=ds-e2*p*p; *E2=e2;
-  *dp=-(3+0.5*de2/e2)*p+3*lam*U/e2;}
+  *dp=-(3+0.5*de2/e2)*p+3*lam*V/e2;}
 static double field(const C*c,double N0,int n,double lam,double U0,double*E2,double*rho,double*w){
   double dN=-N0/n,ph=0,p=0,N=N0; double k1,k2,k3,k4,e;
   for(int i=0;i<=n;i++){
-    deriv(c,N,ph,p,lam,U0,&k1,&e); if(E2){double s,ds;S(c,N,&s,&ds);double U=U0*exp(-lam*ph);E2[i]=e;rho[i]=e-s;w[i]=(e*p*p/6-U)/(e*p*p/6+U);}
+    deriv(c,N,ph,p,lam,U0,&k1,&e); if(E2){double s,ds;S(c,N,&s,&ds);double U=U0*exp(-lam*ph)+Uf;E2[i]=e;rho[i]=e-s;w[i]=(e*p*p/6-U)/(e*p*p/6+U);}
     if(i==n)break;
     double e2; deriv(c,N+dN/2,ph+dN/2*p,p+dN/2*k1,lam,U0,&k2,&e2);
     deriv(c,N+dN/2,ph+dN/2*(p+dN/2*k1),p+dN/2*k2,lam,U0,&k3,&e2);
     deriv(c,N+dN,ph+dN*(p+dN/2*k2),p+dN*k3,lam,U0,&k4,&e2);
     double nph=ph+dN*(p+dN/6*(k1+k2+k3)); p+=dN/6*(k1+2*k2+2*k3+k4); ph=nph; N+=dN;}
   return e;}
-// model 0 Lambda;1 w0wa;2 field(lambda=p1);3 thawing w=-1+(1+w0)a^3
+// model 0 Lambda;1 w0wa;2 field(lambda=p1, floor=p2, a share of today's push);3 thawing w=-1+(1+w0)a^3
 int bg(double h,double wb,double wbc,double Ok,int model,double p1,double p2,double N0,int n,double*E2,double*rho,double*w,double*DC){
   C c; double h2=h*h; c.Og=2.4728e-5*pow(NG/2.7255,4)/h2; c.Onr=c.Og*0.2271*3.044; c.h=h; c.Ok=Ok; c.Om=wbc/h2;
   c.y1=0.06/(1.95*0.0+ (pow(4./11.,1./3.)*NG*8.617333e-5)*pow(3.044/3.0,0.25));
   double s,ds; S(&c,0,&s,&ds); double Ode=1-s; if(Ode<=0)return 1; double dN=-N0/n;
   if(model==2){
-    double lo=Ode*0.5,hi=Ode*6,U0=Ode; // shoot for E(1)=1
-    double f0=field(&c,N0,n/8,p1,lo,0,0,0)-1,f1=field(&c,N0,n/8,p1,hi,0,0,0)-1; if(f0>0||f1<0)return 2;
+    Uf=p2*Ode; double top=Ode-Uf,lo=top*0.5,hi=top*6,U0=top; if(top<=0)return 4; // shoot for E(1)=1
+    double f0=field(&c,N0,n/8,p1,lo,0,0,0)-1,f1=field(&c,N0,n/8,p1,hi,0,0,0)-1; if(p2!=0)for(int k=0;k<14&&f1<0;k++){hi*=2;f1=field(&c,N0,n/8,p1,hi,0,0,0)-1;} if(f0>0||f1<0)return 2;
     for(int k=0;k<60;k++){U0=lo-f0*(hi-lo)/(f1-f0); if(k%3==2)U0=.5*(lo+hi); double f=field(&c,N0,n/8,p1,U0,0,0,0)-1; if(fabs(f)<1e-10)break; if(f<0){lo=U0;f0=f;}else{hi=U0;f1=f;}}
-    field(&c,N0,n,p1,U0,E2,rho,w);
+    field(&c,N0,n,p1,U0,E2,rho,w); for(int i=0;i<=n;i++)if(!(E2[i]>0))return 3;
   } else for(int i=0;i<=n;i++){
     double N=N0+i*dN,a=exp(N); S(&c,N,&s,&ds); double r=Ode,ww=-1;
     if(model==1){r=Ode*exp(-3*(1+p1+p2)*N-3*p2*(1-a)); ww=p1+p2*(1-a);}

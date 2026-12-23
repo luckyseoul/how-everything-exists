@@ -4,7 +4,7 @@ Nicholas Perry ([ORCID 0009-0006-4412-4445](https://orcid.org/0009-0006-4412-444
 
 A speculative framework that runs from nothing to first life in one chain. It keeps as much as science can currently back up, and every guess is marked as a guess.
 
-**This is a private working copy and isn't ready to publish.** Four links have an answer on paper that nobody has tested, and four have no answer at all. [gaps.md](gaps.md) is the list to work from.
+**This is a private working copy and isn't ready to publish.** Four links have an answer on paper that nobody has tested, and four are still open. [gaps.md](gaps.md) is the list to work from.
 
 ![The chain from nothing to the end](figures/chain.svg)
 
@@ -31,7 +31,7 @@ Only two parts of the chain haven't been seen: one push that fades, and three pa
 | [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
 | `check.py` | Recomputes every number the framework calls its own |
 | `fits/` | Dark energy and the curve of space, fitted to public data |
-| `scan/` | The 272 paper searches, the 14,404 papers they found, and a script that finds new ones |
+| `scan/` | The 281 paper searches, the 14,757 papers they found, and a script that finds new ones |
 | `figures/`, `graphic/` | The drawings, and the code that makes them |
 | `workings/` | Earlier calculations, kept as they were run |
 | `archive/` | The November 2026 write-up this grew out of |
@@ -49,6 +49,7 @@ python3 check.py              # a few seconds; exits 1 if any number is off
 ./fits/get_data.sh            # 285 MB of public distance data
 python3 fits/fit.py           # about a minute on two cores; needs gcc
 python3 fits/profiles.py      # error bars
+python3 fits/floor.py         # how much of the push could be a floor that never fades
 python3 figures/draw.py       # redraws the chain and the chart
 
 python3 scan/scan.py --since 2026-12-23    # papers that came out after the last scan

@@ -108,7 +108,7 @@ def chi2(th, model, curved, sn, full=False):
     h, wb, wbc, Ok, p1, p2 = unpack(th, model, curved)
     if not (.4 < h < 1 and .0215 < wb < .023 and .134 < wbc < .15 and abs(Ok) < .2):
         return 1e9
-    if model == FADING and not 0 <= p1 < 3:
+    if model == FADING and not 0 <= p1 < (15 if p2 else 3):
         return 1e9
     if model == W0WA and p1+p2 > -.05:
         return 1e9

@@ -78,7 +78,7 @@ At first almost all of it was stuck, so the push ruled. Then it broke loose as l
 
 The ripples were also their own first witnesses. [Gravity alone](https://arxiv.org/abs/2211.11046) lets the short ones carry off a record of the long ones, and that record turned jitter into fact. Nothing outside had to look.
 
-**Measured.** The ripples themselves are on record, at about one part in 100,000. They are why anything exists besides thin, even gas.
+**Measured.** The ripples themselves are on record, at about one part in 100,000. They are why anything exists besides thin, even gas. The kind of jitter they grew from [has now been photographed](https://arxiv.org/abs/2608.20311), in a sheet of atoms chilled to its lowest state. That’s a stand-in for empty space, but the jitter in it is real.
 
 One footprint is still missing. The burst should also have made gravitational waves, and nobody has found them. Their absence caps its energy at about 1.4 × 10¹⁶ GeV, roughly a trillion times a collision at the Large Hadron Collider.
 
@@ -118,6 +118,10 @@ Neither hint is settled. The data can’t yet fully tell a curve from a fading p
 
 Our fit calls for waves at 0.003 to 0.009 of the ripples’ power. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
 
+**Speculative.** The receipt isn’t the jitter of empty space. That jitter is the floor, the lowest any field can go. Counted in full, it would push about 10¹²⁴ times harder than what we see. But if forces come from things being set apart, the floor can’t push, because there’s nothing for it to be apart from. The receipt can. It’s energy still standing above the floor, and it fades as it comes down.
+
+Others have argued for much the same rule, [from quantum liquids](https://arxiv.org/abs/gr-qc/0604062) and [from the way Einstein’s theory counts energy](https://arxiv.org/abs/1004.1782). The usual objection is that [jitter inside atoms does have weight](https://arxiv.org/abs/hep-th/0603249). The rule allows for that, because an atom disturbs the jitter around it, and a disturbance is a difference.
+
 ## Gravity: the pull back together
 
 **Speculative.** Things got separated, and gravity is the reaction that pulls them back together.
@@ -148,6 +152,10 @@ Real light falls short of the limit in two ways. Matter slows it by an amount th
 
 A witness right beside the light still clocks it at full speed. The shortfall exists only between witnesses in different places, and what it measures is gravity.
 
+**Supported.** Empty space has a say, too. In theory [one rule covers it](https://arxiv.org/abs/hep-th/9408016), and again only a difference counts. If a patch of empty space holds more energy than undisturbed space, light crosses it slower. If it holds less, light crosses it a hair faster. Between two mirrors a thousandth of a millimeter apart, where some of the jitter can’t fit, the gain would be [about one part in 10³²](https://arxiv.org/abs/2609.14155), far too small to measure.
+
+Around a magnetar, the most strongly magnetized kind of dead star, it would be a loss of up to a few parts in a thousand, depending on which way the light is turned. Two 2026 papers read the same magnetar’s X-rays. [One says the effect explains them](https://arxiv.org/abs/2509.19446), and [the other says those X-rays can’t settle it](https://arxiv.org/abs/2601.15452).
+
 **Supported.** A witness is anything that gets hit and carries away a record of it. No mind is needed. The record turns an event that could still be undone into a settled fact that the rest of the universe agrees on.
 
 [A lab test with six photons](https://arxiv.org/abs/1808.07388) has watched this happen. As more photons carried off copies of the record, the quantum blur gave way to one shared fact.
@@ -161,6 +169,8 @@ Light is also the plainest case of the rule. It travels as a spread-out shape an
 ## First matter, first atoms
 
 **Speculative.** When the push let go, space changed pace suddenly. A jolt like that shakes particles out of empty space, and [cold atoms set up to mimic an expanding universe](https://arxiv.org/abs/2202.10399) do the same. [Worked through for the real one](https://arxiv.org/abs/2210.05214), the known Higgs field can fill it with light and heat, if it also feels the bending of space.
+
+**Supported.** Colliders knock particles out of empty space too, and some may keep a birthmark. [Collisions at Brookhaven](https://arxiv.org/abs/2506.05499) made pairs of a heavy relative of the proton and its anti-version. When the two came out close together their spins matched, the way a pair in empty space should. Farther apart the match was gone, most likely because other quarks had struck them first. [The LHC looked too](https://arxiv.org/abs/2612.33371), at far higher energy, and didn’t find the match. [One model](https://arxiv.org/abs/2606.17240) fits both, if harder collisions pull out two pairs at a time.
 
 **Measured.** Light and matter trade places. [Brookhaven collided light with light and got electrons and anti-electrons](https://www.bnl.gov/newsroom/news.php?a=119023), and when such a pair meets, it turns back into light. The two halves are one field with opposite signs.
 
@@ -285,7 +295,7 @@ Four links have a worked-out answer that is waiting for a test:
 Four holes have no answer yet:
 
 1. **Why there are rules.** The undivided state already follows quantum rules. The nearest try [starts from a witness alone](https://arxiv.org/abs/1712.01826) and finds simple laws appearing around it.
-2. **Why the receipt is so small.** Field jitter alone should make it push about 10¹²⁴ times harder, and survivor bias misses by about 500. [One idea treats it as the remainder of a near-perfect cancellation](https://arxiv.org/abs/astro-ph/0209274) and gets the size about right, but it [has trouble with the oldest light](https://arxiv.org/abs/2307.13743).
+2. **Why the receipt is so small.** Leaving field jitter out of the count would remove the worst of the mismatch, but nobody can say why what’s left is the size it is. Survivor bias misses by about 500. [One idea treats it as the remainder of a near-perfect cancellation](https://arxiv.org/abs/astro-ph/0209274) and gets the size about right, but it [has trouble with the oldest light](https://arxiv.org/abs/2307.13743).
 3. **How chemistry became life.** Many of the joints have been shown in a lab, one at a time, but never the whole run.
 4. **What is inside a black hole.** Light goes in, but none comes back to say.
 
@@ -325,4 +335,4 @@ Standard results, used without opening a page:
 - The temperatures and times for quarks, nuclei and atoms, how stars build elements up to iron, and where elements and dead stars give out.
 - The one-in-a-billion matter surplus, how carbon and oxygen depend on the nuclear glue, and the size and mass of the simplest lab-grown cell.
 
-Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the light shortfall table, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, and the 10¹²⁴.
+Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, and the 10¹²⁴.

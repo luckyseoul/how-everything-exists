@@ -271,3 +271,12 @@ inspire	11 atoms, stars and planets	abstracts.value:"Population III" and JWST an
 inspire	11 atoms, stars and planets	abstracts.value:"cosmic microwave background" and abstracts.value:"isotropic" and test and date > 2024
 inspire	11 atoms, stars and planets	abstracts.value:"little red dots" and abstracts.value:"primordial black holes"
 inspire	11 atoms, stars and planets	abstracts.value:"recombination" and abstracts.value:"cosmic neutrino background" and detection
+arxiv	3 the burst and its ripples	abs:"vacuum fluctuations" AND abs:condensate AND (abs:imaging OR abs:observe OR abs:measure)
+inspire	3 the burst and its ripples	abstracts.value:"vacuum fluctuations" and abstracts.value:"cold atoms"
+inspire	4 the bubble and the receipt	abstracts.value:"zero-point" and abstracts.value:"cosmological constant"
+inspire	4 the bubble and the receipt	abstracts.value:"vacuum energy" and abstracts.value:"gravitate"
+inspire	4 the bubble and the receipt	abstracts.value:"cosmological constant problem" and abstracts.value:"dark energy"
+arxiv	5 the jolt, matter and neutrinos	abs:hyperon AND abs:"spin correlations" AND (abs:vacuum OR abs:hadronization)
+inspire	5 the jolt, matter and neutrinos	abstracts.value:"hyperon" and abstracts.value:"spin correlations"
+arxiv	10 rules, gravity and witnesses	abs:"vacuum birefringence"
+inspire	10 rules, gravity and witnesses	abstracts.value:"vacuum birefringence" and abstracts.value:"magnetar"

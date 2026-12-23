@@ -2,6 +2,27 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 23, 2026, evening: empty space
+
+**What set it off.** Nick sent a screenshot of three 2026 results on empty space: X-rays from a magnetar, jitter photographed in cold atoms, and matched pairs of particles at Brookhaven.
+
+**What was learned**
+
+- All three trace back to real papers, but two are contested. A second team read the same magnetar's X-rays and says they can't settle it. The LHC posted its own search on December 20 and didn't find the matched pairs.
+- The jitter is real, and it doesn't push. Our own rule says why: forces come from things being set apart, and the floor has nothing to be apart from. That is now in the receipt section and in gap 6. Volovik (2006) and Maggiore (2010) argued much the same, so the rule isn't ours alone.
+- Our fits had the floor at zero without saying so. `fits/floor.py` leaves it free, and the data can't tell yet. Only a push that is all floor does worse, by about 2 sigma.
+- Light follows the same rule on paper. Clear out some of the jitter and it should go faster, by one part in 10³².
+
+**What changed**
+
+- `framework.md` and the live document: five new paragraphs, a longer line about the ripples, and a new wording for the gap about the receipt.
+- `papers.md` and the Papers tab: 14 papers, and a section on whether empty space's jitter pushes.
+- `gaps.md` (gap 6, two things to watch), `log.md`, and `check.py`, which now checks a few numbers in `gaps.md` too.
+- `fits/background.c` has a floor in it, set to zero unless `floor.py` says otherwise. The older fits come out the same.
+- `scan/` has nine more searches, because the first scan had none on empty space. It now lists 14,757 papers.
+
+**Next.** The same order as below, starting with job 1.
+
 ## December 23, 2026: repo created
 
 **Where it stands.** The framework is complete as a first full pass. It needs two unseen parts: one push that fades, and three neutrino partners. Four links have an untested answer and four have none. See [gaps.md](gaps.md).

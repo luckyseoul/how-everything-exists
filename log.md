@@ -16,7 +16,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | Before the start was a "nothing" made of the most basic building blocks, perfectly still and perfectly spread out | Nick | November, sharpened Dec 21 | Kept as one undivided state. Fields can do this, particles can't |
 | It is nothing and everything at once | Nick | Dec 22 | Kept, and it became the starting point. Papers from 2025 and 2026 say much the same in their own terms |
 | Spacetime is separation, and its opposite is no separation | Claude, from the line above | Dec 22 | Kept |
-| Real light always falls short of its limit, and the difference is spacetime | Nick | by Dec 19 | Kept for the part that gravity causes, which has been measured. The rest is matter in the way |
+| Real light always falls short of its limit, and the difference is spacetime, by too little to measure | Nick | by Dec 19 | Kept for the part that gravity causes, which has been measured. The rest is matter in the way, plus a sliver from empty space itself that so far exists only on paper |
 | The beginning and end of existence as a flash of light, with us in the tail | Nick | by Dec 19 | Kept in the edges: the first moment and a black hole's rim are both surfaces of light |
 | Gravity and light are footprints of a first mover, the way a lit room is a footprint of a switch | Nick | Dec 21 | Kept. The parting is the switch. It has odds and no trigger, like a uranium atom |
 | The first 380,000 years were "compressed" from outside and normal from inside | Nick | Dec 21 | Kept, with numbers: 1,091 times shorter, and one second stretched to 18 minutes |
@@ -30,6 +30,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | Science needs something measurable and repeatable | Nick | Dec 22 | Kept, with one change: the measurement has to repeat, not the event |
 | Survivor bias, in layers: our universe, our solar system, our life | Nick | Dec 22 | Kept. It has one good call on record and one bad miss |
 | One push for the burst and dark energy, plus three neutrino partners | Papers, pulled together by Claude | Dec 23 | Kept. This is what cut the guesses down to two |
+| Empty space's own jitter doesn't push, because there is nothing for it to be apart from | Nick's rule that forces come from separation, turned on the jitter by Claude. Volovik (2006) and Maggiore (2010) argued much the same | Dec 23 | Kept as a guess. It accounts for the 10¹²⁴, but not for the size of what's left |
 | A push that only fades, in an open bubble, fits the data | Claude's fits, and papers from 2025 | Dec 23 | Kept. It took away the main evidence against the receipt |
 
 ## What was dropped, and why
@@ -57,3 +58,4 @@ Don't reopen these without new evidence.
 | Dec 21 | First framework document, and the graphic from the first ripple to the first cell |
 | Dec 22 | Rebuilt around separation and the receipt. Fireworks and survivor bias added |
 | Dec 23 | 272 paper searches, five fits, two unseen parts in place of a guess at every gap. This repo |
+| Dec 23, evening | Three results on empty space that Nick sent. The jitter left out of the receipt, and a fit with the floor left free |

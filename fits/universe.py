@@ -2,6 +2,7 @@
 
 h: expansion rate today / 100. wb: ordinary matter. wbc: ordinary + dark matter. Ok: the curve of space, positive when it curves open.
 Dark energy: CONSTANT, W0WA (dials w0 and wa) or FADING (one dial, lambda: a field rolling down an exponential slope).
+FADING takes a second number, the floor: the share of today's push that never runs down. It is 0 unless floor.py sets it.
 """
 import ctypes
 import os

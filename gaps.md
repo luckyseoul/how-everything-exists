@@ -50,6 +50,7 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 ### 2. How stuck energy became particles
 
 - **Have:** the Higgs field can do it if it feels the bending of space, [worked through in 2022](https://arxiv.org/abs/2210.05214).
+- **A hint from colliders:** energy can knock matching pairs out of empty space. [Brookhaven saw it](https://arxiv.org/abs/2506.05499), and [the LHC didn't](https://arxiv.org/abs/2612.33371).
 - **Missing:** a reason for the odd slope. Gravity alone can't do the heating, because it leaves [5 to 10 times too much leftover radiation](https://arxiv.org/abs/2608.19781). With the Higgs helping, the total comes to 0.13 to 0.18, inside the limit of 0.3.
 - **Would settle it:** a background of very high-pitched gravitational waves, which is [what this kind of jolt leaves behind](https://arxiv.org/abs/1905.06823).
 - **Next:** job 1, keeping count of the leftover radiation.
@@ -80,10 +81,15 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 
 ### 6. Why the receipt is so small
 
-- **Have:** survivor bias [misses by about 500](https://arxiv.org/abs/2411.07301). A near-perfect cancellation [gets the size right](https://arxiv.org/abs/astro-ph/0209274) but [has trouble with the oldest light](https://arxiv.org/abs/2307.13743).
-- **Missing:** a reason. In the one-push models the size is [still put in by hand](https://arxiv.org/abs/2608.19781), as a number near 125 picked to match what we see.
-- **Would settle it:** a theory that fixes that number.
-- **Next:** none yet.
+- **Have:** half an answer. The 10¹²⁴ comes from counting the jitter of empty space, and by our own rule that shouldn't count. Forces come from things being set apart, and the floor has nothing to be apart from. [Volovik](https://arxiv.org/abs/gr-qc/0604062) and [Maggiore](https://arxiv.org/abs/1004.1782) got to much the same rule by other roads, and light's speed follows it too, [on paper](https://arxiv.org/abs/hep-th/9408016).
+- **What it buys:** one hidden guess less. In [the one-push models](https://arxiv.org/abs/2608.19781) the floor can sit above zero, at zero or below, and our fit had quietly put it at zero. The rule gives a reason.
+- **What it has to get past:** [jitter inside atoms has weight](https://arxiv.org/abs/hep-th/0603249). An atom disturbs the jitter around it, so the rule allows that, but nobody has weighed a disturbance on its own yet. [The Archimedes project](https://arxiv.org/abs/1511.00609) means to.
+- **What the data say:** very little. `fits/floor.py` leaves the floor free, and a floor making up anything from none to 90% of today's push fits almost as well. Only a push that is all floor does worse, by about 2 sigma.
+- **Missing:** the size of what's left. Survivor bias [misses by about 500](https://arxiv.org/abs/2411.07301). A near-perfect cancellation [gets the size right](https://arxiv.org/abs/astro-ph/0209274) but [has trouble with the oldest light](https://arxiv.org/abs/2307.13743). In the one-push models it is [still put in by hand](https://arxiv.org/abs/2608.19781), as a number near 125 picked to match what we see.
+- **A lead:** let age set it. A push that had fallen steadily since the start, as one over time squared, would now be a little over ten times what we see, with nothing put in by hand ([Klinkhamer and Volovik](https://arxiv.org/abs/1102.3152)). The catch is that ours has barely moved in the last 12 billion years. Something stopped the fall early, and nobody knows what.
+- **An oddity to settle:** in [a cold-atom model](https://arxiv.org/abs/1103.4841) the stand-in for dark energy comes from the atoms knocked out of the shared state. Ours comes from the part that stayed.
+- **Would settle it:** a slope that reaches today's size on its own.
+- **Next:** once job 1 has a slope that works, give it a stretch that falls along with everything else, and see where it stops.
 
 ### 7. How chemistry became life
 
@@ -111,6 +117,7 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 - [One paper](https://arxiv.org/abs/2604.23492) finds the curve disappears in more flexible models.
 - [Dark matter and dark energy trading energy](https://arxiv.org/abs/2601.07361) fits as well or better, with no fading leftover at all.
 - [The simplest one-push models](https://arxiv.org/abs/2605.00735) are already in trouble.
+- [Jitter inside atoms has weight](https://arxiv.org/abs/hep-th/0603249). Leaving it out of empty space is a guess until someone tests it.
 
 ## What to watch
 
@@ -121,3 +128,5 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 | 2027 to 2035 | [Simons Observatory](https://arxiv.org/abs/2512.15833), at double size | Waves from the burst. Its forecast error is 0.0012, so our best guess of 0.0045 would show at 3 to 4 sigma |
 | Now on | [JUNO](https://arxiv.org/abs/2609.37895) and other neutrino experiments | Whether the three weights come in the order this chain needs |
 | Now on | LIGO, Virgo and KAGRA | Whether any black hole is lighter than the Sun |
+| Now on | [X-ray and laser labs](https://arxiv.org/abs/2611.04531) | Whether strong fields make empty space act on light, as they should around a magnetar |
+| No date yet | [Sound in chilled atoms](https://arxiv.org/abs/2609.14155) | Whether clearing out some of the jitter speeds things up. In atoms the effect should be about 10²⁸ times bigger than with light |

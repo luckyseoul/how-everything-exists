@@ -1,6 +1,6 @@
 # Papers behind each link
 
-On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14,404 papers. About 200 abstracts were read, and the dozen papers that carry the most weight were opened in full text. The ones that shaped the chain are listed here by link, with what helps it and what cuts against it.
+On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14,404 papers. About 200 abstracts were read, and the dozen papers that carry the most weight were opened in full text. The ones that shaped the chain are listed here by link, with what helps it and what cuts against it. Nine more searches that evening, on what empty space does, brought the count to 14,757.
 
 ## 1. Nothing and everything
 
@@ -48,6 +48,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Balkenhol and co-authors, 2025](https://arxiv.org/abs/2512.10613): burst waves stay below 0.034, and the tilt moves from 0.968 to 0.973 once galaxy distances are added.
 - [Nemtinova and co-authors, 2026](https://arxiv.org/abs/2612.16093): tightens the wave limit to 0.033.
 - [Hawking, 1985](https://inspirehep.net/literature/214363): a beginning with no edge is smooth while small, which gives time its direction.
+- [Zhang and co-authors, 2026](https://arxiv.org/abs/2608.20311): pictures of quantum jitter in a sheet of atoms at its lowest state, as strong at each size as theory says.
 - [Egan and Lineweaver, 2009](https://arxiv.org/abs/0909.3983): how much disorder the universe holds now, and the most it can hold.
 
 **Cuts against**
@@ -92,6 +93,15 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Zhang, 2026](https://arxiv.org/abs/2612.04947): a review that says a changing dark energy hasn’t been detected yet.
 - [Cai and Wang, 2026](https://arxiv.org/abs/2606.20434): space near us seems to be spreading faster than this picture allows.
 
+**Does empty space’s own jitter push?**
+
+- No: [Volovik, 2006](https://arxiv.org/abs/gr-qc/0604062): in a quantum liquid left alone the jitter adds nothing, and only disturbances count.
+- No: [Maggiore, 2010](https://arxiv.org/abs/1004.1782): Einstein’s theory already leaves out the energy of empty flat space. What the stretching adds is about the right size, but it fades too fast to be the push we see.
+- No: [Finazzi, Liberati and Sindoni, 2011](https://arxiv.org/abs/1103.4841): in a cold-atom model with its own simple gravity, the stand-in for dark energy comes from the few atoms knocked out of the shared state. Counting all the jitter gives the wrong answer.
+- Allowed: [Carballo-Rubio, Garay and García-Moreno, 2022](https://arxiv.org/abs/2207.08499): one version of Einstein’s theory leaves the jitter out by design, and no other difference between the two has turned up.
+- Yes, unless someone says why not: [Polchinski, 2006](https://arxiv.org/abs/hep-th/0603249): jitter inside atoms has weight, to about one part in a million, so leaving it out of empty space needs a reason.
+- A lead on the size: [Klinkhamer and Volovik, 2011](https://arxiv.org/abs/1102.3152): a push that has run down steadily since the start would be about as weak as the one we see.
+
 ## 5. The jolt, matter and neutrinos
 
 **Helps**
@@ -99,6 +109,8 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Parker, 1969](https://inspirehep.net/literature/55157): worked out how an expanding universe creates particles.
 - [Viermann and co-authors, 2022](https://arxiv.org/abs/2202.10399): cold atoms that mimic an expanding universe make pairs of particles.
 - [Kolb and Long, 2023](https://arxiv.org/abs/2312.09042): a review of what the expansion could have made.
+- [STAR Collaboration, 2026](https://arxiv.org/abs/2506.05499): pairs knocked out of empty space at Brookhaven keep matching spins, at 4.4 sigma, and lose the match when they come out far apart.
+- [Liu and Tu, 2026](https://arxiv.org/abs/2606.17240): one model fits the Brookhaven results together with an early version of the LHC ones. Tu is on the Brookhaven team.
 - [Hashiba and Yokoyama, 2019](https://arxiv.org/abs/1905.12423): one push plus three neutrino partners covers the burst, dark energy, dark matter and the matter excess.
 - [Fujikura, Hashiba and Yokoyama, 2022](https://arxiv.org/abs/2210.05214): the same chain, with the Higgs field making the heat.
 - [Opferkuch, Schwaller and Stefanek, 2019](https://arxiv.org/abs/1905.06823) and [Laverda and Rubio, 2023](https://arxiv.org/abs/2307.03774): how a field that feels curved space can heat the universe.
@@ -110,6 +122,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 **Cuts against**
 
+- [CMS Collaboration, 2026](https://arxiv.org/abs/2612.33371): the LHC looked for the same matching pairs and didn’t find them.
 - [Machado and Pinheiro, 2026](https://arxiv.org/abs/2611.13629): the ordering hint comes from small preferences that partly disagree.
 
 **Rivals**
@@ -175,7 +188,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Kahana, 2026](https://doi.org/10.3390/life16050837): being able to form on early Earth doesn’t show that RNA came first.
 - [Black, 2026](https://doi.org/10.1002/bies.70207): a team of peptides, RNA and membranes may have come before any self-copier.
 
-## 10. Rules, gravity and witnesses
+## 10. Rules, gravity, light and witnesses
 
 - [Müller, 2017](https://arxiv.org/abs/1712.01826): start from a witness alone, and a world with simple laws appears around it.
 - [Chiribella, D’Ariano and Perinotti, 2012](https://arxiv.org/abs/1209.5533): quantum rules follow from a few plain statements about information.
@@ -184,6 +197,10 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Van Raamsdonk, 2010](https://arxiv.org/abs/1005.3035): space held together by shared quantum links.
 - [Chen and co-authors, 2018](https://arxiv.org/abs/1808.07388) and [Ciampini and co-authors, 2018](https://arxiv.org/abs/1803.01913): lab tests of how records turn a quantum blur into a shared fact.
 - [Bose and co-authors, 2025](https://arxiv.org/abs/2509.01586): the planned test of whether gravity is quantum.
+- [Latorre, Pascual and Tarrach, 1994](https://arxiv.org/abs/hep-th/9408016): how fast light crosses disturbed empty space depends only on how its energy differs from undisturbed space.
+- [Beenakker, 2026](https://arxiv.org/abs/2609.14155): how much faster light should go between two mirrors, and how to look for the same thing with sound in cold atoms, where it’s about 10²⁸ times bigger.
+- [Stewart and co-authors, 2026](https://arxiv.org/abs/2509.19446): a magnetar’s X-rays look the way they should if its field makes empty space slow light down.
+- [Taverna and co-authors, 2026](https://arxiv.org/abs/2601.15452): the same X-rays can be explained without that, so they can’t settle it.
 
 ## 11. Atoms, stars and planets
 
