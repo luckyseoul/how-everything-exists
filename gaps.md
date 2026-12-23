@@ -36,7 +36,7 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 1. **One slope, start to finish.** Integrate the field through the burst, the jolt, the long wait and today, then score it against the table above.
 2. **A third partner with no helper.** Work out what it would have to weigh for the jolt alone to make all the dark matter. There are two leads under link 4, and if either works, the chain needs one guess less.
 3. **Better fits.** The fits squeeze the oldest light into three numbers. Rerun them with the full sky maps. That is a job for the lab machine.
-4. **Rescan every month.** Run `python3 scan/scan.py --since <last scan date> --add`, read what matters, and update [papers.md](papers.md).
+4. **Rescan every month.** Run `python3 scan/scan.py --since 2026-12-23 --add`, moving the date up to the last scan each time. Read what matters and update [papers.md](papers.md).
 
 ## Answers waiting for a test
 
@@ -106,7 +106,7 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 ## The case against
 
 - The fade and the curve are 2 to 3 sigma hints. Physicists usually wait for 5.
-- The usual formula, with dark energy growing and then fading, fits slightly better in four of our five fits.
+- The usual formula, with dark energy growing and then fading, comes out slightly ahead in four of our five fits.
 - [A sharper map](https://arxiv.org/abs/2608.31136) brought both hints down to about 2 sigma.
 - [One paper](https://arxiv.org/abs/2604.23492) finds the curve disappears in more flexible models.
 - [Dark matter and dark energy trading energy](https://arxiv.org/abs/2601.07361) fits as well or better, with no fading leftover at all.

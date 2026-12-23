@@ -22,7 +22,6 @@ Newest first. Add an entry when you stop, saying what changed, what you learned,
 
 - The oldest light goes into the fits as three numbers, not the full sky maps.
 - The range for the burst's waves, 0.003 to 0.009, holds for the simplest one-dial models only.
-- The dates for ideas marked "by Dec 19" in [log.md](log.md) are the latest they could be.
 
 **Where the live versions are**
 

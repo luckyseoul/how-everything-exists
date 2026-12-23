@@ -1,6 +1,6 @@
 # Where the ideas came from
 
-A dated record of what was proposed, by whom, and what happened to it. "Nick" is Nicholas Perry. "Claude" is the AI he worked it out with. Dates are 2026.
+A dated record of what was proposed, by whom, and what happened to it. "Nick" is Nicholas Perry. "Claude" is the AI he worked it out with. Dates are 2026, and "by Dec 19" means that day at the latest.
 
 ## Before this framework
 
