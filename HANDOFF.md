@@ -10,6 +10,8 @@ Newest first. Add an entry when you stop, saying what changed, what you learned,
 
 **Keep in mind.** "Before" is fine for our own universe and wrong for the whole.
 
+**Also raised.** A maker or simulator, a loop where the end makes the start, and a visitor that sets universes off along its path. They are in [log.md](log.md) under "Possible, but not in the framework".
+
 **Next.** Still job 1.
 
 ## December 23, 2026, evening: empty space

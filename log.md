@@ -52,6 +52,17 @@ Don't reopen these without new evidence.
 | Black holes turn matter back into dark energy | Papers | Dec 23 | It would have closed the loop, but the data reject it at over 10 sigma |
 | A burst with no new push at all | Papers | Dec 23 | It needs a billion or more hidden kinds of particle |
 
+## Possible, but not in the framework
+
+Nothing rules these out. None of them takes a guess away, so they stay here until one does.
+
+| Idea | From | Raised | Where it stands |
+| --- | --- | --- | --- |
+| A maker or a simulator set our universe off | Nick | Dec 23 | Possible for ours, with no known way to tell. It can't explain the whole, because it would be part of it. By the witness rule, a simulated universe would be as real as any |
+| A timeless reason the whole can come apart | Nick | Dec 23 | It would sit in the gap about why there are rules. The framework can't say yes or no |
+| The end makes the start, as in Asimov's "The Last Question" | Nick | Dec 23 | A loop, not a cycle. With no clock outside, it isn't a paradox. [Gott and Li](https://arxiv.org/abs/astro-ph/9712344) explored a version in 1997. Our chain ends with nothing left that could do it |
+| Something crossing an older sky set universes off along its path. Nick pictured a snake-shaped creature of tachyon energy | Nick, with the trail worked out by Claude | Dec 23 | [A black hole can set off a stuck state early](https://arxiv.org/abs/1401.0017), on paper. To leave a string of universes the visitor would have to outrun light, or the first one it set off would swallow it. Our nearest neighbors would then sit in a line, with bump marks on opposite sides of the sky. No mark has been found, and nothing faster than light has ever been seen |
+
 ## Versions
 
 | Date | What changed |
