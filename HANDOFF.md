@@ -10,7 +10,7 @@ Newest first. Add an entry when you stop, saying what changed, what you learned,
 
 **Keep in mind.** "Before" is fine for our own universe and wrong for the whole.
 
-**Also raised.** A maker or simulator, a loop where the end makes the start, and a visitor that sets universes off along its path. They are in [log.md](log.md) under "Possible, but not in the framework".
+**Also raised.** A maker or simulator, a loop where the end makes the start, a visitor that sets universes off along its path or is the bubble's own edge, and a string wound so tight that time can't start until it loosens. They are in [log.md](log.md) under "Possible, but not in the framework".
 
 **Next.** Still job 1.
 
