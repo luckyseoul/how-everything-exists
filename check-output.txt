@@ -33,6 +33,7 @@ Light
   ok   light falls short at Earth's surface: 1.4e-09
   ok   light falls short at the Sun's surface: 4.2e-06
   ok   light falls short at a neutron star, 1.4 Suns, 12 km: 0.34
+  ok   when light crossed a gas cloud at redshift 1.15: 8.5 billion years ago
   ok   a magnetar's field, at its waist and its poles: 1.4e-03 and 3.3e-03
   ok   gain between mirrors a micrometer apart: 1.6e-32
   ok   strikes on an electron at one second: 1e+17 a second
@@ -64,6 +65,8 @@ The fits (fits/results.jsonl, fits/profiles.json, fits/curves.csv)
 
 One dial, two ends
   ok   gravitational waves from the fade rate: 0.0030 to 0.0090, best 0.0045
+  ok   new quantum states, first ten tries against the rest: 0.98 ± 0.12 in 200 circuits
+  ok   the first try alone, sigma from random: 3.2
   ok   tilt of the ripples: 0.9675 to 0.9697
 
 Endings and odds

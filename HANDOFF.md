@@ -2,6 +2,20 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 23, 2026, night: the rules are a response
+
+**What was learned.** Nick's idea: the rules are a response, and may not have been known before the action took place. It holds up. A rule says what one thing does to another, so with nothing apart it has nothing to say. Staying undivided would take a rule, so nothing had to set it off. That was the last of the first mover.
+
+It also caught the framework contradicting itself. The Outside section said that not even a rule keeps the nothing empty, and the list of gaps said the undivided state already follows quantum rules. The first one stands.
+
+**What changed.** The Outside section of `framework.md` has two new paragraphs. Gap 5 is now "why the rules hold", meaning why the same push gets the same answer twice. `papers.md` has four new entries, two of them against. The live document matches.
+
+**What was tested.** Gap 5 had no known test. Lee Smolin suggested one in 2012, and Google's 2019 quantum computer data can run it: does a state that has never existed follow the rules on its first few tries? In 200 of them it does, as far back as the record goes. The code and the numbers are in [first-tries](first-tries/README.md). It takes 2.2 GB and a couple of minutes.
+
+**Keep in mind.** This rules out settling that is still going on. It says nothing about the start.
+
+**Next.** Still job 1.
+
 ## December 23, 2026, later that evening: no "before"
 
 **What was learned.** Nick said the start still needs a first mover. It can't have one that came first, because moving something takes separation and time, and those are the things being started. By his own witness rule, a nothing that never came apart never existed. So nothing isn't what came before. It's what the whole looks like from outside. Nick agreed.

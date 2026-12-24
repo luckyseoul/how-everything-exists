@@ -4,3 +4,8 @@ fits/data/
 scan/*.db
 graphic/out/main-phone.png
 graphic/out/.*.html
+
+first-tries/data/
+first-tries/w/
+first-tries/answers
+first-tries/order

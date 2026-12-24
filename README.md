@@ -31,6 +31,7 @@ Only two parts of the chain haven't been seen: one push that fades, and three pa
 | [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
 | `check.py` | Recomputes every number the framework calls its own |
 | `fits/` | Dark energy and the curve of space, fitted to public data |
+| `first-tries/` | A test of whether brand-new quantum states follow the rules from the first try. They do |
 | `scan/` | The 281 paper searches, the 14,757 papers they found, and a script that finds new ones |
 | `figures/`, `graphic/` | The drawings, and the code that makes them |
 | `workings/` | Earlier calculations, kept as they were run |
@@ -51,6 +52,8 @@ python3 fits/fit.py           # about a minute on two cores; needs gcc
 python3 fits/profiles.py      # error bars
 python3 fits/floor.py         # how much of the push could be a floor that never fades
 python3 figures/draw.py       # redraws the chain and the chart
+
+./first-tries/run.sh          # 2.2 GB of public quantum computer runs, then about two minutes
 
 python3 scan/scan.py --since 2026-12-23    # papers that came out after the last scan
 ~~~

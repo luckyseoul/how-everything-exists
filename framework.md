@@ -51,7 +51,15 @@ So there is no first step to trigger. The whole never changes from outside, and 
 
 The witness rule says the same. If existence needs a witness, a nothing that never came apart has none, so it never existed on its own. The only start that can exist is one already coming apart, because each side witnesses the other. [John Wheeler](https://link.springer.com/doi/10.1007/978-94-010-1141-9_1) had a cousin of this idea in 1977: a universe that grows its own observers, who make it real.
 
-From outside there are no forces, so nothing is held still, balanced or pushed. Not even a rule keeps it empty, because a rule would already be something. That sets what the inside can look like:
+From outside there are no forces, so nothing is held still, balanced or pushed. Not even a rule keeps it empty, because a rule would already be something.
+
+The rules come with the parting. A rule says what one thing does to another, so with nothing apart there’s nothing for it to say. Rules are a response. That settles the last of the first mover, too: staying undivided would take a rule, and from outside there isn’t one.
+
+[The calculation behind the single state](https://arxiv.org/abs/2501.02359) agrees on paper. With no witness, there’s nothing for quantum rules to work on. With one inside, they show up, and the more there is to the witness, the closer they come to exact. [Lee Smolin](https://arxiv.org/abs/1205.3707) goes a step further: the first few times something new happens, no law covers it, and the law is what the repeats settle into.
+
+If so, the settling was over long ago. [Google’s quantum computer runs](https://zenodo.org/records/4458289) made states that had almost certainly never existed, and in the 200 we checked, the rules held from the first tries on record.
+
+Two things hold without any rule, because they’re part of what being apart means:
 
 - **It has to add up to nothing.** Any leftover would need its own cause. Equal and opposite isn’t a law that came later. It’s the only way it can be.
 - **It takes two sides.** One thing alone isn’t different from anything.
@@ -300,7 +308,7 @@ Four links have a worked-out answer that is waiting for a test:
 
 Four holes have no answer yet:
 
-1. **Why there are rules.** The undivided state already follows quantum rules, and they are what lets it come apart. If there is a first mover, that’s where it lives. The nearest try [starts from a witness alone](https://arxiv.org/abs/1712.01826) and finds simple laws appearing around it.
+1. **Why the rules hold.** Rules can be a response to the parting, so none has to sit outside it. But something makes the same push get the same answer every time, and nobody knows what. The nearest tries [start from a witness alone](https://arxiv.org/abs/1712.01826) or [let the past set the odds](https://arxiv.org/abs/1205.3707), and each still needs one rule to get going.
 2. **Why the receipt is so small.** Leaving field jitter out of the count would remove the worst of the mismatch, but nobody can say why what’s left is the size it is. Survivor bias misses by about 500. [One idea treats it as the remainder of a near-perfect cancellation](https://arxiv.org/abs/astro-ph/0209274) and gets the size about right, but it [has trouble with the oldest light](https://arxiv.org/abs/2307.13743).
 3. **How chemistry became life.** Many of the joints have been shown in a lab, one at a time, but never the whole run.
 4. **What is inside a black hole.** Light goes in, but none comes back to say.
@@ -342,4 +350,4 @@ Standard results, used without opening a page:
 - The temperatures and times for quarks, nuclei and atoms, how stars build elements up to iron, and where elements and dead stars give out.
 - The one-in-a-billion matter surplus, how carbon and oxygen depend on the nuclear glue, and the size and mass of the simplest lab-grown cell.
 
-Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, and the 10¹²⁴.
+Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the first tries of 200 new quantum states, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, and the 10¹²⁴.

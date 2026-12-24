@@ -119,6 +119,8 @@ head('Light')
 for name, M, R, say, tol in (("Earth's surface", 5.972e24, 6.371e6, 1.4e-9, .02), ("the Sun's surface", Msun, 6.957e8, 4.2e-6, .02), ('a neutron star, 1.4 Suns, 12 km', 1.4*Msun, 1.2e4, 1/3, .05)):
     f = 2*G*M/(R*c*c)
     check('light falls short at '+name, f'{f:.2g}', near(f, say, tol), '1.4 parts in a billion', '4 parts in a million', 'About a third')
+gas = integrate.quad(lambda x: 1/((1+x)*E(x)), 0, 1.15)[0]/H0/yr/1e9
+check('when light crossed a gas cloud at redshift 1.15', f'{gas:.1f} billion years ago', 8 < gas < 9, 'over 8 billion years ago', page=GAPS)
 alpha = 7.2973525693e-3
 
 
@@ -218,6 +220,11 @@ r = {}
 for name, v in (('low', lam['best']+lam['plus']), ('best', lam['best']), ('high', lam['best']-lam['minus'])):
     r[name] = 12*(2/(3*v*v))/63**2                    # alpha = 2/(3 lambda^2), r = 12 alpha/N^2, N = 63
 check('gravitational waves from the fade rate', f"{r['low']:.4f} to {r['high']:.4f}, best {r['best']:.4f}", round(r['low'], 3) == .003 and round(r['high'], 3) == .009, '0.003 to 0.009 of the ripples’ power')
+first = json.load(open(os.path.join(HERE, 'first-tries', 'first.json')))
+match, spread, _ = first['first']['10']
+check('new quantum states, first ten tries against the rest', f"{match:.2f} ± {spread:.2f} in {first['circuits']} circuits", round(match, 2) == .98 and round(spread, 2) == .12 and first['circuits'] == 200 and round(match/spread) == 8, '0.98 ± 0.12', 'about 8 sigma from random', page=GAPS)
+check('the first try alone, sigma from random', f"{first['first']['1'][0]/first['first']['1'][1]:.1f}", first['first']['1'][0]/first['first']['1'][1] > 3, 'in the 200 we checked, the rules held from the first tries on record')
+
 tilt = [1-2/N for N in (61.5, 66)]                    # restart temperature 1e8 down to 1e2 GeV
 check('tilt of the ripples', f'{tilt[0]:.4f} to {tilt[1]:.4f}', round(tilt[0], 3) == .967 and round(tilt[1], 3) == .970, '0.967 to 0.970')
 

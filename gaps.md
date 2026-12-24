@@ -72,12 +72,14 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 
 ## No answer yet
 
-### 5. Why there are rules
+### 5. Why the rules hold
 
-- **Have:** [Müller](https://arxiv.org/abs/1712.01826) starts from a witness alone and finds a world with simple laws. It still takes one rule to get going, about how a witness should bet on what comes next.
-- **Missing:** why the undivided state follows quantum rules, or any rules. This is all that's left of the first mover: a reason it can come apart at all. A mover that acted first is out, because acting on something takes separation and time.
-- **Would settle it:** no known test.
-- **Next:** leave it until there is a new idea.
+- **Have:** half an answer, from Nick: the rules are a response. A rule says what one thing does to another, so with nothing apart there is nothing for it to say. [The calculation behind the single state](https://arxiv.org/abs/2501.02359) agrees on paper. Quantum rules only have something to work on once there is a witness inside, and they are only as sharp as the witness is big.
+- **What it buys:** the last of the first mover. Staying undivided would take a rule, and from outside there isn't one. It also fixes a contradiction. The framework said that not even a rule keeps the nothing empty, and then, in the list of gaps, that the undivided state already follows quantum rules.
+- **What it has to get past:** the rules don't look made up as they go. [Light that crossed a gas cloud over 8 billion years ago](https://arxiv.org/abs/2112.05819) shows electromagnetism at the same strength, to a few parts in a million, so any settling was done long before that. Brand-new states don't show it either. Google's quantum computer [made about a thousand in 2019](https://zenodo.org/records/4458289) and kept every try in order. We checked 200, and [the first ten tries](first-tries/README.md) matched the rules 0.98 ± 0.12 times as well as the rest did, about 8 sigma from random.
+- **Missing:** why the same push gets the same answer the second time. [Müller](https://arxiv.org/abs/1712.01826) starts from a witness alone and finds a world with simple laws, but it takes one rule about how a witness should bet on what comes next. [Smolin](https://arxiv.org/abs/1205.3707) needs one too: do what was done before.
+- **Would settle it:** the same test on states that are known to be on their very first try. Google may have run some of these in practice first.
+- **Next:** watch for a run that logs every try from the start. Otherwise leave it until there is a new idea.
 
 ### 6. Why the receipt is so small
 

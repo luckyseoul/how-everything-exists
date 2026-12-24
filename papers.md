@@ -6,7 +6,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 **Helps**
 
-- [Harlow, Usatyuk and Zhao, 2025](https://arxiv.org/abs/2501.02359): a closed universe has one state, yet anyone inside still sees ordinary quantum physics.
+- [Harlow, Usatyuk and Zhao, 2025](https://arxiv.org/abs/2501.02359): a closed universe has one state, yet anyone inside still sees ordinary quantum physics. The more there is to the observer, the closer it comes to exact.
 - [Abdalla and co-authors, 2025](https://arxiv.org/abs/2501.02632): counted from an observer’s point of view, the one state opens into an enormous number.
 - [Blommaert, Kudler-Flam and Urbach, 2025](https://arxiv.org/abs/2505.14771): with an observer added, the starting state is an even mix of everything.
 - [Abdalla and co-authors, 2026](https://arxiv.org/abs/2602.02682): the odds of any closed universe come out at nearly 1, or exactly 1.
@@ -192,6 +192,10 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 ## 10. Rules, gravity, light and witnesses
 
 - [Müller, 2017](https://arxiv.org/abs/1712.01826): start from a witness alone, and a world with simple laws appears around it.
+- [Smolin, 2012](https://arxiv.org/abs/1205.3707): a state that has never existed has no law to follow, and enough repeats make one. It comes with a test.
+- [Blum and Furlan, 2022](https://arxiv.org/abs/2206.14664): how John Wheeler came to think that the laws of physics aren’t permanent.
+- [Murphy, Molaro and Leite, 2022](https://arxiv.org/abs/2112.05819): electromagnetism had the same strength over 8 billion years ago, to a few parts in a million. That cuts against rules that are still settling.
+- [Google and co-authors, 2019](https://www.nature.com/articles/s41586-019-1666-5): brand-new quantum states came out as the usual rules predict. That cuts against it too. Every try is [public](https://zenodo.org/records/4458289), so we checked the first few ourselves.
 - [Chiribella, D’Ariano and Perinotti, 2012](https://arxiv.org/abs/1209.5533): quantum rules follow from a few plain statements about information.
 - [Alexander and co-authors, 2021](https://arxiv.org/abs/2104.03902): the universe as something that learns its own laws.
 - [Jacobson, 2015](https://arxiv.org/abs/1505.04753): gravity from a balance between parts.
