@@ -76,7 +76,9 @@ Not everyone accepts the single state. [A rival calculation](https://arxiv.org/a
 - **It wears out.** [Quantum effects](https://arxiv.org/abs/1701.08776) give every stuck state a finite life.
 - **It had a start.** [A region that has always been growing](https://arxiv.org/abs/2604.20809) can’t reach back forever.
 
-Letting go has odds but no trigger, the way a uranium atom decays at no particular moment. The parting doesn’t release the forces, it makes them:
+Letting go has odds but no trigger, the way a uranium atom decays at no particular moment. A stand-in does it in the lab: [chilled atoms held in a stuck state](https://arxiv.org/abs/2305.05225) let go by growing bubbles, the way the theory says they should.
+
+The parting doesn’t release the forces, it makes them:
 
 - **Light is what breaks loose.** Its gravity pulls. At that heat every particle moves at nearly light speed and pulls the way light does, so all of it counts.
 - **Dark energy is what stays put.** Its gravity pushes. It’s perfectly even, it doesn’t clump or move, and nobody can see it, which is how the undivided state would look.
@@ -292,6 +294,8 @@ The idea has a track record, and it is mixed:
 Survivor bias also changes how to read one clue. Life started early on Earth, which sounds like a sign that it’s easy, but we would only be here to notice if it had.
 
 [An analysis that allows for this](https://arxiv.org/abs/2504.05993) still favors a fast start on planets like ours, by about 13 to 1. It also says such planets may be rare. So the luck may sit one layer up, in the planet.
+
+The same filter hides one danger. The Higgs field may be stuck a little above its lowest setting, and if it ever let go, a bubble would go off inside our own universe. Its edge would come at nearly light speed, with no warning, and nothing like our atoms could exist behind it. Being here after 13.8 billion years doesn’t show it’s rare, because only survivors are around to check. [Allowing for that](https://arxiv.org/abs/astro-ph/0512204), it comes less than once in a billion years, and [the standard numbers](https://arxiv.org/abs/1707.08124) put it around 10¹³⁹ years off, long after the last black holes are gone.
 
 One thing can be checked. A bump would leave a round mark on the oldest light, and [a search of that light](https://ar5iv.labs.arxiv.org/html/1012.3667) found no need for one. That doesn’t rule the idea out.
 

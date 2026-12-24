@@ -2,6 +2,12 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 23, 2026, late: a bubble inside our own universe
+
+**What changed.** Nick sent [a video about false vacuum decay](https://www.youtube.com/watch?v=UPRpsqS7XkU), and it showed two holes. The step where a region lets go had no lab evidence beside it. Now it has a stand-in: chilled atoms that let go by growing bubbles. And nothing said whether a bubble could go off inside ours. The part on survivor bias in `framework.md` now does. `papers.md` has three new entries, and the live document matches.
+
+**Next.** Still job 1.
+
 ## December 23, 2026, night: the rules are a response
 
 **What was learned.** Nick's idea: the rules are a response, and may not have been known before the action took place. It holds up. A rule says what one thing does to another, so with nothing apart it has nothing to say. Staying undivided would take a rule, so nothing had to set it off. That was the last of the first mover.

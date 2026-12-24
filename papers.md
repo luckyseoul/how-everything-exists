@@ -32,6 +32,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Bedroya and Vafa, 2019](https://arxiv.org/abs/1909.11063): a proposed rule that forbids long-lived stuck states and allows short ones.
 - [Ooguri and co-authors, 2018](https://arxiv.org/abs/1810.05506): ties a similar ban to the limit on how much a region of space can hold.
 - [Dvali, Gomez and Zell, 2017](https://arxiv.org/abs/1701.08776): quantum effects give every stuck state a finite life.
+- [Zenesini and co-authors, 2023](https://arxiv.org/abs/2305.05225): chilled atoms held in a stuck state let go by growing bubbles, as the theory says. Heat gave the nudge more than quantum jitter did.
 - [Kinney, 2026](https://arxiv.org/abs/2604.20809): an expanding universe can’t reach back forever, and neither can a leading cyclic model.
 - [McNamara and Vafa, 2019](https://arxiv.org/abs/1909.10355): argues that in a consistent theory no kind of space is cut off from the rest.
 - [Harlow and Ooguri, 2018](https://arxiv.org/abs/1810.05337): quantum gravity protects no exact count except those tied to a force, so matter is free to win.
@@ -162,6 +163,8 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Weinberg, 1987](https://inspirehep.net/literature/22604) and [Martel, Shapiro and Weinberg, 1997](https://arxiv.org/abs/astro-ph/9701099): survivor bias makes a small, nonzero dark energy a reasonable thing to find.
 - [Ahmed and co-authors, 2002](https://arxiv.org/abs/astro-ph/0209274): dark energy as the small remainder of a near-perfect cancellation.
 - [Kipping, 2025](https://arxiv.org/abs/2504.05993): life likely starts fast on planets like Earth, by about 13 to 1.
+- [Tegmark and Bostrom, 2005](https://arxiv.org/abs/astro-ph/0512204): a clean record doesn’t show we’re safe, because only survivors keep records. Allowing for that, a wipeout comes less than once in a billion years.
+- [Andreassen, Frost and Schwartz, 2017](https://arxiv.org/abs/1707.08124): if the Higgs field is stuck, it should stay that way for about 10¹³⁹ years.
 
 **Cuts against**
 
