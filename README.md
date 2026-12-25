@@ -2,7 +2,7 @@
 
 Nicholas Perry ([ORCID 0009-0006-4412-4445](https://orcid.org/0009-0006-4412-4445)) · Council Bluffs, Iowa · started November 2026
 
-A speculative framework that runs from nothing to first life in one chain. It keeps as much as science can currently back up, and every guess is marked as a guess.
+A speculative framework that runs from nothing to first life in one chain, and on to the end. It keeps as much as science can currently back up, and every guess is marked as a guess.
 
 **This is a private working copy and isn't ready to publish.** Four links have an answer on paper that nobody has tested, and four are still open. [gaps.md](gaps.md) is the list to work from.
 
@@ -15,7 +15,8 @@ A speculative framework that runs from nothing to first life in one chain. It ke
 3. Dark energy is the receipt, the part that never separated.
 4. Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell.
 5. Black holes take some of it partway back. Space spreads the rest until it's thin, even and dark.
-6. Ours is one universe among many, and the whole is far older than our 13.8 billion years.
+6. It ends when nothing is left within reach of anything else. That's worked out from our own fits, and it assumes the push fades all the way to zero.
+7. Ours is one universe among many, and the whole is far older than our 13.8 billion years.
 
 Only two parts of the chain haven't been seen: one push that fades, and three partners for the neutrinos. Three smaller guesses come with them.
 
@@ -52,6 +53,7 @@ python3 fits/fit.py           # about a minute on two cores; needs gcc
 python3 fits/profiles.py      # error bars
 python3 fits/floor.py         # how much of the push could be a floor that never fades
 python3 fits/neutrinos.py     # how heavy the neutrinos can be if the push only fades; about ten minutes
+python3 fits/future.py        # runs the fits forward to the end; a few seconds
 python3 figures/draw.py       # redraws the chain and the chart
 
 ./first-tries/run.sh          # 2.2 GB of public quantum computer runs, then about two minutes

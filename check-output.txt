@@ -69,6 +69,13 @@ The fits (fits/results.jsonl, fits/profiles.json, fits/curves.csv)
   ok   the push is down over 12 billion years: 9.4%
   ok   it only ever falls: True
   ok   how much worse with a floor of 90% and 100%: 0.84 and 3.88 in chi2
+  ok   push at half strength: 37.1 billion years
+  ok   time between hits on a stray electron now: 3869 years
+  ok   hits left on it, and the last one: 1.43e+06, 156 billion years
+  ok   nearest groups of galaxies out of reach: 563 billion years
+  ok   the same three with every set: ['26 to 78', '104 to 252', '206 to 2864']
+  ok   falling back together with a floor below zero: ['-1000%: 54', '-300%: 59', '-100%: 81', '-50%: 105']
+  ok   and only then: every floor at or above zero grows forever
   ok   the usual formula peaks: 4.5 billion years ago
 
 One dial, two ends

@@ -17,13 +17,13 @@ from universe import CONSTANT, FADING, HERE
 
 SET = 'DES-Dovekie'
 sn = SN(SET)
-SHARES = [-1, -.5, 0, .25, .5, .75, .85, .9, .95, 1]
+SHARES = [-10, -3, -1, -.5, 0, .25, .5, .75, .85, .9, .95, 1]
 BASE, STEP = [.676, .02228, .1416, .0028], [.008, .0001, .0006, .001]
 
 
 def point(share):
     best = None
-    for lam in ([] if share == 1 else [.5, 1.5, 4.]):     # several starts for how steep the slope is
+    for lam in ([] if share == 1 else [.67/(1-share), .5, 1.5] if share < 0 else [.5, 1.5, 4.]):     # several starts for how steep the slope is
         x0 = np.array(BASE+[lam])
         sx = np.vstack([x0]+[x0+np.eye(5)[k]*s for k, s in enumerate(STEP+[.4*lam])])
         o = minimize(lambda y: chi2(list(y)+[share], FADING, True, sn), x0, method='Nelder-Mead',

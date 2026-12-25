@@ -37,6 +37,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | A push that only fades, in an open bubble, fits the data | Claude's fits, and papers from 2025 | Dec 23 | Kept. It took away the main evidence against the receipt |
 | The quantum part isn't a separate rulebook. Undivided, parted but not hit, and hit are three stages of one | Nick raised the mismatch, Claude worked out the stages | Dec 25 | In, as "Where the quantum part fits". It adds no new part. Two holes came with it: why one outcome turns up, and how gravity joins in |
 | The nothing has zero dimensions. A dimension is one way to be apart, so parting makes them | Nick suggested calling it the 0th dimension | Dec 25 | In, under "Outside". It also squares his first picture of the nothing, everything still and evenly spread, with everything in one spot: with no distance they're the same. Why there are four went under survivor bias |
+| We have the math to predict the end of this universe | Nick | Dec 25 | In, as "How it ends". He was right: our own fits run forward, and our count of hits runs forward with them. The universe is over when the last record gets made. It hangs on the floor sitting at zero, and the data can't tell yet |
 
 ## What was dropped, and why
 
@@ -83,4 +84,4 @@ Nothing rules these out. None of them takes a guess away, so they stay here unti
 | Dec 23 | 272 paper searches, five fits, two unseen parts in place of a guess at every gap. This repo |
 | Dec 23, evening | Three results on empty space that Nick sent. The jitter left out of the receipt, and a fit with the floor left free. "Before" became "outside" |
 | Dec 24 | Gemini's review, checked point by point. Two supports dropped, the energy books and the neutrinos reworded, a new fit for the neutrinos' weight, and three smaller guesses out in the open |
-| Dec 25 | A section on where the quantum part fits, and a Word copy for Nick |
+| Dec 25 | Where the quantum part fits, how many dimensions the nothing has, and an ending worked out from our own fits. A Word copy for Nick |

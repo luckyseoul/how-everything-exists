@@ -12,6 +12,16 @@ Newest first. Add an entry when you stop, saying what changed, what you learned,
 
 **Then a thought experiment.** Nick wondered what other dimensions could exist. Following his logic turned up a published idea that might replace both unseen parts with one hidden dimension about a micron wide. It has a serious catch, so it's in the log and in the order of work as job 3, and not in the framework.
 
+**Then the ending.** Nick wanted to know about major gaps, and said we have the math to predict the end. The framework had no ending, and he was right about the math. `fits/future.py` runs the fits forward:
+
+- The push is down to half in about 37 billion years, and space keeps spreading faster.
+- A stray electron gets its last hit from the oldest light in about 160 billion years.
+- The nearest galaxies outside our group are out of reach in about 560 billion.
+- By the witness rule, it's over when the last record gets made.
+- A floor below zero would end it in a crunch, and the data fit that about as well. The floor is now a row in the table of things that would break the framework.
+
+The run was checked with a second clock and against the C code. Both agree.
+
 **Nick works from a Word file.** It's an export of both tabs of the live document, sent to him in the chat. Send a new one when the framework changes.
 
 **Next.** Still job 1.

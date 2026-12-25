@@ -156,6 +156,13 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Steinhauer, 2015](https://arxiv.org/abs/1510.00621) and [Muñoz de Nova and co-authors, 2018](https://arxiv.org/abs/1809.00913): a stand-in made of cold atoms leaks the way black holes should.
 - [Almheiri and co-authors, 2020](https://arxiv.org/abs/2006.06872) and [Raju, 2020](https://arxiv.org/abs/2012.05770): what falls in is still recorded outside.
 
+**How it ends**
+
+- [Adams and Laughlin, 1997](https://arxiv.org/abs/astro-ph/9701131): star making and the smallest stars both give out after about 100 trillion years. Black holes go last.
+- [Nagamine and Loeb, 2002](https://arxiv.org/abs/astro-ph/0204249): with a constant push, every galaxy not bound to ours ends up out of reach.
+- Against: [Luu, Qiu and Tye, 2025](https://arxiv.org/abs/2506.24011): the same data can fit a floor below zero, and then everything falls back together about 20 billion years from now.
+- Against: [Andrei, Ijjas and Steinhardt, 2022](https://arxiv.org/abs/2201.07704): a push that runs down far enough below zero could end the growth soon.
+
 **Do they feed dark energy?**
 
 - For: [Farrah and co-authors, 2023](https://arxiv.org/abs/2302.07878), [Croker and co-authors, 2024](https://arxiv.org/abs/2405.12282), [Ahlen and co-authors, 2025](https://arxiv.org/abs/2504.20338).

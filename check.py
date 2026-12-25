@@ -230,7 +230,19 @@ check('the push is down over 12 billion years', f'{100*fall:.1f}%', curve[-1][0]
 check('it only ever falls', all(a[1] <= b[1] for a, b in zip(curve, curve[1:])), all(a[1] <= b[1] for a, b in zip(curve, curve[1:])), 'a leftover can only run down')
 top = max(curve, key=lambda r: r[2])[0]
 floor = {q['share']: q['worse_by'] for q in json.load(open(os.path.join(HERE, 'fits', 'floor.json')))['points']}
-check('how much worse with a floor of 90% and 100%', f'{floor[.9]:.2f} and {floor[1]:.2f} in chi2', all(v < 1 for s, v in floor.items() if s <= .9) and round(math.sqrt(floor[1])) == 2, 'anything from none to 90% of today', 'by about 2 sigma', page=GAPS)
+check('how much worse with a floor of 90% and 100%', f'{floor[.9]:.2f} and {floor[1]:.2f} in chi2', all(v < 1 for s, v in floor.items() if s <= .9) and round(math.sqrt(floor[1])) == 2, 'anywhere from far below zero to 90% of today', 'by about 2 sigma', page=GAPS)
+fut = json.load(open(os.path.join(HERE, 'fits', 'future.json')))
+ours, every = fut['DES-Dovekie']['fades'], [fut[k]['fades'] for k in fut if k != 'floors']
+span = lambda f: (min(map(f, every)), max(map(f, every)))
+check('push at half strength', f"{ours['push_halves']:.1f} billion years", round(ours['push_halves']) == 37, 'about 37 billion years to drop to half')
+check('time between hits on a stray electron now', f"{ours['years_between_hits_now']:.0f} years", round(ours['years_between_hits_now'], -3) == 4000, 'about once every 4,000 years')
+check('hits left on it, and the last one', f"{ours['hits_left']:.3g}, {ours['last_hit']:.0f} billion years", round(ours['hits_left']/1e6, 1) == 1.4 and round(ours['last_hit'], -1) == 160, 'about 1.4 million hits left', 'the last is due in about 160 billion years')
+check('nearest groups of galaxies out of reach', f"{ours['gone']['near']:.0f} billion years", round(ours['gone']['near'], -1) == 560, 'about 560 billion years')
+a, b, d = span(lambda r: r['push_halves']), span(lambda r: r['last_hit']), span(lambda r: r['gone']['near'])
+check('the same three with every set', [f'{x:.0f} to {y:.0f}' for x, y in (a, b, d)], (round(a[0]), round(a[1]), round(b[0], -1), round(b[1], -1), round(d[0], -2), round(d[1], -2)) == (26, 78, 100, 250, 200, 2900), 'from 26 to 78 billion years, 100 to 250 billion, and 200 billion to 2.9 trillion')
+crunch = [(q['share'], q['crunch']) for q in fut['floors'] if 'crunch' in q]
+check('falling back together with a floor below zero', [f'{s:+.0%}: {t:.0f}' for s, t in crunch], all(s < 0 for s, _ in crunch) and min(t for _, t in crunch) > 50, 'at least 50 billion')
+check('and only then', 'every floor at or above zero grows forever', all('crunch' not in q for q in fut['floors'] if q['share'] >= 0), 'so no crunch')
 check('the usual formula peaks', f'{top:.1f} billion years ago', 4 <= top <= 4.5, 'growing until about 4 billion years ago')
 
 head('One dial, two ends')

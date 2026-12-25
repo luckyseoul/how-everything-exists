@@ -8,7 +8,7 @@ Everything adds up to one undivided thing. From outside it has only one possible
 
 Inside, a region lets go, and the parting itself makes the forces. What breaks loose is light, whose gravity pulls. What stays put is dark energy, whose gravity pushes, and it is still here as the receipt.
 
-Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell. Black holes take some of it partway back. In this picture ours is one universe among many, and the whole is far older than our 13.8 billion years.
+Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell. Black holes take some of it partway back, and it ends when nothing is left within reach of anything else. In this picture ours is one universe among many, and the whole is far older than our 13.8 billion years.
 
 Only two parts of the chain are new, in the sense that nobody has seen them yet:
 
@@ -296,6 +296,26 @@ It has a direction, but it doesn’t need a purpose. Rivers return water to the 
 
 The direction comes from the start. [A beginning with no edge is smooth while it’s small](https://inspirehep.net/literature/214363) and gets lumpier as it grows. If the burst was as strong as it could have been, it had room for about 10¹¹ units of disorder, and [today’s space has room for about 10¹²²](https://arxiv.org/abs/0909.3983).
 
+## How it ends
+
+The same fits can be run forward in time. They give this universe an ending, as long as three things hold: the push only fades, its floor sits at zero, and no bubble goes off in here first.
+
+**Supported.** The order, counted from today:
+
+1. **The push fades but never quits.** It takes about 37 billion years to drop to half of today’s strength, and space spreads faster the whole way.
+2. **Empty space runs out of witnesses.** A stray electron out there gets hit by the oldest light about once every 4,000 years. It has about 1.4 million hits left, and the last is due in about 160 billion years.
+3. **Other galaxies drop out of reach.** The nearest ones outside our own group go in about 560 billion years. After that, not even light can cross the gap.
+4. **The stars go out.** [The last ones fade](https://arxiv.org/abs/astro-ph/9701131) in about 100 trillion years.
+5. **Black holes leak away,** the biggest in roughly 10¹⁰⁰ years. Space thins out their light until it never hits anything again. Cold lumps of matter might outlast them, if protons do.
+
+With other supernova sets, or none, the first three run from 26 to 78 billion years, 100 to 250 billion, and 200 billion to 2.9 trillion.
+
+**Speculative.** A record is what makes something a settled fact, so this universe is over when the last record gets made. Nothing is left within reach of anything else, and with no more hits there’s no before and after. The start has nothing apart. The end has nothing together. Witnesses only exist in between.
+
+That isn’t a return to the start, because nothing gathers the pieces back. And it’s only our bubble. The sky outside keeps going.
+
+The floor decides all this. Below zero, the pull wins in the end and everything falls back together. [One 2025 model](https://arxiv.org/abs/2506.24011) has that happen in about 20 billion years. On our slope it would take at least 50 billion. Our rule says the floor can’t push or pull, so no crunch, but the data fit about as well either way.
+
 ## Other universes: the fireworks
 
 **Speculative.** If one region can break loose, so can others, and there could be hundreds or thousands by now. The part that stays stuck keeps pushing, and [as long as the leak is slow](https://arxiv.org/abs/0712.0571) it grows faster than the bubbles can fill it. So it acts like a dark sky that never stops growing, with universes going off in it like fireworks. If it has done that all along, the count could be far past thousands. Each goes off once, and some may bump as their light spreads outward.
@@ -356,6 +376,7 @@ None of this puts the framework outside science. What has to repeat is the measu
 | Shape of space | Space curves closed, like a ball. The inside of a bubble has to curve the other way. | Leans open at 2 to 3 sigma, and [at about 2 with the newest map](https://arxiv.org/abs/2608.31136) |
 | Gravitational waves from the burst | They aren’t at 0.003 to 0.009 of the ripples’ power. That breaks the version where one dial sets both ends. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
 | Weight of the three neutrinos | They total well above 0.06 electronvolts. The lightest should weigh almost nothing. | [Capped between 0.056 and 0.152](https://arxiv.org/abs/2607.24742). With a push that only fades, 0.059 is a squeeze unless space curves |
+| The floor under dark energy | It sits clearly above or below zero. By our rule it can’t push or pull. | Open. Anything from far below zero to 90% of today’s push fits nearly as well |
 | Gravity between two tiny crystals | Gravity alone can’t entangle them. Then it isn’t a balance between quantum parts. | [Experiments are designed](https://arxiv.org/abs/2509.01586) but not done |
 
 Chance alone produces a 2 sigma lean about once in 22 tries, and 3 sigma about once in 370. Physicists usually wait for 5.
@@ -382,4 +403,4 @@ Standard results, used without opening a page:
 - The temperatures and times for quarks, nuclei and atoms, how stars build elements up to iron, and where elements and dead stars give out.
 - The one-in-a-billion matter surplus, how carbon and oxygen depend on the nuclear glue, and the size and mass of the simplest lab-grown cell.
 
-Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the first tries of 200 new quantum states, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, how far off the neutrinos’ weight is with and without the curve, how long a stuck sky lasts under the two proposed rules, the drop when the Higgs field settled, and the 10¹²⁰ to 10¹²⁴.
+Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the ending, the first tries of 200 new quantum states, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, how far off the neutrinos’ weight is with and without the curve, how long a stuck sky lasts under the two proposed rules, the drop when the Higgs field settled, and the 10¹²⁰ to 10¹²⁴.
