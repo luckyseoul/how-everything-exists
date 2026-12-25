@@ -229,4 +229,5 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [European Southern Observatory](https://www.eso.org/public/news/eso2507/): early oxygen.
 - [Simons Foundation](https://www.simonsfoundation.org/2025/04/29/flares-from-magnetized-stars-can-forge-planets-worth-of-gold-other-heavy-elements/): where gold and uranium come from.
 - [Nanowerk](https://www.nanowerk.com/news2/space/newsid=70788.php): the Bennu samples.
+- [Natural History Museum, London](https://www.nhm.ac.uk/discover/news/2022/november/oldest-evidence-life-earth-could-help-discover-ancient-life-mars.html): the oldest widely accepted fossils.
 - [Scientific American](https://www.scientificamerican.com/article/life-on-earth-emerged-twice-study/): the oldest fossils and the last shared ancestor.
