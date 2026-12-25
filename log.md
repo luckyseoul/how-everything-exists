@@ -33,7 +33,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | One push for the burst and dark energy, plus three neutrino partners | Papers, pulled together by Claude | Dec 23 | Kept. This is what cut the guesses down to two |
 | Nothing isn't what came before. It is what the whole adds up to from outside, because a nothing with no witness never existed | Nick's witness rule, followed through by Claude after Nick asked for a first mover. Nick agreed: "I'm still thinking linear" | Dec 23 | Kept as a guess. John Wheeler had a cousin of it in 1977 |
 | The rules are a response, and may not have been known before the action took place | Nick | Dec 23 | Kept as a guess. It closes out the first mover, because staying undivided would take a rule. It also caught the framework contradicting itself: one section said that not even a rule keeps the nothing empty, and the list of gaps said the undivided state already follows quantum rules. What's left is why the same push gets the same answer twice. John Wheeler and Lee Smolin have each argued something like it. [Tested the same night](first-tries/README.md) on 200 new quantum states: the rules held from the first tries on record, so any settling was over long ago |
-| Empty space's own jitter doesn't push, because there is nothing for it to be apart from | Nick's rule that forces come from separation, turned on the jitter by Claude. Volovik (2006) and Maggiore (2010) argued much the same | Dec 23 | Kept as a guess. It accounts for the 10¹²⁴, but not for the size of what's left |
+| Empty space's own jitter doesn't push, because there is nothing for it to be apart from | Nick's rule that forces come from separation, turned on the jitter by Claude. Volovik (2006) and Maggiore (2010) argued much the same | Dec 23 | Kept as a guess. It accounts for the 10¹²⁰ to 10¹²⁴, but not for the size of what's left |
 | A push that only fades, in an open bubble, fits the data | Claude's fits, and papers from 2025 | Dec 23 | Kept. It took away the main evidence against the receipt |
 
 ## What was dropped, and why
@@ -53,6 +53,7 @@ Don't reopen these without new evidence.
 | A cycle | Came up in passing | Dec 22 | Nothing gathers the whole back together |
 | Black holes turn matter back into dark energy | Papers | Dec 23 | It would have closed the loop, but the data reject it at over 10 sigma |
 | A burst with no new push at all | Papers | Dec 23 | It needs a billion or more hidden kinds of particle |
+| Two proposed rules of quantum gravity as the reason a stuck region lets go | Papers, picked by Claude | Dec 24 | They'd end the dark sky too, in under 10⁻²⁴ seconds, and one of them keeps the burst too weak for the waves we expect. Gemini caught the clash in [a review](https://share.gemini.google/JklRluBZucRT) that Nick ran. Ordinary leaking does the job without them |
 
 ## Possible, but not in the framework
 
@@ -77,3 +78,4 @@ Nothing rules these out. None of them takes a guess away, so they stay here unti
 | Dec 22 | Rebuilt around separation and the receipt. Fireworks and survivor bias added |
 | Dec 23 | 272 paper searches, five fits, two unseen parts in place of a guess at every gap. This repo |
 | Dec 23, evening | Three results on empty space that Nick sent. The jitter left out of the receipt, and a fit with the floor left free. "Before" became "outside" |
+| Dec 24 | Gemini's review, checked point by point. Two supports dropped, the energy books and the neutrinos reworded, a new fit for the neutrinos' weight, and three smaller guesses out in the open |

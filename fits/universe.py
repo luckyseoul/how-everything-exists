@@ -30,6 +30,11 @@ def bg(h, wb, wbc, Ok, model, p1=0., p2=0.):
     return r, buf
 
 
+def set_mnu(m):
+    """Total weight of the neutrinos in electronvolts, all of it in one of the three. 0.06 unless neutrinos.py changes it."""
+    L.set_mnu(dd(m))
+
+
 def curv(x, Ok):
     if abs(Ok) < 1e-9:
         return x

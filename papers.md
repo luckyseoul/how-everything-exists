@@ -29,9 +29,8 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 **Helps**
 
-- [Bedroya and Vafa, 2019](https://arxiv.org/abs/1909.11063): a proposed rule that forbids long-lived stuck states and allows short ones.
-- [Ooguri and co-authors, 2018](https://arxiv.org/abs/1810.05506): ties a similar ban to the limit on how much a region of space can hold.
-- [Dvali, Gomez and Zell, 2017](https://arxiv.org/abs/1701.08776): quantum effects give every stuck state a finite life.
+- [Devoto and co-authors, 2022](https://arxiv.org/abs/2205.03140): a review of how a stuck state leaks away, and how fast.
+- [Aguirre, 2007](https://arxiv.org/abs/0712.0571): if the leak is slow, the stuck part grows faster than the bubbles can fill it. A bubble is finite from outside and endless inside, and it starts from a surface of light.
 - [Zenesini and co-authors, 2023](https://arxiv.org/abs/2305.05225): chilled atoms held in a stuck state let go by growing bubbles, as the theory says. Heat gave the nudge more than quantum jitter did.
 - [Kinney, 2026](https://arxiv.org/abs/2604.20809): an expanding universe can’t reach back forever, and neither can a leading cyclic model.
 - [McNamara and Vafa, 2019](https://arxiv.org/abs/1909.10355): argues that in a consistent theory no kind of space is cut off from the rest.
@@ -40,6 +39,10 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 **Cuts against**
 
+- [Bedroya and Vafa, 2019](https://arxiv.org/abs/1909.11063): a proposed rule that forbids stuck states that last. It would make ours let go, but it would end the dark sky around it too.
+- [Bedroya and co-authors, 2019](https://arxiv.org/abs/1909.11106): the same rule keeps the burst below about 10⁹ GeV, so its waves could never be found.
+- [Dvali, Gomez and Zell, 2017](https://arxiv.org/abs/1701.08776) and [2018](https://arxiv.org/abs/1810.11002): a stuck state wears out, and no sky can keep making universes forever.
+- [Ooguri and co-authors, 2018](https://arxiv.org/abs/1810.05506): ties a similar ban to the limit on how much a region of space can hold.
 - [Brown and Dahlen, 2011](https://arxiv.org/abs/1111.0301): the route behind the 2011 result above doesn’t create a universe after all.
 
 ## 3. The burst and its ripples
@@ -97,9 +100,10 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 **Does empty space’s own jitter push?**
 
-- No: [Volovik, 2006](https://arxiv.org/abs/gr-qc/0604062): in a quantum liquid left alone the jitter adds nothing, and only disturbances count.
+- No: [Volovik, 2006](https://arxiv.org/abs/gr-qc/0604062): in a quantum liquid left alone the jitter adds nothing, and only disturbances count. It goes for a settled stuck state too, which is against our stuck sky.
 - No: [Maggiore, 2010](https://arxiv.org/abs/1004.1782): Einstein’s theory already leaves out the energy of empty flat space. What the stretching adds is about the right size, but it fades too fast to be the push we see.
 - No: [Finazzi, Liberati and Sindoni, 2011](https://arxiv.org/abs/1103.4841): in a cold-atom model with its own simple gravity, the stand-in for dark energy comes from the few atoms knocked out of the shared state. Counting all the jitter gives the wrong answer.
+- How far off: [Martin, 2012](https://arxiv.org/abs/1205.3365): a careful count of the jitter misses by about 10⁵⁵, not the 10¹²² often quoted. The floor dropped by about that much when the Higgs field settled.
 - Allowed: [Carballo-Rubio, Garay and García-Moreno, 2022](https://arxiv.org/abs/2207.08499): one version of Einstein’s theory leaves the jitter out by design, and no other difference between the two has turned up.
 - Yes, unless someone says why not: [Polchinski, 2006](https://arxiv.org/abs/hep-th/0603249): jitter inside atoms has weight, to about one part in a million, so leaving it out of empty space needs a reason.
 - A lead on the size: [Klinkhamer and Volovik, 2011](https://arxiv.org/abs/1102.3152): a push that has run down steadily since the start would be about as weak as the one we see.
@@ -124,6 +128,8 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 **Cuts against**
 
+- [Jiang and co-authors, 2024](https://arxiv.org/abs/2407.18047): with some data the cap drops below 0.05, and it gets tighter if dark energy can only fade.
+- [Rodrigues and co-authors, 2025](https://arxiv.org/abs/2503.00126): for a push that starts out steady and then fades, the cap is 0.071.
 - [CMS Collaboration, 2026](https://arxiv.org/abs/2612.33371): the LHC looked for the same matching pairs and didn’t find them.
 - [Machado and Pinheiro, 2026](https://arxiv.org/abs/2611.13629): the ordering hint comes from small preferences that partly disagree.
 
@@ -171,6 +177,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Sorini, Peacock and Lombriser, 2024](https://arxiv.org/abs/2411.07301) and [Barnes and co-authors, 2018](https://arxiv.org/abs/1801.08781): survivor bias alone doesn’t explain how weak dark energy is.
 - [Das, Nasiri and Yazdi, 2023](https://arxiv.org/abs/2307.13743): the cancellation idea fits the oldest light badly.
 - [Feeney and co-authors, 2010](https://arxiv.org/abs/1012.3667): no need for a bump with another universe.
+- The two proposed rules under link 2: either one would end the dark sky.
 - [Guth, 2000](https://arxiv.org/abs/astro-ph/0002156): timing every universe by one clock leads to paradoxes.
 
 ## 9. Chemistry and life
@@ -179,13 +186,14 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 - [Hirakawa and co-authors, 2026](https://doi.org/10.1038/s41586-026-11329-2): phosphate bonded to carbon chemistry in the Bennu samples, made without life.
 - [Oba and co-authors, 2026](https://doi.org/10.1038/s42004-026-01966-z): how much of each genetic base Bennu holds.
-- [Rout and co-authors, 2025](https://doi.org/10.1038/s41467-025-60359-3): amino acids speed up RNA assembly more than a hundredfold.
-- [Singh and co-authors, 2025](https://doi.org/10.1038/s41586-025-09388-y): amino acids attach to RNA in water.
+- [Rout and co-authors, 2025](https://doi.org/10.1038/s41467-025-60359-3): amino acids speed up RNA assembly more than a hundredfold in a dried, alkaline film. In water nothing joined up.
+- [Singh and co-authors, 2025](https://doi.org/10.1038/s41586-025-09388-y): amino acids attach to RNA in water, once a sulfur compound has primed them.
 - [Attwater and co-authors, 2025](https://doi.org/10.1038/s41557-025-01830-y): RNA copied again and again by another RNA.
 - [Gianni and co-authors, 2026](https://doi.org/10.1126/science.adt2760): a 45-letter RNA that builds itself and its mirror strand, at yields of about 0.2%.
 - [Kent and co-authors, 2026](https://doi.org/10.1073/pnas.2606892123): a copying RNA that also repairs its own mistakes.
 - [Abramov and co-authors, 2026](https://doi.org/10.1038/s41467-026-76978-3): Earth’s surface was ready for RNA by about 4.33 billion years ago.
 - [Higgs, 2026](https://doi.org/10.3390/life16101633): a review of how strong the case for RNA is.
+- [Mrnjavac and co-authors, 2026](https://doi.org/10.1126/sciadv.aef3128): bacteria and their cousins the archaea finished building their chemistry separately, so free-living cells may have started twice.
 
 **Cuts against**
 
@@ -202,6 +210,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Chiribella, D’Ariano and Perinotti, 2012](https://arxiv.org/abs/1209.5533): quantum rules follow from a few plain statements about information.
 - [Alexander and co-authors, 2021](https://arxiv.org/abs/2104.03902): the universe as something that learns its own laws.
 - [Jacobson, 2015](https://arxiv.org/abs/1505.04753): gravity from a balance between parts.
+- [Faraoni and Cooperstock, 2002](https://arxiv.org/abs/astro-ph/0212574): one way of counting that gives an endless open universe zero energy in total. They say there is no agreed way.
 - [Van Raamsdonk, 2010](https://arxiv.org/abs/1005.3035): space held together by shared quantum links.
 - [Chen and co-authors, 2018](https://arxiv.org/abs/1808.07388) and [Ciampini and co-authors, 2018](https://arxiv.org/abs/1803.01913): lab tests of how records turn a quantum blur into a shared fact.
 - [Bose and co-authors, 2025](https://arxiv.org/abs/2509.01586): the planned test of whether gravity is quantum.

@@ -22,7 +22,11 @@ The burst
   ok   the push takes the lead again: 6.1 billion years ago
   ok   room for disorder at the start: 2e+11
   ok   room for disorder now: 3e+122
-  ok   field jitter over the push we see: 10^123.9
+  ok   field jitter over the push we see: 10^120.1 to 10^123.9
+  ok   field jitter, the same in the list of gaps: 10^120.1 to 10^123.9
+  ok   the drop when the Higgs field settled, over the push we see: 10^54.7
+  ok   a stuck sky under the two proposed rules: 3e-37 to 1e-25 s
+  ok   the same in the list of gaps: 1e-25 s at most
   ok   a push falling as 1/time² from the Planck density, over the push we see: 13.5
 
 The books
@@ -57,6 +61,10 @@ The fits (fits/results.jsonl, fits/profiles.json, fits/curves.csv)
   ok   sets where the usual formula is ahead: 4
   ok   same as the DESI paper's own result without supernovae, 8.0: 8.1
   ok   supernovae in the recalibrated set: 1820
+  ok   how far expansion and contents miss each other once space curves: 0.28%
+  ok   neutrinos at 0.059 if the push only fades: 2.67 sigma off in flat space, 1.58 with the curve
+  ok   the same in the list of gaps: 2.67 and 1.58
+  ok   and if the push is constant: 1.87 and -0.25
   ok   curve of space: 0.0028 +0.0012 -0.0012
   ok   the push is down over 12 billion years: 9.4%
   ok   it only ever falls: True

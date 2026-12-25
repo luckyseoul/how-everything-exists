@@ -1,6 +1,6 @@
 # What's still missing
 
-Updated December 23, 2026. This is the list to work from.
+Updated December 24, 2026. This is the list to work from.
 
 - [What would make it worth publishing](#what-would-make-it-worth-publishing)
 - [Order of work](#order-of-work)
@@ -42,9 +42,10 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 
 ### 1. Why it comes apart
 
-- **Have:** stuck energy can't last ([one rule](https://arxiv.org/abs/1909.11063), [one calculation](https://arxiv.org/abs/1701.08776)), and the odds of a closed universe [come out near 1](https://arxiv.org/abs/2602.02682).
+- **Have:** a stuck state leaks away [by ordinary quantum physics](https://arxiv.org/abs/2205.03140), [chilled atoms do it in the lab](https://arxiv.org/abs/2305.05225), and the odds of a closed universe [come out near 1](https://arxiv.org/abs/2602.02682).
+- **What it has to get past:** two proposed rules of quantum gravity. [One](https://arxiv.org/abs/1909.11063) forbids stuck states that last, and [the other](https://arxiv.org/abs/1810.11002) wears them out. For a sky with at least our burst's energy, both run out in under 10⁻²⁴ seconds, so either one would end the fireworks. This page listed them as support until December 24.
 - **Missing:** the same result in full gravity. All of it uses simplified models, and [a rival calculation](https://arxiv.org/abs/2509.14327) disagrees with the single starting state.
-- **Would settle it:** space curving open at 5 sigma would back the bubble. Space curving closed would end it.
+- **Would settle it:** space curving open at 5 sigma would back the bubble. Space curving closed would end it. Waves from the burst at 0.003 to 0.009 would rule out the first of those rules as it stands, because [it keeps the burst below about 10⁹ GeV](https://arxiv.org/abs/1909.11106).
 - **Next:** job 1.
 
 ### 2. How stuck energy became particles
@@ -83,12 +84,13 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 
 ### 6. Why the receipt is so small
 
-- **Have:** half an answer. The 10¹²⁴ comes from counting the jitter of empty space, and by our own rule that shouldn't count. Forces come from things being set apart, and the floor has nothing to be apart from. [Volovik](https://arxiv.org/abs/gr-qc/0604062) and [Maggiore](https://arxiv.org/abs/1004.1782) got to much the same rule by other roads, and light's speed follows it too, [on paper](https://arxiv.org/abs/hep-th/9408016).
+- **Have:** half an answer. The 10¹²⁰ to 10¹²⁴ comes from counting the jitter of empty space, and by our own rule that shouldn't count. Forces come from things being set apart, and the floor has nothing to be apart from. [Volovik](https://arxiv.org/abs/gr-qc/0604062) and [Maggiore](https://arxiv.org/abs/1004.1782) got to much the same rule by other roads, and light's speed follows it too, [on paper](https://arxiv.org/abs/hep-th/9408016).
 - **What it buys:** one hidden guess less. In [the one-push models](https://arxiv.org/abs/2608.19781) the floor can sit above zero, at zero or below, and our fit had quietly put it at zero. The rule gives a reason.
 - **What it has to get past:** [jitter inside atoms has weight](https://arxiv.org/abs/hep-th/0603249). An atom disturbs the jitter around it, so the rule allows that, but nobody has weighed a disturbance on its own yet. [The Archimedes project](https://arxiv.org/abs/1511.00609) means to.
+- **What Volovik's liquids say:** some of it helps and some doesn't. The floor dropped by [about 10⁵⁵ times today's push](https://arxiv.org/abs/1205.3365) when the Higgs field settled. In [his liquids](https://arxiv.org/abs/gr-qc/0604062) the push goes back to zero after a drop like that, which is what we need. They also stop pushing once they settle into a stuck state, and our stuck sky has to keep pushing. Ours can say a stuck state still has a lower one to be apart from, but that is our reading and not his.
 - **What the data say:** very little. `fits/floor.py` leaves the floor free, and a floor making up anything from none to 90% of today's push fits almost as well. Only a push that is all floor does worse, by about 2 sigma.
 - **Missing:** the size of what's left. Survivor bias [misses by about 500](https://arxiv.org/abs/2411.07301). A near-perfect cancellation [gets the size right](https://arxiv.org/abs/astro-ph/0209274) but [has trouble with the oldest light](https://arxiv.org/abs/2307.13743). In the one-push models it is [still put in by hand](https://arxiv.org/abs/2608.19781), as a number near 125 picked to match what we see.
-- **A lead:** let age set it. A push that had fallen steadily since the start, as one over time squared, would now be a little over ten times what we see, with nothing put in by hand ([Klinkhamer and Volovik](https://arxiv.org/abs/1102.3152)). The catch is that ours has barely moved in the last 12 billion years. Something stopped the fall early, and nobody knows what.
+- **A lead:** let age set it. A push that had fallen steadily since the start, as one over time squared, would now be a little over ten times what we see, with nothing put in by hand ([Klinkhamer and Volovik](https://arxiv.org/abs/1102.3152)). [Maggiore's count](https://arxiv.org/abs/1004.1782) leaves a remainder that falls the same way. The catch is that ours has barely moved in the last 12 billion years. Something stopped the fall early, and nobody knows what.
 - **An oddity to settle:** in [a cold-atom model](https://arxiv.org/abs/1103.4841) the stand-in for dark energy comes from the atoms knocked out of the shared state. Ours comes from the part that stayed.
 - **Would settle it:** a slope that reaches today's size on its own.
 - **Next:** once job 1 has a slope that works, give it a stretch that falls along with everything else, and see where it stops.
@@ -120,6 +122,9 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 - [Dark matter and dark energy trading energy](https://arxiv.org/abs/2601.07361) fits as well or better, with no fading leftover at all.
 - [The simplest one-push models](https://arxiv.org/abs/2605.00735) are already in trouble.
 - [Jitter inside atoms has weight](https://arxiv.org/abs/hep-th/0603249). Leaving it out of empty space is a guess until someone tests it.
+- Two proposed rules of quantum gravity forbid a stuck sky that lasts. They're under gap 1.
+- A push that only fades [makes the neutrinos' weight harder to fit](https://arxiv.org/abs/2407.18047). In `fits/neutrinos.py` the lab's lowest weight sits 2.7 sigma off in flat space and 1.6 with the curve, so if the curve goes away, this gets worse. Those fits use distances alone. With constant dark energy they give 1.9 and nothing, where [fuller data](https://arxiv.org/abs/2603.13208) give 2.6 and 1.2, so the real gaps are probably wider.
+- Volovik's liquids, which back our rule about the floor, don't let a stuck sky push. That's under gap 6.
 
 ## What to watch
 
@@ -127,7 +132,7 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 | --- | --- | --- |
 | 2027 | [DESI's next data release](https://arxiv.org/abs/2607.28918) | Whether the push is fading, and whether space curves |
 | June 2027 | [Euclid's full first release](https://arxiv.org/abs/2611.16510) | The same two things, from a separate telescope |
-| 2027 to 2035 | [Simons Observatory](https://arxiv.org/abs/2512.15833), at double size | Waves from the burst. Its forecast error is 0.0012, so our best guess of 0.0045 would show at 3 to 4 sigma |
+| 2027 to 2035 | [Simons Observatory](https://arxiv.org/abs/2512.15833), at double size | Waves from the burst. Its forecast error is 0.0012, so our best guess of 0.0045 would show at 3 to 4 sigma. Finding them would also rule out one of the two rules that forbid the dark sky |
 | Now on | [JUNO](https://arxiv.org/abs/2609.37895) and other neutrino experiments | Whether the three weights come in the order this chain needs |
 | Now on | LIGO, Virgo and KAGRA | Whether any black hole is lighter than the Sun |
 | Now on | [X-ray and laser labs](https://arxiv.org/abs/2611.04531) | Whether strong fields make empty space act on light, as they should around a magnetar |

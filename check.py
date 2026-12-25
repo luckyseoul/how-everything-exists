@@ -103,7 +103,17 @@ check('room for disorder now', f'{S1:.0e}', 122 <= math.log10(S1) < 122.5, 'room
 N = 4+48-4*12                                         # ordinary scalars, matter fields with neutrino partners, force fields
 cut = MP*math.sqrt(96*math.pi**2/N)                   # cutoff at which field jitter alone gives gravity its strength
 push = abs(4+2*12-2*48)*cut**4/(64*math.pi**2)
-check('field jitter over the push we see', f'10^{math.log10(push/rho_now):.1f}', round(math.log10(push/rho_now)) == 124, 'about 10¹²⁴ times harder')
+low, high = math.log10(MP**4/rho_now), math.log10(push/rho_now)      # low end: stop at the reduced Planck mass
+check('field jitter over the push we see', f'10^{low:.1f} to 10^{high:.1f}', (round(low), round(high)) == (120, 124), '10¹²⁰ to 10¹²⁴ times harder')
+check('field jitter, the same in the list of gaps', f'10^{low:.1f} to 10^{high:.1f}', True, '10¹²⁰ to 10¹²⁴', page=GAPS)
+fell = 125.2**2*246.22**2/8                           # Higgs mass and resting value in GeV: how far the floor fell when it settled
+check('the drop when the Higgs field settled, over the push we see', f'10^{math.log10(fell/rho_now):.1f}', round(math.log10(fell/rho_now)) == 55, 'about 10⁵⁵ times today’s push')
+life = []
+for tensor in (.003, .009):                           # a stuck sky with the burst's energy, for the weakest and strongest waves we expect
+    Hs = (1.5*math.pi**2*As*tensor)**.5*MP/math.sqrt(3)
+    life += [math.log(MP/Hs)/Hs*6.582e-25, 8*math.pi**2*(MP/Hs)**2/Hs*6.582e-25]      # 1909.11063 and 1810.11002, in seconds
+check('a stuck sky under the two proposed rules', f'{min(life):.0e} to {max(life):.0e} s', max(life) < 1e-24, 'less than a trillionth of a trillionth of a second')
+check('the same in the list of gaps', f'{max(life):.0e} s at most', max(life) < 1e-24, 'under 10⁻²⁴ seconds', page=GAPS)
 steady = c**5/(hbar*G**2)*(math.sqrt(hbar*G/c**5)/(now*yr))**2/(3*H0**2/(8*math.pi*G)*OL)
 check('a push falling as 1/time² from the Planck density, over the push we see', f'{steady:.1f}', 10 < steady < 15, 'a little over ten times what we see', page=GAPS)
 
@@ -203,6 +213,15 @@ d = fits['none', 'constant flat']['chi2']-fits['none', 'w0wa flat']['chi2']
 check("same as the DESI paper's own result without supernovae, 8.0", f'{d:.1f}', abs(d-8.0) < .2, 'They match the survey’s own published result')
 check('supernovae in the recalibrated set', fits['DES-Dovekie', 'fading curved']['N'], fits['DES-Dovekie', 'fading curved']['N'] == 1820, '1,820 recalibrated Dark Energy Survey supernovae')
 prof = json.load(open(os.path.join(HERE, 'fits', 'profiles.json')))
+miss = 100*prof['Omega_k']['best']
+check('how far expansion and contents miss each other once space curves', f'{miss:.2f}%', round(miss, 1) == .3, 'about 0.3% in our fit')
+nu = json.load(open(os.path.join(HERE, 'fits', 'neutrinos.json')))['DES-Dovekie']
+gap = {k: nu[k]['sigma_below_lab'] for k in nu}
+flat, bent = gap['push that only fades, flat'], gap['push that only fades, may curve']
+check('neutrinos at 0.059 if the push only fades', f'{flat:.2f} sigma off in flat space, {bent:.2f} with the curve', (f'{flat:.1f}', f'{bent:.1f}') == ('2.7', '1.6'), '2.7 sigma without the curve and 1.6 with it')
+check('the same in the list of gaps', f'{flat:.2f} and {bent:.2f}', True, '2.7 sigma off in flat space and 1.6 with the curve', page=GAPS)
+flat, bent = gap['constant push, flat'], gap['constant push, may curve']
+check('and if the push is constant', f'{flat:.2f} and {bent:.2f}', f'{flat:.1f}' == '1.9' and bent <= 0, 'they give 1.9 and nothing', page=GAPS)
 k = prof['Omega_k']
 check('curve of space', f"{k['best']:.4f} +{k['plus']:.4f} -{k['minus']:.4f}", round(k['best'], 4) == .0028 and round(k['plus'], 4) == round(k['minus'], 4) == .0012, '0.0028 ± 0.0012', 'Our fit gives 0.0028')
 curve = [tuple(map(float, r)) for r in list(csv.reader(open(os.path.join(HERE, 'fits', 'curves.csv'))))[1:]]

@@ -1,6 +1,6 @@
 # How everything exists: a speculative framework
 
-Nicholas Perry · Dec 23, 2026
+Nicholas Perry · Dec 24, 2026
 
 ## Summary
 
@@ -14,6 +14,8 @@ Only two parts of the chain are new, in the sense that nobody has seen them yet:
 
 1. **One push that fades.** It drives the first burst, and what is left of it is dark energy.
 2. **Three partners for the neutrinos.** Two heavy ones tip the scale toward matter, and a much lighter third may be dark matter.
+
+Three smaller guesses come with them. The push needs an oddly shaped slope, the Higgs field has to feel the bending of space, and that light third partner needs a helper of its own.
 
 Every step below carries one of three labels:
 
@@ -70,13 +72,9 @@ Not everyone accepts the single state. [A rival calculation](https://arxiv.org/a
 
 ## The separation: push, pull and the first ripples
 
-**Speculative.** Inside it, a region lets go. Stuck energy doesn’t seem able to stay stuck, and three lines of work point that way:
+**Speculative.** Inside it, a region lets go. That step needs nothing new. By ordinary quantum physics, [anything stuck above its lowest level leaks down](https://arxiv.org/abs/2205.03140) sooner or later. The leak has odds but no trigger, the way a uranium atom decays at no particular moment.
 
-- **It can’t last.** [One proposed rule of quantum gravity](https://arxiv.org/abs/1909.11063) forbids long-lived stuck states and allows only short ones.
-- **It wears out.** [Quantum effects](https://arxiv.org/abs/1701.08776) give every stuck state a finite life.
-- **It had a start.** [A region that has always been growing](https://arxiv.org/abs/2604.20809) can’t reach back forever.
-
-Letting go has odds but no trigger, the way a uranium atom decays at no particular moment. A stand-in does it in the lab: [chilled atoms held in a stuck state](https://arxiv.org/abs/2305.05225) let go by growing bubbles, the way the theory says they should.
+A stand-in does it in the lab: [chilled atoms held in a stuck state](https://arxiv.org/abs/2305.05225) let go by growing bubbles, the way the theory says they should.
 
 The parting doesn’t release the forces, it makes them:
 
@@ -126,7 +124,7 @@ The fit puts the curve at 0.0028 ± 0.0012 and has the push down about 9% over t
 The same small curve eases two other misfits:
 
 - **The tilt of the ripples.** The simplest one-push models predict 0.967 to 0.970. [The measured tilt](https://arxiv.org/abs/2607.28445) comes out at 0.969 ± 0.004 once space may curve, against [0.973 in flat space](https://arxiv.org/abs/2512.10613).
-- **The weight of the neutrinos.** In flat space with constant dark energy, surveys want them lighter than lab experiments allow, by 2.6 sigma. [A curve cuts that to 1.2](https://arxiv.org/abs/2603.13208).
+- **The weight of the neutrinos.** In flat space with constant dark energy, surveys want them lighter than lab experiments allow, by 2.6 sigma. [A curve cuts that to 1.2](https://arxiv.org/abs/2603.13208). [A push that only fades makes it worse](https://arxiv.org/abs/2407.18047), so this chain leans on the curve here. In our own fits, which use distances alone, the gap is 2.7 sigma without the curve and 1.6 with it.
 
 Neither hint is settled. The data can’t yet fully tell a curve from a fading push, so allowing for one weakens the other. [One 2026 paper](https://arxiv.org/abs/2604.23492) argues that the curve isn’t real.
 
@@ -134,9 +132,11 @@ Neither hint is settled. The data can’t yet fully tell a curve from a fading p
 
 Our fit calls for waves at 0.003 to 0.009 of the ripples’ power. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
 
-**Speculative.** The receipt isn’t the jitter of empty space. That jitter is the floor, the lowest any field can go. Counted in full, it would push about 10¹²⁴ times harder than what we see. But if forces come from things being set apart, the floor can’t push, because there’s nothing for it to be apart from. The receipt can. It’s energy still standing above the floor, and it fades as it comes down.
+**Speculative.** The receipt isn’t the jitter of empty space. That jitter is the floor, the lowest any field can go. Counted in full, it would push 10¹²⁰ to 10¹²⁴ times harder than what we see, depending on where the count stops. But if forces come from things being set apart, the floor can’t push, because there’s nothing for it to be apart from. The receipt can. It’s energy still standing above the floor, and it fades as it comes down.
 
 Others have argued for much the same rule, [from quantum liquids](https://arxiv.org/abs/gr-qc/0604062) and [from the way Einstein’s theory counts energy](https://arxiv.org/abs/1004.1782). The usual objection is that [jitter inside atoms does have weight](https://arxiv.org/abs/hep-th/0603249). The rule allows for that, because an atom disturbs the jitter around it, and a disturbance is a difference.
+
+The liquids cut both ways. The floor has moved: when the Higgs field settled, it dropped by [about 10⁵⁵ times today’s push](https://arxiv.org/abs/1205.3365). In a liquid the push goes back to zero after a drop like that, which is what the rule needs. But a liquid also stops pushing once it settles into a stuck state, and the stuck sky around our bubble has to keep pushing. On that point they’re against us.
 
 ## Gravity: the pull back together
 
@@ -144,7 +144,9 @@ Others have argued for much the same rule, [from quantum liquids](https://arxiv.
 
 **Supported.** One result leans that way. [Einstein’s equation can be derived](https://arxiv.org/abs/1505.04753), with some assumptions about the fields involved, from a balance between parts that holds steady in every small patch of space. Add matter, and space has to bend to keep the balance.
 
-The books balance, too. Expansion counts as negative energy and everything in space as positive. If space is flat the two cancel exactly, at about 2.7 × 10⁷¹ joules each way for the part we can see.
+The books balance, too. Expansion counts as negative energy and everything in space as positive. In flat space the two cancel exactly, at about 2.7 × 10⁷¹ joules each way for the part we can see. If space curves open they miss by the size of the curve, about 0.3% in our fit, and the curve itself makes up the rest. So the sum is zero at every point, whatever the shape.
+
+There’s no agreed way to add that up over an endless space, though [one calculation](https://arxiv.org/abs/astro-ph/0212574) gets zero there too. From outside, a bubble costs nothing either: [what the inside gives up goes into its wall](https://arxiv.org/abs/0712.0571).
 
 So nothing never had to become something. The total is still nothing, and “something” is how the parts look to each other.
 
@@ -155,7 +157,7 @@ So nothing never had to become something. The total is still nothing, and “som
 Along light’s own path, the separation between start and finish is exactly zero. In Einstein’s theory, two edges of spacetime are made of such paths:
 
 - **The edge of a black hole** is light aimed straight out that never escapes and never falls in.
-- **Our first moment**, if the universe began as a bubble, [is also a surface of light](https://ar5iv.labs.arxiv.org/html/1012.3667) when seen from inside.
+- **Our first moment**, if the universe began as a bubble, [is also a surface of light](https://arxiv.org/abs/0712.0571) when seen from inside.
 
 Real light falls short of the limit in two ways. Matter slows it by an amount that depends on its color. Spacetime slows it too, with nothing in the way and every color by the same amount, as timed from far away:
 
@@ -198,7 +200,7 @@ The tilt still shows up today. [CERN’s LHCb experiment](https://home.cern/news
 
 [The same jolt can make them](https://arxiv.org/abs/2605.05304), and they would fall apart with a slight lean toward matter. For that, [one of them has to weigh](https://arxiv.org/abs/2210.05214) between about 10¹⁰ and 10¹⁴ GeV. The neutrinos’ own measured weight points to an overlapping range.
 
-Two partners are enough, which leaves the third free to be dark matter. The lightest neutrino would then weigh almost nothing, and all three together 0.059 electronvolts. [Surveys cap the total](https://arxiv.org/abs/2607.24742) somewhere between 0.056 and 0.152, depending on how dark energy behaves.
+Two partners are enough, which leaves the third free to be dark matter. The lightest neutrino would then weigh almost nothing, and all three together 0.059 electronvolts. [Surveys cap the total](https://arxiv.org/abs/2607.24742) at 0.056 if dark energy is constant, and at 0.152 if it’s free to rise and fall. [If it can only fade](https://arxiv.org/abs/2503.00126) the cap is about 0.07, which leaves 0.059 little room.
 
 **Measured.** From there, one rule carries the story: as things cool, weaker bonds can hold.
 
@@ -244,13 +246,15 @@ Life’s ingredients don’t need life. [Samples from the asteroid Bennu](https:
 - **One that builds itself.** [A 45-letter RNA](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618777) can build its mirror strand and also build itself, each in its own 72-day run in ice. Yields are well under 1%.
 - **One that copies well.** [A longer RNA](https://doi.org/10.1038/s41557-025-01830-y) copies both strands again and again through cycles of freezing and thawing, including a piece of itself.
 
-RNA may have had help from the start. [Amino acids speed up its assembly](https://doi.org/10.1038/s41467-025-60359-3) more than a hundredfold, and [they can attach to it in plain water](https://doi.org/10.1038/s41586-025-09388-y).
+RNA may have had help from the start. [Amino acids speed up its assembly](https://doi.org/10.1038/s41467-025-60359-3) more than a hundredfold, though only in a dried film, not in water. [They can attach to it in water](https://doi.org/10.1038/s41586-025-09388-y), once a sulfur compound has primed them.
 
-Then a copying chain ended up inside a wall and became a cell. Nobody knows how, and one contested 2026 study argues that it happened twice. It is also the biggest jump in the whole story: about 51,000 quarks and electrons in that chain, against roughly 80 billion in the simplest cell grown in a lab.
+Then a copying chain ended up inside a wall and became a cell. Nobody knows how, and [one contested 2026 study](https://doi.org/10.1126/sciadv.aef3128) argues that it happened twice. It is also the biggest jump in the whole story: about 51,000 quarks and electrons in that chain, against roughly 80 billion in the simplest cell grown in a lab.
 
-**Measured.** What is certain is that it happened. [The oldest undisputed fossils](https://www.scientificamerican.com/article/life-on-earth-emerged-twice-study/) are 3.5 billion years old. Comparing the genes of living things suggests that their last shared ancestor lived even earlier, about 4.2 billion years ago.
+**Measured.** What is certain is that it happened. [The oldest widely accepted fossils](https://www.nhm.ac.uk/discover/news/2022/november/oldest-evidence-life-earth-could-help-discover-ancient-life-mars.html) are about 3.5 billion years old. Comparing the genes of living things suggests that their last shared ancestor lived even earlier, about 4.2 billion years ago.
 
 That would have been quick. [One 2026 model](https://doi.org/10.1038/s41467-026-76978-3) has the surface settling down enough for RNA only about 4.33 billion years ago, once the worst of the impacts stopped.
+
+The climb stops here on purpose. From the first cell on, evolution does the building, and it needs no new part.
 
 ## The way back: black holes
 
@@ -274,9 +278,11 @@ The direction comes from the start. [A beginning with no edge is smooth while it
 
 ## Other universes: the fireworks
 
-**Speculative.** If one region can break loose, so can others, and there could be hundreds or thousands by now. The part that stays stuck keeps pushing, so it acts like a dark sky that never stops growing, with universes going off in it like fireworks. Each goes off once, and some may bump as their light spreads outward.
+**Speculative.** If one region can break loose, so can others, and there could be hundreds or thousands by now. The part that stays stuck keeps pushing, and [as long as the leak is slow](https://arxiv.org/abs/0712.0571) it grows faster than the bubbles can fill it. So it acts like a dark sky that never stops growing, with universes going off in it like fireworks. If it has done that all along, the count could be far past thousands. Each goes off once, and some may bump as their light spreads outward.
 
 In that picture, our first moment wasn’t the first moment. The sky came first, and ours went off inside it.
+
+Two proposed rules of quantum gravity say no such sky can exist. [One](https://arxiv.org/abs/1909.11063) forbids stuck states that last, and [the other](https://arxiv.org/abs/1810.11002) says they wear out. For a sky with at least our burst’s energy, both would end it in less than a trillionth of a trillionth of a second. Neither rule is proven, and the first one has a test. [It keeps the burst so weak](https://arxiv.org/abs/1909.11106) that nobody could ever find its gravitational waves, so finding them at 0.003 to 0.009 would rule it out as it stands.
 
 Each universe could have its own spacetime, most of them close to ours and a few of them wild. One that only ran slower would look no different from inside, because its clocks would slow down with it. What would really differ is how the forces compare, and small changes go a long way: shift the nuclear glue by a few percent, and most of the carbon or most of the oxygen is gone.
 
@@ -305,7 +311,7 @@ A mark would settle something else, too. Universes that each came straight out o
 
 Four links have a worked-out answer that is waiting for a test:
 
-1. **Why it comes apart.** Stuck energy wears out, and the odds of a universe come out near 1. Both rest on theory alone, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
+1. **Why it comes apart.** A stuck state leaks, which is ordinary physics. The odds of a universe come out near 1, but that rests on theory alone, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
 2. **How stuck energy became particles.** The Higgs field can do it. The push itself needs an odd shape, with a bump, a long flat stretch, a cliff and a gentle tail, and nobody knows why it would have one.
 3. **Why matter won.** Heavy neutrino partners can do it, but none has been seen.
 4. **What dark matter is.** The third partner is the tidiest guess and the weakest link. [X-ray and other searches have ruled out the simplest version](https://arxiv.org/abs/2210.05214), so it needs an extra helper. [A heavier particle that feels only gravity](https://arxiv.org/abs/1903.10973) or [small black holes](https://arxiv.org/abs/2601.06024) could also do the job.
@@ -326,8 +332,8 @@ None of this puts the framework outside science. What has to repeat is the measu
 | Dark energy now | It holds perfectly constant. Then every new bit of space brings its own, and it isn’t a leftover. | [Leans toward fading](https://arxiv.org/abs/2605.27221), at about 3 sigma |
 | Dark energy in the past | It was clearly weaker than it is today. A leftover can only run down. | [A free-form reading of the data](https://arxiv.org/abs/2606.05853) shows a past hump at about 2 sigma, but a push that only fades fits about as well |
 | Shape of space | Space curves closed, like a ball. The inside of a bubble has to curve the other way. | Leans open at 2 to 3 sigma, and [at about 2 with the newest map](https://arxiv.org/abs/2608.31136) |
-| Gravitational waves from the burst | They aren’t at 0.003 to 0.009 of the ripples’ power. That breaks the one-dial version. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
-| Weight of the three neutrinos | They total well above 0.06 electronvolts. The lightest should weigh almost nothing. | [Capped between 0.056 and 0.152](https://arxiv.org/abs/2607.24742) |
+| Gravitational waves from the burst | They aren’t at 0.003 to 0.009 of the ripples’ power. That breaks the version where one dial sets both ends. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
+| Weight of the three neutrinos | They total well above 0.06 electronvolts. The lightest should weigh almost nothing. | [Capped between 0.056 and 0.152](https://arxiv.org/abs/2607.24742). With a push that only fades, 0.059 is a squeeze unless space curves |
 | Gravity between two tiny crystals | Gravity alone can’t entangle them. Then it isn’t a balance between quantum parts. | [Experiments are designed](https://arxiv.org/abs/2509.01586) but not done |
 
 Chance alone produces a 2 sigma lean about once in 22 tries, and 3 sigma about once in 370. Physicists usually wait for 5.
@@ -354,4 +360,4 @@ Standard results, used without opening a page:
 - The temperatures and times for quarks, nuclei and atoms, how stars build elements up to iron, and where elements and dead stars give out.
 - The one-in-a-billion matter surplus, how carbon and oxygen depend on the nuclear glue, and the size and mass of the simplest lab-grown cell.
 
-Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the first tries of 200 new quantum states, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, and the 10¹²⁴.
+Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the first tries of 200 new quantum states, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, how far off the neutrinos’ weight is with and without the curve, how long a stuck sky lasts under the two proposed rules, the drop when the Higgs field settled, and the 10¹²⁰ to 10¹²⁴.

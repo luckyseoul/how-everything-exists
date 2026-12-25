@@ -2,6 +2,29 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 24, 2026: Gemini's review
+
+**What set it off.** Nick had Gemini review the live document. [Its review](https://share.gemini.google/JklRluBZucRT) recalculated more than a dozen of our numbers and agreed with all but one. Every criticism was then checked at the source.
+
+**What held up**
+
+- The two rules of quantum gravity we leaned on for letting go would also end the dark sky. It's worse than the review said: with our burst's energy, that sky would be gone in under 10⁻²⁴ seconds, and we want hundreds of billions of years. Both rules moved from support to "cuts against". Ordinary leaking does the job, and it has a stand-in in the lab.
+- The energy books were written for flat space, one section after we argue for a curve. The curve makes up the difference, so the sum is still zero.
+- A push that only fades squeezes the neutrinos. A new fit, `fits/neutrinos.py`, puts the lab's lowest weight 2.7 sigma off in flat space and 1.6 with the curve. The other supernova sets give 2.5 to 2.9 and 1.4 to 1.9. The review left the curve out.
+- "Only two parts are new" hid three smaller guesses. The summary now lists them.
+- 10¹²⁴ was one way of counting. It's now 10¹²⁰ to 10¹²⁴.
+- The study about life starting twice had no link, and two RNA results had lost their conditions.
+
+**What didn't**
+
+- It said the "one dial" is never explained. It is, in the section on the receipt.
+- It called [the paper](https://arxiv.org/abs/1012.3667) behind "our first moment is a surface of light" the wrong one. That paper says so in its introduction. The link now goes to [a plainer source](https://arxiv.org/abs/0712.0571) all the same.
+- It wanted a section on evolution. Nick set the first cell as the stopping point, and one line now says the stop is on purpose.
+
+**What it missed.** The quantum liquids that back our rule about the floor also say that a settled stuck state doesn't push. That's against our dark sky, and it's now in the section on the receipt and in gap 6.
+
+**Next.** Still job 1. When a slope passes, run the neutrinos with it.
+
 ## December 23, 2026, late: a bubble inside our own universe
 
 **What changed.** Nick sent [a video about false vacuum decay](https://www.youtube.com/watch?v=UPRpsqS7XkU), and it showed two holes. The step where a region lets go had no lab evidence beside it. Now it has a stand-in: chilled atoms that let go by growing bubbles. And nothing said whether a bubble could go off inside ours. The part on survivor bias in `framework.md` now does. `papers.md` has three new entries, and the live document matches.

@@ -17,7 +17,7 @@ A speculative framework that runs from nothing to first life in one chain. It ke
 5. Black holes take some of it partway back. Space spreads the rest until it's thin, even and dark.
 6. Ours is one universe among many, and the whole is far older than our 13.8 billion years.
 
-Only two parts of the chain haven't been seen: one push that fades, and three partners for the neutrinos.
+Only two parts of the chain haven't been seen: one push that fades, and three partners for the neutrinos. Three smaller guesses come with them.
 
 ## Where to look
 
@@ -51,6 +51,7 @@ python3 check.py              # a few seconds; exits 1 if any number is off
 python3 fits/fit.py           # about a minute on two cores; needs gcc
 python3 fits/profiles.py      # error bars
 python3 fits/floor.py         # how much of the push could be a floor that never fades
+python3 fits/neutrinos.py     # how heavy the neutrinos can be if the push only fades; about ten minutes
 python3 figures/draw.py       # redraws the chain and the chart
 
 ./first-tries/run.sh          # 2.2 GB of public quantum computer runs, then about two minutes
@@ -60,4 +61,4 @@ python3 scan/scan.py --since 2026-12-23    # papers that came out after the last
 
 ## Status
 
-Working draft, prepared with AI assistance. Nobody independent has reviewed it.
+Working draft, prepared with AI assistance. Gemini, another AI, [reviewed it](https://share.gemini.google/JklRluBZucRT) on December 24, 2026. No person has reviewed it independently.

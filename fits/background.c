@@ -1,12 +1,15 @@
 // background expansion: radiation, massive neutrinos, matter, curvature, and one of: Lambda, w0wa, exponential-potential field, thawing formula
 #include <math.h>
 #define NG 2.7255
-static double fnu(double y){return pow(1+pow(0.3173*y,1.83),1/1.83);}
-static double dfnu(double y){double u=pow(0.3173*y,1.83);return pow(1+u,1/1.83-1)*u;} // y f'(y)
+// a negative mass is a bookkeeping trick from the neutrino surveys: it takes away the density that the same positive mass would add
+static double fnu(double y){return y<0?2-fnu(-y):pow(1+pow(0.3173*y,1.83),1/1.83);}
+static double dfnu(double y){if(y<0)return -dfnu(-y);double u=pow(0.3173*y,1.83);return pow(1+u,1/1.83-1)*u;} // y f'(y)
+static double Mnu=0.06; // weight of the heaviest neutrino in eV, the other two massless
+void set_mnu(double m){Mnu=m;}
 typedef struct{double Og,Onr,Om,Ok,y1,h;int nmass;} C;
 static void S(const C*c,double N,double*s,double*ds){
   double a=exp(N),a2=a*a,a4=a2*a2;
-  // photons + 3 neutrinos (Neff=3.044): two massless, one 0.06 eV
+  // photons + 3 neutrinos (Neff=3.044): two massless, one of weight Mnu
   double onu=c->Onr/3; double y=c->y1*a;
   double nu=onu*(2+fnu(y))/a4, dnu=-4*nu+onu*dfnu(y)/a4;
   double g=c->Og/a4,m=c->Om/(a2*a),k=c->Ok/a2;
@@ -29,7 +32,7 @@ static double field(const C*c,double N0,int n,double lam,double U0,double*E2,dou
 // model 0 Lambda;1 w0wa;2 field(lambda=p1, floor=p2, a share of today's push);3 thawing w=-1+(1+w0)a^3
 int bg(double h,double wb,double wbc,double Ok,int model,double p1,double p2,double N0,int n,double*E2,double*rho,double*w,double*DC){
   C c; double h2=h*h; c.Og=2.4728e-5*pow(NG/2.7255,4)/h2; c.Onr=c.Og*0.2271*3.044; c.h=h; c.Ok=Ok; c.Om=wbc/h2;
-  c.y1=0.06/(1.95*0.0+ (pow(4./11.,1./3.)*NG*8.617333e-5)*pow(3.044/3.0,0.25));
+  c.y1=Mnu/(1.95*0.0+ (pow(4./11.,1./3.)*NG*8.617333e-5)*pow(3.044/3.0,0.25));
   double s,ds; S(&c,0,&s,&ds); double Ode=1-s; if(Ode<=0)return 1; double dN=-N0/n;
   if(model==2){
     Uf=p2*Ode; double top=Ode-Uf,lo=top*0.5,hi=top*6,U0=top; if(top<=0)return 4; // shoot for E(1)=1
