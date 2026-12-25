@@ -36,6 +36,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | Empty space's own jitter doesn't push, because there is nothing for it to be apart from | Nick's rule that forces come from separation, turned on the jitter by Claude. Volovik (2006) and Maggiore (2010) argued much the same | Dec 23 | Kept as a guess. It accounts for the 10¹²⁰ to 10¹²⁴, but not for the size of what's left |
 | A push that only fades, in an open bubble, fits the data | Claude's fits, and papers from 2025 | Dec 23 | Kept. It took away the main evidence against the receipt |
 | The quantum part isn't a separate rulebook. Undivided, parted but not hit, and hit are three stages of one | Nick raised the mismatch, Claude worked out the stages | Dec 25 | In, as "Where the quantum part fits". It adds no new part. Two holes came with it: why one outcome turns up, and how gravity joins in |
+| The nothing has zero dimensions. A dimension is one way to be apart, so parting makes them | Nick suggested calling it the 0th dimension | Dec 25 | In, under "Outside". It also squares his first picture of the nothing, everything still and evenly spread, with everything in one spot: with no distance they're the same. Why there are four went under survivor bias |
 
 ## What was dropped, and why
 

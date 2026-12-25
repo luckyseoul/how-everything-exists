@@ -43,6 +43,8 @@ Every step uses what the earlier steps made, and the count of pieces climbs from
 
 That isn’t a time before the universe. Before and after are already a separation, so there was never an earlier moment when nothing sat waiting to be set off. It’s how the whole looks from outside, where there’s nobody to look.
 
+It has no dimensions, either. A dimension is one way to be apart, and spacetime has four: three of space and one of time. The nothing has zero, so the closest thing in math is a single point, without the page it’s drawn on. With no distance, everything spread out evenly and everything in one spot are the same picture. Parting is what makes dimensions. On paper, [several attempts at quantum gravity](https://arxiv.org/abs/1705.05417) find the count dropping from four to about two at the smallest distances, so it may not be fixed.
+
 Three recent calculations say what that would mean. They use simplified models of gravity, so they are support on paper and not evidence:
 
 - **From outside, it is nothing.** [A closed universe has only one possible state](https://arxiv.org/abs/2501.02359), which leaves nothing to say about it.
@@ -309,6 +311,8 @@ Each universe could have its own spacetime, most of them close to ours and a few
 It also comes with a catch. No clock runs in all of them, and [timing them all by one clock leads to paradoxes](https://arxiv.org/abs/astro-ph/0002156). Years don’t carry over from one universe to another, but order does wherever one thing led to another, so the age of the whole may be better counted in generations than in years.
 
 **Survivor bias, in layers.** We can only find ourselves in a universe that can grow witnesses, so ours is a survivor by definition. The same filter runs again on our solar system, on life here, and on every line of ancestors behind us. Each layer hides its duds, so the whole chain looks more likely than it was.
+
+It may even be why spacetime has the four dimensions it has. [With more than three of space](https://arxiv.org/abs/gr-qc/9702052), atoms couldn’t hold together. With fewer, there’d be no gravity to gather them.
 
 The idea has a track record, and it is mixed:
 

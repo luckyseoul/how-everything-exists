@@ -167,6 +167,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 **Helps**
 
 - [Weinberg, 1987](https://inspirehep.net/literature/22604) and [Martel, Shapiro and Weinberg, 1997](https://arxiv.org/abs/astro-ph/9701099): survivor bias makes a small, nonzero dark energy a reasonable thing to find.
+- [Tegmark, 1997](https://arxiv.org/abs/gr-qc/9702052): with more than three dimensions of space, no ordinary atoms. With fewer, no gravity. So witnesses would only find themselves in three of space and one of time.
 - [Ahmed and co-authors, 2002](https://arxiv.org/abs/astro-ph/0209274): dark energy as the small remainder of a near-perfect cancellation.
 - [Kipping, 2025](https://arxiv.org/abs/2504.05993): life likely starts fast on planets like Earth, by about 13 to 1.
 - [Tegmark and Bostrom, 2005](https://arxiv.org/abs/astro-ph/0512204): a clean record doesn’t show we’re safe, because only survivors keep records. Allowing for that, a wipeout comes less than once in a billion years.
@@ -211,6 +212,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Alexander and co-authors, 2021](https://arxiv.org/abs/2104.03902): the universe as something that learns its own laws.
 - [Jacobson, 2015](https://arxiv.org/abs/1505.04753): gravity from a balance between parts.
 - [Faraoni and Cooperstock, 2002](https://arxiv.org/abs/astro-ph/0212574): one way of counting that gives an endless open universe zero energy in total. They say there is no agreed way.
+- [Carlip, 2017](https://arxiv.org/abs/1705.05417): a review. Several unrelated attempts at quantum gravity find that space and time drop to about two dimensions at the smallest distances.
 - [Van Raamsdonk, 2010](https://arxiv.org/abs/1005.3035): space held together by shared quantum links.
 - [Chen and co-authors, 2018](https://arxiv.org/abs/1808.07388) and [Ciampini and co-authors, 2018](https://arxiv.org/abs/1803.01913): lab tests of how records turn a quantum blur into a shared fact.
 - [Pedalino and co-authors, 2026](https://arxiv.org/abs/2507.21211): clumps of more than 7,000 atoms still act quantum, the biggest yet.
