@@ -213,6 +213,9 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Faraoni and Cooperstock, 2002](https://arxiv.org/abs/astro-ph/0212574): one way of counting that gives an endless open universe zero energy in total. They say there is no agreed way.
 - [Van Raamsdonk, 2010](https://arxiv.org/abs/1005.3035): space held together by shared quantum links.
 - [Chen and co-authors, 2018](https://arxiv.org/abs/1808.07388) and [Ciampini and co-authors, 2018](https://arxiv.org/abs/1803.01913): lab tests of how records turn a quantum blur into a shared fact.
+- [Pedalino and co-authors, 2026](https://arxiv.org/abs/2507.21211): clumps of more than 7,000 atoms still act quantum, the biggest yet.
+- [Hornberger and co-authors, 2003](https://arxiv.org/abs/quant-ph/0303093) and [Hackermüller and co-authors, 2004](https://arxiv.org/abs/quant-ph/0402146): big molecules stop acting quantum when gas hits them or when they glow with heat, by as much as theory says.
+- [Yin and co-authors, 2017](https://arxiv.org/abs/1707.01339): entangled light still matching at 1,200 kilometers.
 - [Bose and co-authors, 2025](https://arxiv.org/abs/2509.01586): the planned test of whether gravity is quantum.
 - [Latorre, Pascual and Tarrach, 1994](https://arxiv.org/abs/hep-th/9408016): how fast light crosses disturbed empty space depends only on how its energy differs from undisturbed space.
 - [Beenakker, 2026](https://arxiv.org/abs/2609.14155): how much faster light should go between two mirrors, and how to look for the same thing with sound in cold atoms, where it’s about 10²⁸ times bigger.

@@ -1,6 +1,6 @@
 # How everything exists: a speculative framework
 
-Nicholas Perry · Dec 24, 2026
+Nicholas Perry · Dec 25, 2026
 
 ## Summary
 
@@ -184,6 +184,24 @@ Light is also the plainest case of the rule. It travels as a spread-out shape an
 
 **Speculative.** A universe without light is the control experiment. It could still have space, gravity and neutrinos, so it would be barely witnessed rather than unwitnessed. It would never build an atom, because the force that carries light is also the force that holds atoms together.
 
+## Where the quantum part fits
+
+**Measured.** Small things look like they run on their own rules. A particle that nothing has hit can be in several states at once, and a chair never looks that way. But size isn’t what makes the difference. [Clumps of more than 7,000 atoms](https://arxiv.org/abs/2507.21211) still act quantum when they’re left alone, and nobody has found a size where that stops.
+
+What makes the difference is getting hit. [Let some gas in](https://arxiv.org/abs/quant-ph/0303093), or [heat the thing until it glows](https://arxiv.org/abs/quant-ph/0402146), and the quantum behavior fades by as much as theory says it should. Air and light strike a chair all the time, so it never gets to stay undecided.
+
+**Speculative.** So this picture needs one set of rules, not two. They come in stages:
+
+1. **Undivided.** Nothing is apart, so there’s nothing for a rule to say.
+2. **Parted, but not hit yet.** Every option is still open, and the quantum rules give the odds.
+3. **Hit.** There’s a record, and one option is settled. Enough hits look like the everyday rules.
+
+It’s the split between outside and inside again, only small. Whatever gets hit has one answer. Anything the record hasn’t reached still has every option open, and from outside the whole, nothing is ever settled.
+
+[Two entangled particles](https://arxiv.org/abs/1707.01339) fit as well. They act as one thing even 1,200 kilometers apart, because in that one respect they aren’t apart.
+
+Two holes are left. The quantum rules give only the odds, and [records alone may not explain](https://arxiv.org/abs/0906.0315) why one option turns up and not another. And Einstein’s gravity needs everything to be somewhere definite, which is the one thing quantum rules don’t promise. The guess here is that gravity comes out of the quantum side too. A test with two tiny crystals, in the table further down, could rule that out.
+
 ## First matter, first atoms
 
 **Speculative.** When the push let go, space changed pace suddenly. A jolt like that shakes particles out of empty space, and [cold atoms set up to mimic an expanding universe](https://arxiv.org/abs/2202.10399) do the same. [Worked through for the real one](https://arxiv.org/abs/2210.05214), the known Higgs field can fill it with light and heat, if it also feels the bending of space.
@@ -318,7 +336,7 @@ Four links have a worked-out answer that is waiting for a test:
 
 Four holes have no answer yet:
 
-1. **Why the rules hold.** Rules can be a response to the parting, so none has to sit outside it. But something makes the same push get the same answer every time, and nobody knows what. The nearest tries [start from a witness alone](https://arxiv.org/abs/1712.01826) or [let the past set the odds](https://arxiv.org/abs/1205.3707), and each still needs one rule to get going.
+1. **Why the rules hold.** Rules can be a response to the parting, so none has to sit outside it. But something makes the same push get the same odds every time, and nobody knows what. Nothing says why one outcome turns up and not another, either. The nearest tries [start from a witness alone](https://arxiv.org/abs/1712.01826) or [let the past set the odds](https://arxiv.org/abs/1205.3707), and each still needs one rule to get going.
 2. **Why the receipt is so small.** Leaving field jitter out of the count would remove the worst of the mismatch, but nobody can say why what’s left is the size it is. Survivor bias misses by about 500. [One idea treats it as the remainder of a near-perfect cancellation](https://arxiv.org/abs/astro-ph/0209274) and gets the size about right, but it [has trouble with the oldest light](https://arxiv.org/abs/2307.13743).
 3. **How chemistry became life.** Many of the joints have been shown in a lab, one at a time, but never the whole run.
 4. **What is inside a black hole.** Light goes in, but none comes back to say.

@@ -2,6 +2,16 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026: where the quantum part fits
+
+**What set it off.** Nick pointed out that the quantum part of the universe doesn't seem to follow the same rules. The framework never said how it fits.
+
+**What changed.** A short section after the one on light. Getting hit is what switches the rules, not size, so one set covers both. It's the split between outside and inside again, only small, and it adds no new part. The first open hole now says "the same odds" and not "the same answer", because quantum rules don't give the same answer twice. It also names a missing piece: why one outcome turns up and not another.
+
+**Nick works from a Word file.** It's an export of both tabs of the live document, sent to him in the chat. Send a new one when the framework changes.
+
+**Next.** Still job 1.
+
 ## December 24, 2026: Gemini's review
 
 **What set it off.** Nick had Gemini review the live document. [Its review](https://share.gemini.google/JklRluBZucRT) recalculated more than a dozen of our numbers and agreed with all but one. Every criticism was then checked at the source.

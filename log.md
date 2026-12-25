@@ -35,6 +35,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | The rules are a response, and may not have been known before the action took place | Nick | Dec 23 | Kept as a guess. It closes out the first mover, because staying undivided would take a rule. It also caught the framework contradicting itself: one section said that not even a rule keeps the nothing empty, and the list of gaps said the undivided state already follows quantum rules. What's left is why the same push gets the same answer twice. John Wheeler and Lee Smolin have each argued something like it. [Tested the same night](first-tries/README.md) on 200 new quantum states: the rules held from the first tries on record, so any settling was over long ago |
 | Empty space's own jitter doesn't push, because there is nothing for it to be apart from | Nick's rule that forces come from separation, turned on the jitter by Claude. Volovik (2006) and Maggiore (2010) argued much the same | Dec 23 | Kept as a guess. It accounts for the 10¹²⁰ to 10¹²⁴, but not for the size of what's left |
 | A push that only fades, in an open bubble, fits the data | Claude's fits, and papers from 2025 | Dec 23 | Kept. It took away the main evidence against the receipt |
+| The quantum part isn't a separate rulebook. Undivided, parted but not hit, and hit are three stages of one | Nick raised the mismatch, Claude worked out the stages | Dec 25 | In, as "Where the quantum part fits". It adds no new part. Two holes came with it: why one outcome turns up, and how gravity joins in |
 
 ## What was dropped, and why
 
@@ -79,3 +80,4 @@ Nothing rules these out. None of them takes a guess away, so they stay here unti
 | Dec 23 | 272 paper searches, five fits, two unseen parts in place of a guess at every gap. This repo |
 | Dec 23, evening | Three results on empty space that Nick sent. The jitter left out of the receipt, and a fit with the floor left free. "Before" became "outside" |
 | Dec 24 | Gemini's review, checked point by point. Two supports dropped, the energy books and the neutrinos reworded, a new fit for the neutrinos' weight, and three smaller guesses out in the open |
+| Dec 25 | A section on where the quantum part fits, and a Word copy for Nick |
