@@ -10,6 +10,8 @@ Newest first. Add an entry when you stop, saying what changed, what you learned,
 
 **Later the same day.** Nick suggested calling the nothing the 0th dimension. The framework never mentioned dimensions at all. It now says the nothing has zero, because a dimension is one way to be apart. It also says why there may be four.
 
+**Then a thought experiment.** Nick wondered what other dimensions could exist. Following his logic turned up a published idea that might replace both unseen parts with one hidden dimension about a micron wide. It has a serious catch, so it's in the log and in the order of work as job 3, and not in the framework.
+
 **Nick works from a Word file.** It's an export of both tabs of the live document, sent to him in the chat. Send a new one when the framework changes.
 
 **Next.** Still job 1.
