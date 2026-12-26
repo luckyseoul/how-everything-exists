@@ -10,8 +10,8 @@ added on top, the way Linde did it for a simpler slope (hep-ph/9807493). One fie
   4. it falls freely until the Higgs quanta take over as light and heat, then freezes,
   5. it thaws today.
 
-Three numbers are not predicted, only matched: the strength of the ripples (height of the slope), today's push (its drop, g) and the curve of space
-(where the bump sits). The dial alpha comes from today's fade. Everything else comes out. Writes slope.json. Takes about ten minutes; needs gcc.
+Four numbers are not predicted, only matched: the strength of the ripples (height of the slope), today's push (its drop, g), how fast it fades (the
+dial, alpha) and the curve of space (where the bump sits). Everything else comes out. Writes slope.json. Takes about ten minutes; needs gcc.
 
 Units: reduced Planck mass = 1. Lengths in comoving space are measured in the curvature radius, so the curve adds 1/a^2 to H^2.
 """

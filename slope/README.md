@@ -6,7 +6,7 @@
 
 It's the "Exp II" slope of [Kallosh and co-authors](https://arxiv.org/abs/2608.19781), whose floor sits at zero, with a narrow bump added near the top. The bump is [Andrei Linde's trick](https://arxiv.org/abs/hep-ph/9807493) from 1998 for getting a bubble out of a one-field slope, and [Chudaykin and co-authors](https://arxiv.org/abs/2607.28445) suggested adding one to a slope like this. [Jing and co-authors](https://arxiv.org/abs/2605.00735) had already followed this kind of slope from the burst to today. As far as our search found, nobody had put the bubble on as well.
 
-Three things are matched and not predicted: how strong the ripples are (the slope's height), how strong the push is today (how far it drops), and how much space curves (where the bump sits). The dial comes from today's fade. The rest comes out.
+Four things are matched to the data and not predicted: how strong the ripples are (the slope's height), how strong the push is today (how far it drops), how fast it fades (the dial), and how much space curves (where the bump sits). The rest comes out.
 
 ## What comes out
 

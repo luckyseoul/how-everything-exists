@@ -134,7 +134,7 @@ Neither hint is settled. The data can’t yet fully tell a curve from a fading p
 
 Our fit calls for waves near 0.0046 of the ripples’ power. The 1 sigma range is 0.003 to 0.009. At 2 sigma it’s wide open, from 0.002 up to today’s limit. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
 
-We’ve now run one slope the whole way, from the bubble to today. It’s [theirs](https://arxiv.org/abs/2608.19781) with a small bump added near the top, [a trick Andrei Linde used in 1998](https://arxiv.org/abs/hep-ph/9807493) to get a bubble out of a simpler slope. The stuck sky sits behind the bump. Three things are set by hand: how strong the ripples are, how strong the push is today and how much space curves. The rest comes out:
+We’ve now run one slope the whole way, from the bubble to today. It’s [theirs](https://arxiv.org/abs/2608.19781) with a small bump added near the top, [a trick Andrei Linde used in 1998](https://arxiv.org/abs/hep-ph/9807493) to get a bubble out of a simpler slope. The stuck sky sits behind the bump. Four things are set to match the data: how strong the ripples are, how strong the push is today, how fast it fades and how much space curves. The rest comes out:
 
 - **The tilt and the waves fit.** They come out at 0.967 and 0.0046.
 - **The bump can be tiny.** One 1% high will do, as long as it’s narrow.
