@@ -18,7 +18,7 @@ The burst
   ok   most energy the burst can have had, waves below 0.033: 1.4e+16 GeV
   ok   compared with a 13.6 TeV collision: 1.0e+12 times
   ok   how far the push has weakened: 10^111.2
-  ok   pull of light and push of dark energy, same energy (rho + 3p): +2 and -2
+  ok   pull of light and push of dark energy that sits still, same energy (rho + 3p): +2 and -2
   ok   the push takes the lead again: 6.1 billion years ago
   ok   room for disorder at the start: 2e+11
   ok   room for disorder now: 3e+122
@@ -68,18 +68,26 @@ The fits (fits/results.jsonl, fits/profiles.json, fits/curves.csv)
   ok   curve of space: 0.0028 +0.0012 -0.0012
   ok   the push is down over 12 billion years: 9.4%
   ok   it only ever falls: True
-  ok   how much worse with a floor of 90% and 100%: 0.84 and 3.88 in chi2
+  ok   push of our dark energy today, over the pull of light: 0.899, with 3.4% of it moving
+  ok   how much worse a floor from far below zero to 75% can fit, any set: 0.99 in chi2
+  ok   the same in the list of gaps: 0.99
+  ok   a push that is all floor, sigma: none 0.3, Pantheon+ 1.6, Union3 2.1, DES-Dovekie 2.0, DESY5 3.0
   ok   push at half strength: 37.1 billion years
   ok   time between hits on a stray electron now: 3869 years
   ok   hits left on it, and the last one: 1.43e+06, 156 billion years
   ok   nearest groups of galaxies out of reach: 563 billion years
   ok   the same three with every set: ['26 to 78', '104 to 252', '206 to 2864']
-  ok   falling back together with a floor below zero: ['-1000%: 54', '-300%: 59', '-100%: 81', '-50%: 105']
+  ok   falling back together, soonest best fit: 36.7 billion years (Union3)
+  ok   and the soonest at 2 sigma: DES-Dovekie 33, DESY5 28, Pantheon+ 34, Union3 25, none 25
+  ok   both in the list of gaps: 36.7 and 24.9
   ok   and only then: every floor at or above zero grows forever
+  ok   age of the universe in our own fit: 13.69 billion years
   ok   the usual formula peaks: 4.5 billion years ago
 
 One dial, two ends
   ok   gravitational waves from the fade rate: 0.0030 to 0.0090, best 0.0045
+  ok   the same at 2 sigma: from 0.0022 up; a fade of 0.25 gives waves at the limit, and 2 sigma reaches down to 0.00
+  ok   the weakest waves at 3 sigma, any set: none 0.0011, Pantheon+ 0.0018, Union3 0.0012, DES-Dovekie 0.0018, DESY5 0.0014
   ok   new quantum states, first ten tries against the rest: 0.98 ± 0.12 in 200 circuits
   ok   the first try alone, sigma from random: 3.2
   ok   tilt of the ripples: 0.9675 to 0.9697

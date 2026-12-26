@@ -15,7 +15,7 @@ A speculative framework that runs from nothing to first life in one chain, and o
 3. Dark energy is the receipt, the part that never separated.
 4. Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell.
 5. Black holes take some of it partway back. Space spreads the rest until it's thin, even and dark.
-6. It ends when nothing is left within reach of anything else. That's worked out from our own fits, and it assumes the push fades all the way to zero.
+6. It ends patch by patch, when nothing is left within reach of anything else. That's worked out from our own fits, and it assumes the push fades all the way to zero.
 7. Ours is one universe among many, and the whole is far older than our 13.8 billion years.
 
 Only two parts of the chain haven't been seen: one push that fades, and three partners for the neutrinos. Three smaller guesses come with them.
@@ -50,8 +50,8 @@ python3 check.py              # a few seconds; exits 1 if any number is off
 
 ./fits/get_data.sh            # 285 MB of public distance data
 python3 fits/fit.py           # about a minute on two cores; needs gcc
-python3 fits/profiles.py      # error bars
-python3 fits/floor.py         # how much of the push could be a floor that never fades
+python3 fits/profiles.py      # error bars, and how strong the burst's waves should be; about two minutes
+python3 fits/floor.py         # could part of the push be a floor, above or below zero? About ten minutes
 python3 fits/neutrinos.py     # how heavy the neutrinos can be if the push only fades; about ten minutes
 python3 fits/future.py        # runs the fits forward to the end; a few seconds
 python3 figures/draw.py       # redraws the chain and the chart
@@ -63,4 +63,4 @@ python3 scan/scan.py --since 2026-12-23    # papers that came out after the last
 
 ## Status
 
-Working draft, prepared with AI assistance. Gemini, another AI, [reviewed it](https://share.gemini.google/JklRluBZucRT) on December 24, 2026. No person has reviewed it independently.
+Working draft, prepared with AI assistance. Gemini, another AI, [reviewed it](https://share.gemini.google/JklRluBZucRT) on December 24, 2026. Astra 6.3 reviewed it on December 25 and reran some of the fits. No person has reviewed it independently.

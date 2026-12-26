@@ -26,6 +26,7 @@ The rest is in [first.txt](first.txt). The files are in the order the tries were
 
 ## What it can't say
 
+- **It doesn't rule out Smolin's idea.** The 8 sigma is against ten random tries and nothing else. He doesn't say how many tries a law needs, or what the early ones look like. He also allows for parts that do have a past, and these states were built from gates that had been run many times before.
 - **The first try on record may not be the first ever.** Google could have run some of these circuits in practice, and we found nothing in the paper that says either way. A law that settles in within a handful of tries could hide there.
 - **It says nothing about the start of the universe.** It only rules out settling that we could still catch in the act.
 - It's one machine, and nobody else has checked this.

@@ -9,7 +9,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Harlow, Usatyuk and Zhao, 2025](https://arxiv.org/abs/2501.02359): a closed universe has one state, yet anyone inside still sees ordinary quantum physics. The more there is to the observer, the closer it comes to exact.
 - [Abdalla and co-authors, 2025](https://arxiv.org/abs/2501.02632): counted from an observer’s point of view, the one state opens into an enormous number.
 - [Blommaert, Kudler-Flam and Urbach, 2025](https://arxiv.org/abs/2505.14771): with an observer added, the starting state is an even mix of everything.
-- [Abdalla and co-authors, 2026](https://arxiv.org/abs/2602.02682): the odds of any closed universe come out at nearly 1, or exactly 1.
+- [Abdalla and co-authors, 2026](https://arxiv.org/abs/2602.02682): nothing and any closed universe come out as nearly the same state, or exactly the same. The authors add that this can’t tell universes apart, so it predicts nothing useful.
 - [Zhao, 2026](https://arxiv.org/abs/2602.05939): one state from outside and many from inside don’t conflict.
 - [Nomura and Ugajin, 2026](https://arxiv.org/abs/2602.13387): ordinary predictions survive because observers see only part of the whole.
 - [Wei, 2025](https://arxiv.org/abs/2506.21489): the single state and the missing time are two separate problems, and an observer helps with both.
@@ -23,6 +23,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Liu, 2025](https://arxiv.org/abs/2509.14327): a large closed universe should have many states, not one.
 - [Blommaert and Levine, 2025](https://arxiv.org/abs/2505.24633): without an observer, a start with no edge predicts a small universe, which isn’t what we see.
 - [Feldbrugge, Lehners and Turok, 2017](https://arxiv.org/abs/1705.00192): finds a basic obstacle to any smooth start from nothing.
+- [Abdalla and co-authors, 2026](https://arxiv.org/abs/2602.02682), again: once the recipe is changed so it can tell universes apart, a start with no edge is ruled out.
 - [Carroll, 2018](https://arxiv.org/abs/1802.02231): why anything exists may have no answer at all.
 
 ## 2. Stuck energy lets go

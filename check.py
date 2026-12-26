@@ -90,7 +90,7 @@ check('compared with a 13.6 TeV collision', f'{V4/13600:.1e} times', near(V4/136
 rho_now = 3*(1.4377e-42)**2*MP**2*OL                  # GeV^4; H0 = 1.4377e-42 GeV
 drop = math.log10(V4**4/rho_now)
 check('how far the push has weakened', f'10^{drop:.1f}', round(drop) == 111, 'up to 10¹¹¹ times weaker')
-check('pull of light and push of dark energy, same energy (rho + 3p)', f'{1+3/3:+.0f} and {1-3:+.0f}', 1+3/3 == -(1-3), 'dark energy pushes as hard as light pulls')
+check('pull of light and push of dark energy that sits still, same energy (rho + 3p)', f'{1+3/3:+.0f} and {1-3:+.0f}', 1+3/3 == -(1-3), 'dark energy that sits perfectly still pushes exactly as hard as light pulls')
 z = (2*OL/Om)**(1/3)-1
 back = integrate.quad(lambda x: 1/((1+x)*E(x)), 0, z)[0]/H0/yr/1e9
 check('the push takes the lead again', f'{back:.1f} billion years ago', near(back, 6, .05), 'took the lead again about 6 billion years ago')
@@ -229,10 +229,18 @@ fall = 1-1/curve[-1][1]
 check('the push is down over 12 billion years', f'{100*fall:.1f}%', curve[-1][0] == 12 and round(100*fall) == 9, 'down about 9% over the last 12 billion years')
 check('it only ever falls', all(a[1] <= b[1] for a, b in zip(curve, curve[1:])), all(a[1] <= b[1] for a, b in zip(curve, curve[1:])), 'a leftover can only run down')
 top = max(curve, key=lambda r: r[2])[0]
-floor = {q['share']: q['worse_by'] for q in json.load(open(os.path.join(HERE, 'fits', 'floor.json')))['points']}
-check('how much worse with a floor of 90% and 100%', f'{floor[.9]:.2f} and {floor[1]:.2f} in chi2', all(v < 1 for s, v in floor.items() if s <= .9) and round(math.sqrt(floor[1])) == 2, 'anywhere from far below zero to 90% of today', 'by about 2 sigma', page=GAPS)
+w = fits['DES-Dovekie', 'fading curved']['w0']                       # pressure over energy today. -1 would be sitting still
+check('push of our dark energy today, over the pull of light', f'{-(1+3*w)/2:.3f}, with {100*(1+w)/2:.1f}% of it moving', round(-(1+3*w)/2, 1) == .9 and round(100*(1+w)/2) == 3, 'about 3% of it is moving', 'today it pushes about 90% as hard')
+floor = {}
+for q in json.load(open(os.path.join(HERE, 'fits', 'floor.json')))['points']:
+    floor.setdefault(q['share'], {})[q['set']] = q['worse_by']
+upto = {s: max(v.values()) for s, v in floor.items() if s <= .75}
+check('how much worse a floor from far below zero to 75% can fit, any set', f'{max(upto.values()):.2f} in chi2', max(upto.values()) < 1 and len(floor[.75]) == 5, 'Anything from far below zero to 75% of today’s push fits about as well, whichever supernovae go in')
+check('the same in the list of gaps', f'{max(upto.values()):.2f}', True, 'anywhere from far below zero to 75% of today', page=GAPS)
+allf = {n: math.sqrt(v) for n, v in floor[1].items()}
+check('a push that is all floor, sigma', ', '.join(f'{n} {v:.1f}' for n, v in allf.items()), round(allf['DES-Dovekie']) == 2 and round(min(allf.values()), 1) == .3 and round(max(allf.values())) == 3, 'by about 2 sigma with our main set and by 0.3 to 3 with the others', page=GAPS)
 fut = json.load(open(os.path.join(HERE, 'fits', 'future.json')))
-ours, every = fut['DES-Dovekie']['fades'], [fut[k]['fades'] for k in fut if k != 'floors']
+ours, every = fut['DES-Dovekie']['fades'], [fut[k]['fades'] for k in fut if k not in ('floors', 'soonest')]
 span = lambda f: (min(map(f, every)), max(map(f, every)))
 check('push at half strength', f"{ours['push_halves']:.1f} billion years", round(ours['push_halves']) == 37, 'about 37 billion years to drop to half')
 check('time between hits on a stray electron now', f"{ours['years_between_hits_now']:.0f} years", round(ours['years_between_hits_now'], -3) == 4000, 'about once every 4,000 years')
@@ -240,17 +248,27 @@ check('hits left on it, and the last one', f"{ours['hits_left']:.3g}, {ours['las
 check('nearest groups of galaxies out of reach', f"{ours['gone']['near']:.0f} billion years", round(ours['gone']['near'], -1) == 560, 'about 560 billion years')
 a, b, d = span(lambda r: r['push_halves']), span(lambda r: r['last_hit']), span(lambda r: r['gone']['near'])
 check('the same three with every set', [f'{x:.0f} to {y:.0f}' for x, y in (a, b, d)], (round(a[0]), round(a[1]), round(b[0], -1), round(b[1], -1), round(d[0], -2), round(d[1], -2)) == (26, 78, 100, 250, 200, 2900), 'from 26 to 78 billion years, 100 to 250 billion, and 200 billion to 2.9 trillion')
-crunch = [(q['share'], q['crunch']) for q in fut['floors'] if 'crunch' in q]
-check('falling back together with a floor below zero', [f'{s:+.0%}: {t:.0f}' for s, t in crunch], all(s < 0 for s, _ in crunch) and min(t for _, t in crunch) > 50, 'at least 50 billion')
-check('and only then', 'every floor at or above zero grows forever', all('crunch' not in q for q in fut['floors'] if q['share'] >= 0), 'so no crunch')
+ends = [(q['crunch'], q['set'], q['share']) for q in fut['floors'] if 'crunch' in q]
+edge = {k: v['2'] for k, v in fut['soonest'].items()}
+check('falling back together, soonest best fit', f'{min(ends)[0]:.1f} billion years ({min(ends)[1]})', len(ends) == 30 and round(min(ends)[0]) == 37, 'the best fits have it in 37 billion years at the soonest')
+check('and the soonest at 2 sigma', ', '.join(f'{k} {v:.0f}' for k, v in edge.items()), len(edge) == 5 and round(min(edge.values())) == 25, 'at 2 sigma the data allow it in about 25 billion')
+check('both in the list of gaps', f'{min(ends)[0]:.1f} and {min(edge.values()):.1f}', True, 'in 37 billion years at the soonest', 'at 2 sigma the data allow it in about 25 billion', page=GAPS)
+check('and only then', 'every floor at or above zero grows forever', all(('crunch' in q) == (q['share'] < 0) for q in fut['floors']), 'so no crunch')
+check('age of the universe in our own fit', f"{ours['age']:.2f} billion years", round(ours['age'], 1) == 13.7, 'Our own fit makes it 13.7')
 check('the usual formula peaks', f'{top:.1f} billion years ago', 4 <= top <= 4.5, 'growing until about 4 billion years ago')
 
 head('One dial, two ends')
 lam = prof['lambda']
-r = {}
+r = {}                                                # waves against ripples
 for name, v in (('low', lam['best']+lam['plus']), ('best', lam['best']), ('high', lam['best']-lam['minus'])):
     r[name] = 12*(2/(3*v*v))/63**2                    # alpha = 2/(3 lambda^2), r = 12 alpha/N^2, N = 63
-check('gravitational waves from the fade rate', f"{r['low']:.4f} to {r['high']:.4f}, best {r['best']:.4f}", round(r['low'], 3) == .003 and round(r['high'], 3) == .009, '0.003 to 0.009 of the ripples’ power')
+check('gravitational waves from the fade rate', f"{r['low']:.4f} to {r['high']:.4f}, best {r['best']:.4f}", round(r['low'], 3) == .003 and round(r['high'], 3) == .009 and round(r['best'], 4) == .0045, 'waves near 0.0045 of the ripples’ power', 'The 1 sigma range is 0.003 to 0.009')
+wave = lambda v: 8/(v*v*63**2)                        # the same formula in one step
+fade = prof['fade']
+low2, cap = wave(fade['DES-Dovekie']['2'][1]), math.sqrt(8/(.033*63**2))
+check('the same at 2 sigma', f"from {low2:.4f} up; a fade of {cap:.2f} gives waves at the limit, and 2 sigma reaches down to {fade['DES-Dovekie']['2'][0]:.2f}", round(low2, 3) == .002 and fade['DES-Dovekie']['2'][0] < cap, 'from 0.002 up to today’s limit')
+low3 = {k: wave(v['3'][1]) for k, v in fade.items()}
+check('the weakest waves at 3 sigma, any set', ', '.join(f'{k} {v:.4f}' for k, v in low3.items()), len(low3) == 5 and round(min(low3.values()), 3) == .001, 'They’re weaker than about 0.001 of the ripples’ power')
 first = json.load(open(os.path.join(HERE, 'first-tries', 'first.json')))
 match, spread, _ = first['first']['10']
 check('new quantum states, first ten tries against the rest', f"{match:.2f} ± {spread:.2f} in {first['circuits']} circuits", round(match, 2) == .98 and round(spread, 2) == .12 and first['circuits'] == 200 and round(match/spread) == 8, '0.98 ± 0.12', 'about 8 sigma from random', page=GAPS)

@@ -35,8 +35,8 @@ int bg(double h,double wb,double wbc,double Ok,int model,double p1,double p2,dou
   c.y1=Mnu/(1.95*0.0+ (pow(4./11.,1./3.)*NG*8.617333e-5)*pow(3.044/3.0,0.25));
   double s,ds; S(&c,0,&s,&ds); double Ode=1-s; if(Ode<=0)return 1; double dN=-N0/n;
   if(model==2){
-    Uf=p2*Ode; double top=Ode-Uf,lo=top*0.5,hi=top*6,U0=top; if(top<=0)return 4; // shoot for E(1)=1
-    double f0=field(&c,N0,n/8,p1,lo,0,0,0)-1,f1=field(&c,N0,n/8,p1,hi,0,0,0)-1; if(p2!=0)for(int k=0;k<14&&f1<0;k++){hi*=2;f1=field(&c,N0,n/8,p1,hi,0,0,0)-1;} if(f0>0||f1<0)return 2;
+    Uf=p2*Ode; double top=Ode-Uf,lo=top*(p2<0?1:0.5),hi=top*6,U0=top; if(top<=0)return 4; // shoot for E(1)=1. The push only runs down, so it started at top or higher; below that, a floor under zero can turn E^2 negative
+    double f0=field(&c,N0,n/8,p1,lo,0,0,0)-1,f1=field(&c,N0,n/8,p1,hi,0,0,0)-1; if(p2!=0)for(int k=0;k<14&&f1<0;k++){hi*=2;f1=field(&c,N0,n/8,p1,hi,0,0,0)-1;} if(f0>1e-9||f1<0)return 2;
     for(int k=0;k<60;k++){U0=lo-f0*(hi-lo)/(f1-f0); if(k%3==2)U0=.5*(lo+hi); double f=field(&c,N0,n/8,p1,U0,0,0,0)-1; if(fabs(f)<1e-10)break; if(f<0){lo=U0;f0=f;}else{hi=U0;f1=f;}}
     field(&c,N0,n,p1,U0,E2,rho,w); for(int i=0;i<=n;i++)if(!(E2[i]>0))return 3;
   } else for(int i=0;i<=n;i++){

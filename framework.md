@@ -8,7 +8,7 @@ Everything adds up to one undivided thing. From outside it has only one possible
 
 Inside, a region lets go, and the parting itself makes the forces. What breaks loose is light, whose gravity pulls. What stays put is dark energy, whose gravity pushes, and it is still here as the receipt.
 
-Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell. Black holes take some of it partway back, and it ends when nothing is left within reach of anything else. In this picture ours is one universe among many, and the whole is far older than our 13.8 billion years.
+Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell. Black holes take some of it partway back, and it ends patch by patch, when nothing is left within reach of anything else. In this picture ours is one universe among many, and the whole is far older than our 13.8 billion years.
 
 Only two parts of the chain are new, in the sense that nobody has seen them yet:
 
@@ -49,7 +49,7 @@ Three recent calculations say what that would mean. They use simplified models o
 
 - **From outside, it is nothing.** [A closed universe has only one possible state](https://arxiv.org/abs/2501.02359), which leaves nothing to say about it.
 - **From inside, it is everything.** [Add a witness](https://arxiv.org/abs/2505.14771), and the same starting state becomes an even mix of every possible state.
-- **Nothing has to push it.** [The odds of getting from nothing to any closed universe](https://arxiv.org/abs/2602.02682) come out at almost exactly 1.
+- **Nothing has to push it.** [Nothing and any closed universe](https://arxiv.org/abs/2602.02682) come out as almost exactly the same state, so there’s no step between them to push. That doesn’t say how likely a universe is. The authors say it predicts nothing useful, because every universe comes out equally close to nothing.
 
 So there is no first step to trigger. The whole never changes from outside, and being split is how it looks from inside. [An experiment with two entangled photons](https://arxiv.org/abs/1310.4691) shows the same thing in miniature: the pair as a whole stayed static, while one photon served as a clock and the other one changed.
 
@@ -61,7 +61,7 @@ The rules come with the parting. A rule says what one thing does to another, so 
 
 [The calculation behind the single state](https://arxiv.org/abs/2501.02359) agrees on paper. With no witness, there’s nothing for quantum rules to work on. With one inside, they show up, and the more there is to the witness, the closer they come to exact. [Lee Smolin](https://arxiv.org/abs/1205.3707) goes a step further: the first few times something new happens, no law covers it, and the law is what the repeats settle into.
 
-If so, the settling was over long ago. [Google’s quantum computer runs](https://zenodo.org/records/4458289) made states that had almost certainly never existed, and in the 200 we checked, the rules held from the first tries on record.
+Nobody has caught that happening. [Google’s quantum computer runs](https://zenodo.org/records/4458289) made states that had almost certainly never existed, and in the 200 we checked, the rules held from the first tries on record. That doesn’t rule the idea out, because he doesn’t say how many tries it takes, and the parts those states were built from weren’t new.
 
 Two things hold without any rule, because they’re part of what being apart means:
 
@@ -83,7 +83,7 @@ The parting doesn’t release the forces, it makes them:
 - **Light is what breaks loose.** Its gravity pulls. At that heat every particle moves at nearly light speed and pulls the way light does, so all of it counts.
 - **Dark energy is what stays put.** Its gravity pushes. It’s perfectly even, it doesn’t clump or move, and nobody can see it, which is how the undivided state would look.
 
-For the same amount of energy, dark energy pushes as hard as light pulls. They are a true pair, and dark energy is the receipt: the part that never separated, still here.
+For the same amount of energy, dark energy that sits perfectly still pushes exactly as hard as light pulls. They are a true pair, and dark energy is the receipt: the part that never separated, still here. Ours has started to come down. By our fit about 3% of it is moving, and the moving part pulls, so today it pushes about 90% as hard.
 
 At first almost all of it was stuck, so the push ruled. Then it broke loose as light and matter, and the pull took over. What stayed stuck is now up to 10¹¹¹ times weaker than that first push.
 
@@ -132,7 +132,7 @@ Neither hint is settled. The data can’t yet fully tell a curve from a fading p
 
 **Speculative.** One push can do both jobs. [Models updated in August 2026](https://arxiv.org/abs/2608.19781) use a single field for the first burst and for today’s dark energy, and they stay within current limits. In the simplest ones [a single dial sets both ends](https://arxiv.org/abs/1712.09693), so how fast the push fades today also fixes how strong the burst’s gravitational waves were.
 
-Our fit calls for waves at 0.003 to 0.009 of the ripples’ power. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
+Our fit calls for waves near 0.0045 of the ripples’ power. The 1 sigma range is 0.003 to 0.009. At 2 sigma it’s wide open, from 0.002 up to today’s limit. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
 
 **Speculative.** The receipt isn’t the jitter of empty space. That jitter is the floor, the lowest any field can go. Counted in full, it would push 10¹²⁰ to 10¹²⁴ times harder than what we see, depending on where the count stops. But if forces come from things being set apart, the floor can’t push, because there’s nothing for it to be apart from. The receipt can. It’s energy still standing above the floor, and it fades as it comes down.
 
@@ -310,11 +310,15 @@ The same fits can be run forward in time. They give this universe an ending, as 
 
 With other supernova sets, or none, the first three run from 26 to 78 billion years, 100 to 250 billion, and 200 billion to 2.9 trillion.
 
-**Speculative.** A record is what makes something a settled fact, so this universe is over when the last record gets made. Nothing is left within reach of anything else, and with no more hits there’s no before and after. The start has nothing apart. The end has nothing together. Witnesses only exist in between.
+**Speculative.** A record is what makes something a settled fact, so a patch of this universe is over when its last record gets made. Nothing is left within reach of anything else, and with no more hits there’s no before and after.
+
+There’s no last record for the whole thing. From inside, space is endless, so it goes out one patch at a time, and some patch somewhere is always still going.
+
+The start has nothing apart. The end has nothing together. Witnesses only exist in between.
 
 That isn’t a return to the start, because nothing gathers the pieces back. And it’s only our bubble. The sky outside keeps going.
 
-The floor decides all this. Below zero, the pull wins in the end and everything falls back together. [One 2025 model](https://arxiv.org/abs/2506.24011) has that happen in about 20 billion years. On our slope it would take at least 50 billion. Our rule says the floor can’t push or pull, so no crunch, but the data fit about as well either way.
+The floor decides all this. Below zero, the pull wins in the end and everything falls back together. [One 2025 model](https://arxiv.org/abs/2506.24011) has that happen in about 20 billion years. On our slope, the best fits have it in 37 billion years at the soonest, and at 2 sigma the data allow it in about 25 billion. Our rule says the floor can’t push or pull, so no crunch, but the data fit about as well either way.
 
 ## Other universes: the fireworks
 
@@ -322,11 +326,11 @@ The floor decides all this. Below zero, the pull wins in the end and everything 
 
 In that picture, our first moment wasn’t the first moment. The sky came first, and ours went off inside it.
 
-Two proposed rules of quantum gravity say no such sky can exist. [One](https://arxiv.org/abs/1909.11063) forbids stuck states that last, and [the other](https://arxiv.org/abs/1810.11002) says they wear out. For a sky with at least our burst’s energy, both would end it in less than a trillionth of a trillionth of a second. Neither rule is proven, and the first one has a test. [It keeps the burst so weak](https://arxiv.org/abs/1909.11106) that nobody could ever find its gravitational waves, so finding them at 0.003 to 0.009 would rule it out as it stands.
+Two proposed rules of quantum gravity say no such sky can exist. [One](https://arxiv.org/abs/1909.11063) forbids stuck states that last, and [the other](https://arxiv.org/abs/1810.11002) says they wear out. For a sky with at least our burst’s energy, both would end it in less than a trillionth of a trillionth of a second. Neither rule is proven, and the first one has a test. [It keeps the burst so weak](https://arxiv.org/abs/1909.11106) that nobody could ever find its gravitational waves, so finding any at all would rule it out as it stands.
 
 Each universe could have its own spacetime, most of them close to ours and a few of them wild. One that only ran slower would look no different from inside, because its clocks would slow down with it. What would really differ is how the forces compare, and small changes go a long way: shift the nuclear glue by a few percent, and most of the carbon or most of the oxygen is gone.
 
-**How old is everything?** Ours is 13.8 billion years old, and that is measured. The guess here is that the whole is far older, into the hundreds of billions of years by our clock. Nothing yet can test that number, but it shouldn’t be infinite, because [a sky that has always been growing](https://arxiv.org/abs/2604.20809) must have had a start.
+**How old is everything?** Ours is 13.8 billion years old, and that is measured. Our own fit makes it 13.7, because of the curve. The guess here is that the whole is far older, into the hundreds of billions of years by our clock. Nothing yet can test that number, but it shouldn’t be infinite, because [a sky that has always been growing](https://arxiv.org/abs/2604.20809) must have had a start.
 
 It also comes with a catch. No clock runs in all of them, and [timing them all by one clock leads to paradoxes](https://arxiv.org/abs/astro-ph/0002156). Years don’t carry over from one universe to another, but order does wherever one thing led to another, so the age of the whole may be better counted in generations than in years.
 
@@ -353,7 +357,7 @@ A mark would settle something else, too. Universes that each came straight out o
 
 Four links have a worked-out answer that is waiting for a test:
 
-1. **Why it comes apart.** A stuck state leaks, which is ordinary physics. The odds of a universe come out near 1, but that rests on theory alone, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
+1. **Why it comes apart.** A stuck state leaks, which is ordinary physics. That nothing has to push it rests on theory alone, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
 2. **How stuck energy became particles.** The Higgs field can do it. The push itself needs an odd shape, with a bump, a long flat stretch, a cliff and a gentle tail, and nobody knows why it would have one.
 3. **Why matter won.** Heavy neutrino partners can do it, but none has been seen.
 4. **What dark matter is.** The third partner is the tidiest guess and the weakest link. [X-ray and other searches have ruled out the simplest version](https://arxiv.org/abs/2210.05214), so it needs an extra helper. [A heavier particle that feels only gravity](https://arxiv.org/abs/1903.10973) or [small black holes](https://arxiv.org/abs/2601.06024) could also do the job.
@@ -374,9 +378,9 @@ None of this puts the framework outside science. What has to repeat is the measu
 | Dark energy now | It holds perfectly constant. Then every new bit of space brings its own, and it isn’t a leftover. | [Leans toward fading](https://arxiv.org/abs/2605.27221), at about 3 sigma |
 | Dark energy in the past | It was clearly weaker than it is today. A leftover can only run down. | [A free-form reading of the data](https://arxiv.org/abs/2606.05853) shows a past hump at about 2 sigma, but a push that only fades fits about as well |
 | Shape of space | Space curves closed, like a ball. The inside of a bubble has to curve the other way. | Leans open at 2 to 3 sigma, and [at about 2 with the newest map](https://arxiv.org/abs/2608.31136) |
-| Gravitational waves from the burst | They aren’t at 0.003 to 0.009 of the ripples’ power. That breaks the version where one dial sets both ends. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
+| Gravitational waves from the burst | They’re weaker than about 0.001 of the ripples’ power. That breaks the version where one dial sets both ends. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
 | Weight of the three neutrinos | They total well above 0.06 electronvolts. The lightest should weigh almost nothing. | [Capped between 0.056 and 0.152](https://arxiv.org/abs/2607.24742). With a push that only fades, 0.059 is a squeeze unless space curves |
-| The floor under dark energy | It sits clearly above or below zero. By our rule it can’t push or pull. | Open. Anything from far below zero to 90% of today’s push fits nearly as well |
+| The floor under dark energy | It sits clearly above or below zero. By our rule it can’t push or pull. | Open. Anything from far below zero to 75% of today’s push fits about as well, whichever supernovae go in |
 | Gravity between two tiny crystals | Gravity alone can’t entangle them. Then it isn’t a balance between quantum parts. | [Experiments are designed](https://arxiv.org/abs/2509.01586) but not done |
 
 Chance alone produces a 2 sigma lean about once in 22 tries, and 3 sigma about once in 370. Physicists usually wait for 5.

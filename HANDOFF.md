@@ -2,6 +2,28 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026, evening: Astra's review
+
+**What set it off.** Nick had Astra 6.3 review commit `ad84003`. It ran `check.py`, reran 12 of the fits and got our numbers, and found one counterexample. Every criticism was checked at the source.
+
+**What held up, and what changed**
+
+- **The soonest crunch.** We said a floor below zero needs at least 50 billion years. That came from one supernova set. With Union3 and a floor at -10 times today's push, everything falls back together in about 40. We pushed it further. Deeper floors level off at 37 for the best fit, and at 2 sigma the data allow about 25. `fits/floor.py` now covers every set, and `fits/future.py` works out the soonest crunch for each.
+- **Push and pull.** Light and dark energy are an exact match only when dark energy sits still. Ours is rolling, so it pushes 90% as hard today.
+- **The odds near 1.** The paper compares states and doesn't give odds. Its authors say no useful predictions come out.
+- **The burst's waves.** 0.003 to 0.009 was the 1 sigma range, and we had called anything outside it a failure. At 2 sigma the fit allows anything from 0.002 up. Only waves weaker than about 0.001 would break the one-dial version. `fits/profiles.py` now works this out for every set.
+- **The last record.** There can't be one for a space with no end. The ending is now patch by patch.
+- **The first tries.** 8 sigma rules out ten random tries. It doesn't rule out Smolin, who never says how many tries a law needs. The framework had said "the settling was over long ago".
+
+**What it missed**
+
+- Its own counterexample wasn't the worst case. See the 25 above.
+- The floor's range was also from one set. With DESY5, 90% of today's push fits 1.6 sigma worse, so the text now says 75%.
+- Our solver could lose its footing with a floor below zero, which left a few of those fits short of their best. `background.c` now starts from a safe point. Nothing with the floor at zero changed.
+- In our own fit the universe is 13.7 billion years old and not 13.8, because of the curve. The text now says so.
+
+**Next.** Job 1, which Astra also picked as the one part that could stand as a paper.
+
 ## December 25, 2026: where the quantum part fits
 
 **What set it off.** Nick pointed out that the quantum part of the universe doesn't seem to follow the same rules. The framework never said how it fits.
