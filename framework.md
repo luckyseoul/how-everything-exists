@@ -15,7 +15,7 @@ Only two parts of the chain are new, in the sense that nobody has seen them yet:
 1. **One push that fades.** It drives the first burst, and what is left of it is dark energy.
 2. **Three partners for the neutrinos.** Two heavy ones tip the scale toward matter, and a much lighter third may be dark matter.
 
-Three smaller guesses come with them. The push needs an oddly shaped slope, the Higgs field has to feel the bending of space, and that light third partner needs a helper of its own.
+Three smaller guesses come with them. The push needs an oddly shaped slope, the Higgs field has to feel the bending of space strongly, and that light third partner needs a helper of its own.
 
 Every step below carries one of three labels:
 
@@ -125,14 +125,22 @@ The fit puts the curve at 0.0028 ± 0.0012 and has the push down about 9% over t
 
 The same small curve eases two other misfits:
 
-- **The tilt of the ripples.** The simplest one-push models predict 0.967 to 0.970. [The measured tilt](https://arxiv.org/abs/2607.28445) comes out at 0.969 ± 0.004 once space may curve, against [0.973 in flat space](https://arxiv.org/abs/2512.10613).
+- **The tilt of the ripples.** Our slope, further down, gives 0.967. [The measured tilt](https://arxiv.org/abs/2607.28445) comes out at 0.969 ± 0.004 once space may curve, against [0.973 in flat space](https://arxiv.org/abs/2512.10613).
 - **The weight of the neutrinos.** In flat space with constant dark energy, surveys want them lighter than lab experiments allow, by 2.6 sigma. [A curve cuts that to 1.2](https://arxiv.org/abs/2603.13208). [A push that only fades makes it worse](https://arxiv.org/abs/2407.18047), so this chain leans on the curve here. In our own fits, which use distances alone, the gap is 2.7 sigma without the curve and 1.6 with it.
 
 Neither hint is settled. The data can’t yet fully tell a curve from a fading push, so allowing for one weakens the other. [One 2026 paper](https://arxiv.org/abs/2604.23492) argues that the curve isn’t real.
 
-**Speculative.** One push can do both jobs. [Models updated in August 2026](https://arxiv.org/abs/2608.19781) use a single field for the first burst and for today’s dark energy, and they stay within current limits. In the simplest ones [a single dial sets both ends](https://arxiv.org/abs/1712.09693), so how fast the push fades today also fixes how strong the burst’s gravitational waves were.
+**Speculative.** One push can do both jobs. [Models updated in August 2026](https://arxiv.org/abs/2608.19781) use a single field for the first burst and for today’s dark energy. In the simplest ones [a single dial sets both ends](https://arxiv.org/abs/1712.09693), so how fast the push fades today also fixes how strong the burst’s gravitational waves were.
 
-Our fit calls for waves near 0.0045 of the ripples’ power. The 1 sigma range is 0.003 to 0.009. At 2 sigma it’s wide open, from 0.002 up to today’s limit. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
+Our fit calls for waves near 0.0046 of the ripples’ power. The 1 sigma range is 0.003 to 0.009. At 2 sigma it’s wide open, from 0.002 up to today’s limit. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
+
+We’ve now run one slope the whole way, from the bubble to today. It’s [theirs](https://arxiv.org/abs/2608.19781) with a small bump added near the top, [a trick Andrei Linde used in 1998](https://arxiv.org/abs/hep-ph/9807493) to get a bubble out of a simpler slope. The stuck sky sits behind the bump. Three things are set by hand: how strong the ripples are, how strong the push is today and how much space curves. The rest comes out:
+
+- **The tilt and the waves fit.** They come out at 0.967 and 0.0046.
+- **The bump can be tiny.** One 1% high will do, as long as it’s narrow.
+- **The heating is the hard part.** When the push lets go it also shakes loose ripples of its own, about 50 times stronger than each kind of gravitational wave. They never turn into light, so they’d swamp it. The slope only works if the Higgs field feels the bending of space more than twice as strongly as [the published version](https://arxiv.org/abs/2210.05214) has it.
+
+So one slope can do it all, on paper. Nobody knows why it would have that shape.
 
 **Speculative.** The receipt isn’t the jitter of empty space. That jitter is the floor, the lowest any field can go. Counted in full, it would push 10¹²⁰ to 10¹²⁴ times harder than what we see, depending on where the count stops. But if forces come from things being set apart, the floor can’t push, because there’s nothing for it to be apart from. The receipt can. It’s energy still standing above the floor, and it fades as it comes down.
 
@@ -207,6 +215,8 @@ Two holes are left. The quantum rules give only the odds, and [records alone may
 ## First matter, first atoms
 
 **Speculative.** When the push let go, space changed pace suddenly. A jolt like that shakes particles out of empty space, and [cold atoms set up to mimic an expanding universe](https://arxiv.org/abs/2202.10399) do the same. [Worked through for the real one](https://arxiv.org/abs/2210.05214), the known Higgs field can fill it with light and heat, if it also feels the bending of space.
+
+On our slope it has to feel it strongly, and that has a catch. [Shaken that hard, the Higgs field would tip over for good](https://arxiv.org/abs/2402.06000) unless the top quark weighs less than about 171.5 GeV. Measured directly it’s [172.5 ± 0.3](https://arxiv.org/abs/2402.08713), and by a less direct method [170.5 ± 0.8](https://arxiv.org/abs/1904.05237).
 
 **Supported.** Colliders knock particles out of empty space too, and some may keep a birthmark. [Collisions at Brookhaven](https://arxiv.org/abs/2506.05499) made pairs of a heavy relative of the proton and its anti-version. When the two came out close together their spins matched, the way a pair in empty space should. Farther apart the match was gone, most likely because other quarks had struck them first. [The LHC looked too](https://arxiv.org/abs/2612.33371), at far higher energy, and didn’t find the match. [One model](https://arxiv.org/abs/2606.17240) fits both, if harder collisions pull out two pairs at a time.
 
@@ -358,7 +368,7 @@ A mark would settle something else, too. Universes that each came straight out o
 Four links have a worked-out answer that is waiting for a test:
 
 1. **Why it comes apart.** A stuck state leaks, which is ordinary physics. That nothing has to push it rests on theory alone, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
-2. **How stuck energy became particles.** The Higgs field can do it. The push itself needs an odd shape, with a bump, a long flat stretch, a cliff and a gentle tail, and nobody knows why it would have one.
+2. **How stuck energy became particles.** The Higgs field can do it, if it feels the bending of space strongly and the top quark is light enough. One slope now runs all the way from the bubble to today, but it needs an odd shape: a bump, a long flat stretch, a cliff and a gentle tail. Nobody knows why it would have one.
 3. **Why matter won.** Heavy neutrino partners can do it, but none has been seen.
 4. **What dark matter is.** The third partner is the tidiest guess and the weakest link. [X-ray and other searches have ruled out the simplest version](https://arxiv.org/abs/2210.05214), so it needs an extra helper. [A heavier particle that feels only gravity](https://arxiv.org/abs/1903.10973) or [small black holes](https://arxiv.org/abs/2601.06024) could also do the job.
 
@@ -380,6 +390,7 @@ None of this puts the framework outside science. What has to repeat is the measu
 | Shape of space | Space curves closed, like a ball. The inside of a bubble has to curve the other way. | Leans open at 2 to 3 sigma, and [at about 2 with the newest map](https://arxiv.org/abs/2608.31136) |
 | Gravitational waves from the burst | They’re weaker than about 0.001 of the ripples’ power. That breaks the version where one dial sets both ends. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
 | Weight of the three neutrinos | They total well above 0.06 electronvolts. The lightest should weigh almost nothing. | [Capped between 0.056 and 0.152](https://arxiv.org/abs/2607.24742). With a push that only fades, 0.059 is a squeeze unless space curves |
+| Weight of the top quark | It’s firmly above about 171.5 GeV. Then the jolt would have tipped the Higgs field over, and something else has to make the light. | [172.5 ± 0.3](https://arxiv.org/abs/2402.08713) measured directly, [170.5 ± 0.8](https://arxiv.org/abs/1904.05237) by a less direct method |
 | The floor under dark energy | It sits clearly above or below zero. By our rule it can’t push or pull. | Open. Anything from far below zero to 75% of today’s push fits about as well, whichever supernovae go in |
 | Gravity between two tiny crystals | Gravity alone can’t entangle them. Then it isn’t a balance between quantum parts. | [Experiments are designed](https://arxiv.org/abs/2509.01586) but not done |
 
@@ -407,4 +418,4 @@ Standard results, used without opening a page:
 - The temperatures and times for quarks, nuclei and atoms, how stars build elements up to iron, and where elements and dead stars give out.
 - The one-in-a-billion matter surplus, how carbon and oxygen depend on the nuclear glue, and the size and mass of the simplest lab-grown cell.
 
-Calculated for this document: the five fits and the dark energy curve, the link from today’s fade to the burst’s waves, the predicted tilt, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the ending, the first tries of 200 new quantum states, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, how far off the neutrinos’ weight is with and without the curve, how long a stuck sky lasts under the two proposed rules, the drop when the Higgs field settled, and the 10¹²⁰ to 10¹²⁴.
+Calculated for this document: the five fits and the dark energy curve, the slope from the bubble to today with its tilt, waves and leftover radiation, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the ending, the first tries of 200 new quantum states, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, how far off the neutrinos’ weight is with and without the curve, how long a stuck sky lasts under the two proposed rules, the drop when the Higgs field settled, and the 10¹²⁰ to 10¹²⁴.

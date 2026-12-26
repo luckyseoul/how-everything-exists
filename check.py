@@ -257,15 +257,37 @@ check('and only then', 'every floor at or above zero grows forever', all(('crunc
 check('age of the universe in our own fit', f"{ours['age']:.2f} billion years", round(ours['age'], 1) == 13.7, 'Our own fit makes it 13.7')
 check('the usual formula peaks', f'{top:.1f} billion years ago', 4 <= top <= 4.5, 'growing until about 4 billion years ago')
 
+head('One slope, from the bubble to today (slope/slope.json)')
+sl = json.load(open(os.path.join(HERE, 'slope', 'slope.json')))
+one, jolt, runs = sl['runs']['just enough heating'], sl['jolt'], sl['runs']
+check('curve, expansion and fade today match the fits', f"{one['curve']:.4f}, {one['h']:.4f}, w = {one['w']:.4f}", near(one['curve'], sl['fit']['curve'], .001) and near(one['h'], sl['fit']['h'], .001) and abs(one['w']-sl['fit']['w']) < 1e-4, 'One slope now runs all the way from the bubble to today')
+check('there is a bubble, through a bump 1% high', f"sharpness {one['bubble']['sharpness']:.0f}, over the 4 it takes; odds of a leak e^-{one['leak']:.0e}", one['bubble']['sharpness'] > 4 and one['bump']['height'] == .01 and one['leak'] > 1e8, 'One 1% high will do, as long as it’s narrow')
+check('tilt of the ripples', f"{one['tilt']:.4f}", round(one['tilt'], 3) == .967 and abs(one['tilt']-.969) < .004, 'Our slope, further down, gives 0.967', 'They come out at 0.967 and 0.0046')
+check('waves from the burst', f"{one['waves']:.4f}", round(one['waves'], 4) == .0046, 'waves near 0.0046 of the ripples’ power')
+kind = jolt['push']/(jolt['gravitational_waves']/2)
+check("the push's own ripples over each kind of gravitational wave", f'{kind:.0f} times', round(kind, -1) == 50, 'about 50 times stronger than each kind of gravitational wave')
+heat = sl['heating']
+xi = [q['enough'] for q in heat]
+over = [q['leftover'][0] for q in heat]
+check('how strongly the Higgs field has to feel the bending of space, against 2', ', '.join(f'{x:.1f}' for x in xi), min(xi) > 4 and heat[0]['xi'][0] == 2, 'more than twice as strongly as the published version')
+check('the same in the list of gaps', f'{xi[0]:.1f}, and {min(xi):.1f} to {max(xi):.1f}', (round(xi[0], 1), round(min(xi), 1), round(max(xi), 1)) == (5.5, 4.5, 7.3), 'ξ of about 5.5 or more', 'from 4.5 to 7.3', page=GAPS)
+check('leftover radiation with the published heating', f'{min(over):.0f} to {max(over):.0f}', (round(min(over)), round(max(over))) == (8, 37), '8 to 37 with the published heating', page=GAPS)
+check('light takes over at', f"{one['heat_GeV']:.1e} GeV", round(one['heat_GeV']/1e7) == 2 and one['heat_GeV'] > 1e9*.004, '2 × 10⁷ GeV, billions of times more than it takes', page=GAPS)
+wide = runs['a bump ten times taller and five times wider']['largest']['2']
+check('largest ripples, narrow bump and wide bump', f"{100*max(abs(v-1) for v in one['largest'].values()):.1f}% and {100*(1-wide):.0f}% weaker", max(abs(v-1) for v in one['largest'].values()) < .02 and round(20*(1-wide)) == 9, 'change by less than 2%', 'the largest are 45% weaker', page=GAPS)
+check('expansion when the free fall starts, for the top quark limit', f"{one['H_fall_GeV']:.0e} GeV", 3e11 < one['H_fall_GeV'] < 3e12, 'weighs less than about 171.5 GeV')
+
 head('One dial, two ends')
 lam = prof['lambda']
 r = {}                                                # waves against ripples
 for name, v in (('low', lam['best']+lam['plus']), ('best', lam['best']), ('high', lam['best']-lam['minus'])):
-    r[name] = 12*(2/(3*v*v))/63**2                    # alpha = 2/(3 lambda^2), r = 12 alpha/N^2, N = 63
-check('gravitational waves from the fade rate', f"{r['low']:.4f} to {r['high']:.4f}, best {r['best']:.4f}", round(r['low'], 3) == .003 and round(r['high'], 3) == .009 and round(r['best'], 4) == .0045, 'waves near 0.0045 of the ripples’ power', 'The 1 sigma range is 0.003 to 0.009')
-wave = lambda v: 8/(v*v*63**2)                        # the same formula in one step
+    r[name] = 8/(v*v*one['e_folds_left']**2)          # alpha = 2/(3 lambda^2), r = 12 alpha/N^2, N from the slope
+check('gravitational waves from the fade rate', f"{r['low']:.4f} to {r['high']:.4f}, best {r['best']:.4f}", round(r['low'], 3) == .003 and round(r['high'], 3) == .009, 'The 1 sigma range is 0.003 to 0.009')
+ends = [runs[k]['waves'] for k in ('fast end of the fade', 'slow end of the fade')]
+check('the same from the slope itself', f'{ends[0]:.4f} to {ends[1]:.4f}', (round(ends[0], 3), round(ends[1], 3)) == (.003, .009))
+wave = lambda v: 8/(v*v*one['e_folds_left']**2)
 fade = prof['fade']
-low2, cap = wave(fade['DES-Dovekie']['2'][1]), math.sqrt(8/(.033*63**2))
+low2, cap = wave(fade['DES-Dovekie']['2'][1]), math.sqrt(8/.033)/one['e_folds_left']
 check('the same at 2 sigma', f"from {low2:.4f} up; a fade of {cap:.2f} gives waves at the limit, and 2 sigma reaches down to {fade['DES-Dovekie']['2'][0]:.2f}", round(low2, 3) == .002 and fade['DES-Dovekie']['2'][0] < cap, 'from 0.002 up to today’s limit')
 low3 = {k: wave(v['3'][1]) for k, v in fade.items()}
 check('the weakest waves at 3 sigma, any set', ', '.join(f'{k} {v:.4f}' for k, v in low3.items()), len(low3) == 5 and round(min(low3.values()), 3) == .001, 'They’re weaker than about 0.001 of the ripples’ power')
@@ -273,9 +295,6 @@ first = json.load(open(os.path.join(HERE, 'first-tries', 'first.json')))
 match, spread, _ = first['first']['10']
 check('new quantum states, first ten tries against the rest', f"{match:.2f} ± {spread:.2f} in {first['circuits']} circuits", round(match, 2) == .98 and round(spread, 2) == .12 and first['circuits'] == 200 and round(match/spread) == 8, '0.98 ± 0.12', 'about 8 sigma from random', page=GAPS)
 check('the first try alone, sigma from random', f"{first['first']['1'][0]/first['first']['1'][1]:.1f}", first['first']['1'][0]/first['first']['1'][1] > 3, 'in the 200 we checked, the rules held from the first tries on record')
-
-tilt = [1-2/N for N in (61.5, 66)]                    # restart temperature 1e8 down to 1e2 GeV
-check('tilt of the ripples', f'{tilt[0]:.4f} to {tilt[1]:.4f}', round(tilt[0], 3) == .967 and round(tilt[1], 3) == .970, '0.967 to 0.970')
 
 head('Endings and odds')
 gone = 5120*math.pi*G**2*(1e11*Msun)**3/(hbar*c**4)/yr

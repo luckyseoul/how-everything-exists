@@ -84,13 +84,26 @@ The fits (fits/results.jsonl, fits/profiles.json, fits/curves.csv)
   ok   age of the universe in our own fit: 13.69 billion years
   ok   the usual formula peaks: 4.5 billion years ago
 
+One slope, from the bubble to today (slope/slope.json)
+  ok   curve, expansion and fade today match the fits: 0.0028, 0.6760, w = -0.9324
+  ok   there is a bubble, through a bump 1% high: sharpness 74, over the 4 it takes; odds of a leak e^-5e+09
+  ok   tilt of the ripples: 0.9675
+  ok   waves from the burst: 0.0046
+  ok   the push's own ripples over each kind of gravitational wave: 51 times
+  ok   how strongly the Higgs field has to feel the bending of space, against 2: 5.5, 4.5, 7.3, 5.8
+  ok   the same in the list of gaps: 5.5, and 4.5 to 7.3
+  ok   leftover radiation with the published heating: 8 to 37
+  ok   light takes over at: 2.0e+07 GeV
+  ok   largest ripples, narrow bump and wide bump: 1.5% and 46% weaker
+  ok   expansion when the free fall starts, for the top quark limit: 7e+11 GeV
+
 One dial, two ends
-  ok   gravitational waves from the fade rate: 0.0030 to 0.0090, best 0.0045
-  ok   the same at 2 sigma: from 0.0022 up; a fade of 0.25 gives waves at the limit, and 2 sigma reaches down to 0.00
-  ok   the weakest waves at 3 sigma, any set: none 0.0011, Pantheon+ 0.0018, Union3 0.0012, DES-Dovekie 0.0018, DESY5 0.0014
+  ok   gravitational waves from the fade rate: 0.0031 to 0.0094, best 0.0046
+  ok   the same from the slope itself: 0.0031 to 0.0090
+  ok   the same at 2 sigma: from 0.0023 up; a fade of 0.25 gives waves at the limit, and 2 sigma reaches down to 0.00
+  ok   the weakest waves at 3 sigma, any set: none 0.0012, Pantheon+ 0.0019, Union3 0.0012, DES-Dovekie 0.0019, DESY5 0.0015
   ok   new quantum states, first ten tries against the rest: 0.98 ± 0.12 in 200 circuits
   ok   the first try alone, sigma from random: 3.2
-  ok   tilt of the ripples: 0.9675 to 0.9697
 
 Endings and odds
   ok   a black hole of 100 billion Suns is gone after: 2e+100 years

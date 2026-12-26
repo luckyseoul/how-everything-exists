@@ -32,6 +32,7 @@ Only two parts of the chain haven't been seen: one push that fades, and three pa
 | [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
 | `check.py` | Recomputes every number the framework calls its own |
 | `fits/` | Dark energy and the curve of space, fitted to public data |
+| [slope/](slope/README.md) | One slope for the push, run from the bubble to today |
 | `first-tries/` | A test of whether brand-new quantum states follow the rules from the first try. They do |
 | `scan/` | The 281 paper searches, the 14,757 papers they found, and a script that finds new ones |
 | `figures/`, `graphic/` | The drawings, and the code that makes them |
@@ -55,6 +56,8 @@ python3 fits/floor.py         # could part of the push be a floor, above or belo
 python3 fits/neutrinos.py     # how heavy the neutrinos can be if the push only fades; about ten minutes
 python3 fits/future.py        # runs the fits forward to the end; a few seconds
 python3 figures/draw.py       # redraws the chain and the chart
+
+python3 slope/slope.py        # one slope from the bubble to today; about six minutes; needs gcc
 
 ./first-tries/run.sh          # 2.2 GB of public quantum computer runs, then about two minutes
 

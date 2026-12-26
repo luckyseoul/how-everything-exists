@@ -38,6 +38,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | The quantum part isn't a separate rulebook. Undivided, parted but not hit, and hit are three stages of one | Nick raised the mismatch, Claude worked out the stages | Dec 25 | In, as "Where the quantum part fits". It adds no new part. Two holes came with it: why one outcome turns up, and how gravity joins in |
 | The nothing has zero dimensions. A dimension is one way to be apart, so parting makes them | Nick suggested calling it the 0th dimension | Dec 25 | In, under "Outside". It also squares his first picture of the nothing, everything still and evenly spread, with everything in one spot: with no distance they're the same. Why there are four went under survivor bias |
 | We have the math to predict the end of this universe | Nick | Dec 25 | In, as "How it ends". He was right: our own fits run forward, and our count of hits runs forward with them. Each patch is over when its last record gets made. It hangs on the floor sitting at zero, and the data can't tell yet |
+| One slope, run from the bubble to today | On our list since Dec 23. Astra 6.3 picked the same job, and Nick passed its review on | Dec 25 | Works on paper, in `slope/`. The slope is Kallosh and co-authors' and the bump is Linde's. The catch is the heating: the push's own ripples would swamp the light unless the Higgs field feels the bending of space more than twice as strongly as the published recipe has it, and that takes a light top quark |
 
 ## What was dropped, and why
 
@@ -59,6 +60,7 @@ Don't reopen these without new evidence.
 | Two proposed rules of quantum gravity as the reason a stuck region lets go | Papers, picked by Claude | Dec 24 | They'd end the dark sky too, in under 10⁻²⁴ seconds, and one of them keeps the burst too weak for the waves we expect. Gemini caught the clash in [a review](https://share.gemini.google/JklRluBZucRT) that Nick ran. Ordinary leaking does the job without them |
 | Near-certain odds of a universe from nothing | A paper, misread by Claude | Dec 25 | The paper compares two states. It doesn't give odds, and its authors say it predicts nothing useful. Astra 6.3 caught it in a review that Nick ran. What stays is that nothing and any closed universe look like the same state from outside |
 | One last record that ends the whole universe | Claude | Dec 25 | From inside, space is endless, so there's no last one. It goes out patch by patch. Astra caught this too |
+| The largest ripples have to come out weaker | Claude, from the papers | Dec 25 | Only if the bump is wide. With a narrow one they change by less than 2% |
 
 ## Possible, but not in the framework
 
@@ -88,3 +90,4 @@ Nothing rules these out. None of them takes a guess away, so they stay here unti
 | Dec 24 | Gemini's review, checked point by point. Two supports dropped, the energy books and the neutrinos reworded, a new fit for the neutrinos' weight, and three smaller guesses out in the open |
 | Dec 25 | Where the quantum part fits, how many dimensions the nothing has, and an ending worked out from our own fits. A Word copy for Nick |
 | Dec 25, evening | Astra 6.3's review: five claims that said too much cut back to what the evidence says, and the soonest crunch moved from 50 billion years to about 25 |
+| Dec 25, night | One slope run from the bubble to today. It passes all six targets if the heating is strong enough, and it adds a new way to prove us wrong: weigh the top quark |

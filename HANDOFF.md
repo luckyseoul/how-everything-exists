@@ -2,6 +2,26 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026, night: one slope, from the bubble to today
+
+**What it is.** Job 1, first version. `slope/slope.py` takes the slope from [2608.19781](https://arxiv.org/abs/2608.19781), adds a narrow bump, and follows one field through the tunneling, the burst, the jolt, the free fall, the long wait and today's fade. The score is in [gaps.md](gaps.md) and the details are in [slope/README.md](slope/README.md).
+
+**What was learned**
+
+- It passes all six targets, with a condition. The published heating leaves 25 to 125 times too much leftover radiation, because the push's own ripples are about 50 times stronger per kind than gravitational waves. The Higgs field has to feel the bending of space at ξ of about 5.5, against the published 2.
+- That much shaking tips the Higgs field over for good unless the top quark weighs less than about 171.5 GeV. Direct measurements say 172.5 ± 0.3, so this is a real threat. It's now a row in the table of things that would break the framework.
+- The bump can be 1% high. It has to be narrow and have no long skirts, or the tilt comes out wrong.
+- The largest ripples don't have to be weaker. We had listed that as a prediction. It only holds for a wide bump.
+
+**Soft spots**
+
+- The Higgs heating uses an averaging shortcut, good to a factor of a few. That moves the 5.5 to somewhere between 4.5 and 7.3.
+- The top quark limit is read off figure 6 of [2402.06000](https://arxiv.org/abs/2402.06000), for the expansion rate our slope has when the free fall starts.
+- The ripples are worked out as if space were flat. For anything we can see, that's good to about 1%.
+- Nobody else has checked any of this.
+
+**Next.** Job 1 is now to firm the slope up: the heating on a lattice, the largest ripples in curved space, and one fit to the full sky maps. Check for a new paper from Kallosh or Linde first.
+
 ## December 25, 2026, evening: Astra's review
 
 **What set it off.** Nick had Astra 6.3 review commit `ad84003`. It ran `check.py`, reran 12 of the fits and got our numbers, and found one counterexample. Every criticism was checked at the source.
