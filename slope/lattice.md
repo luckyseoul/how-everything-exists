@@ -1,6 +1,6 @@
 # Can the jolt make enough heat?
 
-**Speculative.** It can put enough energy into a simplified Higgs field for some choices of masses and coupling. We have no calculation of how much reaches a thermal bath. A light top input helps in these tests. A precise critical mass would be unjustified. For the 171.3 GeV case see the later [stability](stability.md), [gauge](thermal.md) and [gas](screening.md) tests.
+**Speculative.** It can put enough energy into a simplified Higgs field for some choices of masses and coupling. We have no calculation of how much reaches a thermal bath. A light top input helps in these tests. A precise critical mass would be unjustified. For the 171.3 GeV case see the later [stability](stability.md), [gauge](thermal.md) and [gas](screening.md) tests. These runs leave out the weak force. [The ones that include it](weak.md) are the ones to use.
 
 ## What we tried
 

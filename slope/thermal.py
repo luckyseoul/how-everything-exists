@@ -23,8 +23,8 @@ case = json.loads((HERE/'repeat.json').read_text())['5.0']
 lattice.OVERRIDE = row = case['run']
 
 
-def initial(n,L,cut,seed,g):
-    f,v,vac,err = lattice.sample(5.,n,L,cut,seed,4)
+def initial(n,L,cut,seed,g,xi=5.):
+    f,v,vac,err = lattice.sample(xi,n,L,cut,seed,4)
     f,v = [np.ascontiguousarray(z[:,2:-2,2:-2,2:-2].transpose(1,2,3,0)) for z in (f,v)]
     def rho():
         return v[...,1:]*f[...,:1]-v[...,:1]*f[...,1:]-np.cross(v[...,1:],f[...,1:])
@@ -42,17 +42,19 @@ def initial(n,L,cut,seed,g):
     return f,v,w,vac
 
 
-def test(n=48,L=32.,cut=3.6,seed=73,g=.55,dt=.02,end=2.8,channels=0.,threshold=1.1,details=False):
+def test(n=48,L=32.,cut=3.6,seed=73,g=.55,dt=.02,end=2.8,channels=0.,threshold=1.1,details=False,
+         xi=5.,mt=171.3,mh=125.2):
     _,bg,eta,inv=lattice.background()
-    l0,b,q0=lattice.coupling(125.2,171.3)
+    l0,b,q0=lattice.coupling(mh,mt)
+    curl=6*xi-1
     steps=int(np.ceil(eta(end)/dt))
     t=np.linspace(0,eta(end),steps+1)
     x=inv(t)
     q,A=bg(x).T
     qx,Ax=bg(x,1).T
     scale=np.log(row['H_end_GeV']/(slope.GEV*q0))-x
-    table=np.stack([29*A,q*q,scale,29*q*Ax,2*q*q*qx,-q],axis=1)
-    f,v,w,vac=initial(n,L,cut,seed,g)
+    table=np.stack([curl*A,q*q,scale,curl*q*Ax,2*q*q*qx,-q],axis=1)
+    f,v,w,vac=initial(n,L,cut,seed,g,xi)
     log=np.zeros((steps+1,10))
     width=channels*g**3/(96*np.pi)
     stop=su2(n,steps,L/n,t[1],g,width,threshold,l0,b,table,f,v,w,log)
@@ -70,13 +72,16 @@ def test(n=48,L=32.,cut=3.6,seed=73,g=.55,dt=.02,end=2.8,channels=0.,threshold=1
     if not np.isfinite(log).all():
         raise ArithmeticError('nonfinite run')
     mu=np.sqrt(hi*hi+q*q)*np.exp(-x)*row['H_end_GeV']
-    zero=q0*slope.GEV*np.exp(-np.sqrt(-l0/b))
+    # With a light enough top the self-interaction never changes sign, and there is nothing to cross.
+    zero=q0*slope.GEV*np.exp(-np.sqrt(-l0/b)) if l0<0 else np.inf
     out.update(initial_E=el[0],peak_scale_GeV=mu.max(),eta_final=t[-1],
                gauss=gauss.max(),energy_error=np.max(np.abs(defect))/np.max(abs(energy)),
                final_daughters=daughters[-1],final_electric=el[-1],final_magnetic=mag[-1])
     if np.max(mu)>=zero:
         j=np.argmax(mu>=zero)
         out.update(zero_crossing=x[j],tau_9=9*g**3/(96*np.pi)*np.trapezoid(np.sqrt(var[:j+1]),t[:j+1]))
+    if not stop:
+        out.update(energy=energy[-1])
     if not stop and end>=2.8:
         late=x>end-.3
         out.update(heat=energy[late].mean(),gauge=(el+mag)[late].mean())

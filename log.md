@@ -107,3 +107,12 @@ Codex then fed the estimated radiation back into distance fits with and without 
 At Nick’s request, Codex retested the ξ = 5 solution. Selecting large fluctuations before nonlinear evolution found failures missed by the first 96 seeds. Adding the weak fields also upset the original seed. Allowing energy loss and an extreme filled gas of fermions did not restore the [heating history](slope/thermal.md).
 
 Codex propagated the open spectra through CAMB and used the full Planck 2018 baseline likelihoods. The original cosmology lost about 21 points on the sky. Adjusting it and rebuilding the bubble brought that to about three. With the distances the adjusted score was about two points better than flat ΛCDM. The [two rebuilt histories](slope/sky.md) still hit the gauge stop. Keep the sky comparison as a conditional test and withdraw this example as evidence for successful heating.
+
+## December 25, 2026, late evening: two settings that survive the weak force
+
+Nick had Claude check Codex's three commits. The heat correction, the 3D runs, the weak-force failure and the Planck scores all come out the same when rerun. Two conclusions changed.
+
+- **The heating isn't dead.** What failed is ξ = 5. Claude turned the coupling down with the weak force left in, and [ξ = 4 and 4.5 hold up](slope/weak.md) with enough energy, including from the four starts that broke ξ = 5. The window closes between top masses of 171.3 and 171.35 GeV.
+- **The curve doesn't change sign.** That came from holding the oldest light's three numbers still while adding radiation. [Let them move](slope/sound.md#correction-the-skys-numbers-have-to-move-too) and space stays open at every amount tried. The full Planck maps back this up.
+
+Both settled histories do about as well as flat space with a constant push on all the data together, and worse on Planck alone. Turning the Higgs energy into hot particles is still undone.

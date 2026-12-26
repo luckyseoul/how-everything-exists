@@ -22,7 +22,8 @@ def diagnostic(job, mt=171.1, xi=8., record_stop=False):
     dark = 8.
     history = []
     for i in range(12):
-        late = sound.refit(name,saved,[extra])[0]['free']
+        # The saved runs keep the oldest light's three numbers fixed. weak.py lets them move.
+        late = sound.refit(name,saved,[extra],held=True)[0]['free']
         lam, ok = late['slope'], late['Omega_k']
         if ok <= 0:
             raise ArithmeticError('Unconstrained distance optimum outside open domain')

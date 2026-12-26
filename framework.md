@@ -49,19 +49,21 @@ Three recent calculations say what that would mean. They use simplified models o
 
 - **From outside, it is nothing.** [A closed universe has only one possible state](https://arxiv.org/abs/2501.02359), which leaves nothing to say about it.
 - **From inside, it is everything.** [Add a witness](https://arxiv.org/abs/2505.14771), and the same starting state becomes an even mix of every possible state.
-- **What the calculation distinguishes.** In [one no-boundary proposal](https://arxiv.org/abs/2602.02682), the Hartle–Hawking state overlaps almost completely with each simple closed-universe state considered. The calculation assumes quantum states and rules for comparing them. It gives no odds for existence itself.
+- **Between the two there’s almost no step.** In [one calculation](https://arxiv.org/abs/2602.02682), math’s version of starting from nothing comes out as almost exactly the same state as each simple closed universe it was compared with. That takes quantum rules as given, and it gives no odds for existence itself.
 
-My interpretation is that there is no first step to trigger. The whole never changes from outside, and being split is how it looks from inside. [An experiment with two entangled photons](https://arxiv.org/abs/1310.4691) shows the same thing in miniature: the pair as a whole stayed static, while one photon served as a clock and the other one changed.
+So in this picture there is no first step to trigger. The whole never changes from outside, and being split is how it looks from inside. [An experiment with two entangled photons](https://arxiv.org/abs/1310.4691) shows the same thing in miniature: the pair as a whole stayed static, while one photon served as a clock and the other one changed.
 
 The witness rule says the same. If existence needs a witness, a nothing that never came apart has none, so it never existed on its own. The only start that can exist is one already coming apart, because each side witnesses the other. [John Wheeler](https://link.springer.com/doi/10.1007/978-94-010-1141-9_1) had a cousin of this idea in 1977: a universe that grows its own observers, who make it real.
 
 From outside there are no forces, so nothing is held still, balanced or pushed. Not even a rule keeps it empty, because a rule would already be something.
 
-The rules come with the parting. A rule says what one thing does to another, so with nothing apart there’s nothing for it to say. Rules are a response. Even if no rule forbids separation, what makes separation happen?
+The rules come with the parting. A rule says what one thing does to another, so with nothing apart there’s nothing for it to say. Rules are a response. Staying undivided would take a rule, too, and from outside there isn’t one.
 
-[The calculation behind the single state](https://arxiv.org/abs/2501.02359) proposes that observers inside have an approximate quantum description whose errors shrink with observer size. It assumes quantum mechanics. [Lee Smolin](https://arxiv.org/abs/1205.3707) goes a step further: the first few times something new happens, no law covers it, and the law is what the repeats settle into.
+That alone doesn’t say why things came apart. The witness rule does: a nothing that never parted was never there.
 
-In [Google’s archived quantum computer runs](https://zenodo.org/records/4458289) we found no clear drop in the score for the first ten rows across 200 circuits. We don’t know if those rows were the first trials ever. Smolin also gives no definite early score to test.
+[The calculation behind the single state](https://arxiv.org/abs/2501.02359) leans the same way. With no witness, quantum rules have nothing to work on. With one inside they show up, and the bigger the witness, the smaller the errors. The math itself takes quantum rules for granted, though. [Lee Smolin](https://arxiv.org/abs/1205.3707) goes a step further: the first few times something new happens, no law covers it, and the law is what the repeats settle into.
+
+Nobody has caught that happening. In [Google’s archived quantum computer runs](https://zenodo.org/records/4458289) the rules held as well in the first ten rows across 200 circuits as they did later on. That doesn’t rule the idea out. We can’t tell if those were the first tries ever, and he doesn’t say how many it takes.
 
 Two things hold without any rule, because they’re part of what being apart means:
 
@@ -74,16 +76,16 @@ Not everyone accepts the single state. [A rival calculation](https://arxiv.org/a
 
 ## The separation: push, pull and the first ripples
 
-**Speculative.** Inside it, a region lets go. That step needs nothing new. By ordinary quantum physics, [a metastable state with an allowed decay channel can leak down](https://arxiv.org/abs/2205.03140) sooner or later. The leak has odds but no trigger, the way a uranium atom decays at no particular moment.
+**Speculative.** Inside it, a region lets go. That step needs nothing new. By ordinary quantum physics, [a stuck state with a way down leaks](https://arxiv.org/abs/2205.03140) sooner or later. The leak has odds but no trigger, the way a uranium atom decays at no particular moment.
 
 A stand-in does it in the lab: [chilled atoms held in a stuck state](https://arxiv.org/abs/2305.05225) let go by growing bubbles, the way the theory says they should.
 
 The parting doesn’t release the forces, it makes them:
 
 - **Light is what breaks loose.** Its gravity pulls. At that heat every particle moves at nearly light speed and pulls the way light does, so all of it counts.
-- **Dark energy is what stays put.** Here a nearly uniform field changes slowly. Its negative pressure speeds up expansion.
+- **Dark energy is what stays put.** Its gravity pushes. It’s spread almost perfectly evenly, it barely changes, and nobody can see it, which is close to how the undivided state would look.
 
-For the same amount of energy, dark energy that sits perfectly still pushes exactly as hard as light pulls. That limiting case inspired the idea of a receipt, the part that never separated, still here. Ours has started to come down. By our fit about 3% of it is moving, and the moving part pulls, so today it pushes about 90% as hard.
+For the same amount of energy, dark energy that sits perfectly still pushes exactly as hard as light pulls. In that limit they’re a true pair, and dark energy is the receipt: the part that never separated, still here. Ours has started to come down. By our fit about 3% of it is moving, and the moving part pulls, so today it pushes about 90% as hard.
 
 At first almost all of it was stuck, so the push ruled. Then it broke loose as light and matter, and the pull took over. What stayed stuck is now up to 10¹¹¹ times weaker than that first push.
 
@@ -111,7 +113,7 @@ One thing seemed to count against a leftover. The usual formula has dark energy 
 
 *Our fits: DESI galaxy distances, the oldest light and 1,820 recalibrated Dark Energy Survey supernovae. The numbers are in [fits/curves.csv](fits/curves.csv).*
 
-The result holds up with other supernova sets, though the usual formula stays a little ahead in four of the five fits. These nominal sigma values translate the change in χ² against flat space with constant dark energy using two extra parameters. They measure the joint change. The slope has a boundary at zero, so the conversion is approximate. The data sets overlap.
+The result holds up with other supernova sets, though the usual formula stays a little ahead in four of the five fits. Each number says how strongly that version beats flat space with constant dark energy, and both versions have two extra dials. The numbers are approximate, because a fade can’t go below zero. They can’t be added up either, because the sets share data.
 
 | Supernovae used | Push that only fades, open bubble | Usual formula, flat space |
 | --- | --- | --- |
@@ -126,21 +128,23 @@ The fit puts the curve at 0.0028 ± 0.0012 and has the push down about 9% over t
 The same small curve eases two other misfits:
 
 - **The tilt of the ripples.** Our slope, further down, gives 0.967. [The measured tilt](https://arxiv.org/abs/2607.28445) comes out at 0.969 ± 0.004 once space may curve, against [0.973 in flat space](https://arxiv.org/abs/2512.10613).
-- **The weight of the neutrinos.** In flat space with constant dark energy, surveys want them lighter than lab experiments allow, by 2.6 sigma. [A curve cuts that to 1.2](https://arxiv.org/abs/2603.13208). [A push that only fades makes it worse](https://arxiv.org/abs/2407.18047), so this chain leans on the curve here. Our distance fits give 2.7 sigma without the curve and 1.6 with it **relative to a fit that allows negative mass**. With mass restricted to nonnegative values, the cost of 0.059 eV is only 2.94 and 0.67 in χ², respectively. The sound horizon table holds the mass at 0.06 eV throughout, so these comparisons are approximate.
+- **The weight of the neutrinos.** In flat space with constant dark energy, surveys want them lighter than lab experiments allow, by 2.6 sigma. [A curve cuts that to 1.2](https://arxiv.org/abs/2603.13208). [A push that only fades makes it worse](https://arxiv.org/abs/2407.18047), so this chain leans on the curve here. In our own fits, which use distances alone, the gap is 2.7 sigma without the curve and 1.6 with it. That counts impossible weights below zero. Leave those out and it shrinks to about 1.7 and 0.8.
 
 Neither hint is settled. The data can’t yet fully tell a curve from a fading push, so allowing for one weakens the other. [One 2026 paper](https://arxiv.org/abs/2604.23492) argues that the curve isn’t real.
 
 **Speculative.** One push can do both jobs. [Models updated in August 2026](https://arxiv.org/abs/2608.19781) use a single field for the first burst and for today’s dark energy. In the simplest ones [a single dial sets both ends](https://arxiv.org/abs/1712.09693), so how fast the push fades today also fixes how strong the burst’s gravitational waves were.
 
-Using our original distance fit, with the usual amount of radiation, gives waves near 0.0046 of the ripples’ power. The 1 sigma range is 0.003 to 0.009. At 2 sigma the same estimate runs from 0.002 up to today’s limit. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093). These ranges use the original fade rates. The extra radiation made by the field can move them.
+Our fit calls for waves near 0.0046 of the ripples’ power. The 1 sigma range is 0.003 to 0.009. At 2 sigma it’s wide open, from 0.002 up to today’s limit. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
 
-We followed [one field](slope/README.md) from a bubble to today. We used [their slope](https://arxiv.org/abs/2608.19781) with a bump near the top, [a trick Andrei Linde used in 1998](https://arxiv.org/abs/hep-ph/9807493). We chose the slope to match the size of the ripples, today’s push, its fade rate and the curve of space. We also chose the bump’s shape and how the Higgs field feels the curve.
+We followed [one field](slope/README.md) from a bubble to today. We used [their slope](https://arxiv.org/abs/2608.19781) with a bump near the top, [a trick Andrei Linde used in 1998](https://arxiv.org/abs/hep-ph/9807493). The stuck sky sits behind the bump. Four things are set to match the data: how strong the ripples are, how strong the push is today, how fast it fades and how much space curves. We also picked the bump’s shape and how strongly the Higgs field feels the bending of space. The rest comes out:
 
-- **The tilt and the waves.** They come out at 0.967 and 0.0046 in the example with just enough heat to meet the radiation target.
-- **The bubble.** A bump 1% high gives a smooth path through the barrier in the equations. This assumes a stuck sky to begin with.
-- **The heating is the hard part.** The push shakes loose ripples of its own. In this example they carry about 53 times the energy of each kind of gravitational wave. If they stay separate from ordinary matter, the jolt has to make a lot of heat to dilute them.
+- **The tilt and the waves fit.** The tilt is 0.967. The waves land between 0.003 and 0.005, depending on which supernovae set the fade.
+- **The bump can be tiny.** A bump 1% high does it, as long as it’s narrow.
+- **The heating is the hard part.** When the push lets go, it also shakes loose ripples of its own. They carry about 53 times the energy of each kind of gravitational wave, and they never turn into light. So the jolt has to make a lot of heat to drown them out.
 
-Extra radiation changes the distance light and sound could travel. When we [allowed for this](slope/sound.md), even the sign of the best fit for the curve could change. For the [171.3 GeV example](slope/sky.md) we then tested the full Planck temperature, polarization and lensing data. The original settings fit poorly compared with flat space and a constant push. Adjusting the matter densities, expansion rate and ripple strength brings the combined fit close. It still assumes the Higgs energy turned into heat.
+Whatever is left of those ripples counts as extra radiation, and that shifts every distance in the fit. So we [ran the whole loop](slope/weak.md) until it agreed with itself: the distances, the slope, the jolt and the leftover ripples. Space still curves open, by 0.0024 to 0.0027.
+
+Then we scored it, without retuning, on the full Planck maps of the oldest light plus the galaxy distances and the Union3 supernovae. The better version comes out 3 points ahead of the best flat space with a constant push, which is too close to mean anything. On the Planck maps alone it’s 7 points behind. So the data leave room for it, and that’s all they do.
 
 **Speculative.** The receipt isn’t the jitter of empty space. That jitter is the floor, the lowest any field can go. Counted in full, it would push 10¹²⁰ to 10¹²⁴ times harder than what we see, depending on where the count stops. But if forces come from things being set apart, the floor can’t push, because there’s nothing for it to be apart from. The receipt can. It’s energy still standing above the floor, and it fades as it comes down.
 
@@ -154,7 +158,7 @@ The liquids cut both ways. The floor has moved: when the Higgs field settled, it
 
 **Supported.** One result leans that way. [Einstein’s equation can be derived](https://arxiv.org/abs/1505.04753), with some assumptions about the fields involved, from a balance between parts that holds steady in every small patch of space. Add matter, and space has to bend to keep the balance.
 
-The books balance, too. Expansion counts as negative energy and everything in space as positive. In flat space the two cancel exactly, at about 2.7 × 10⁷¹ joules each way for the part we can see. If space curves open they miss by the size of the curve, about 0.3% in our fit, and the curve itself makes up the rest. That zero follows by rearranging the Friedmann equation. It does not establish a local gravitational energy density or a conserved total for the universe.
+The books balance, too. Expansion counts as negative energy and everything in space as positive. In flat space the two cancel exactly, at about 2.7 × 10⁷¹ joules each way for the part we can see. If space curves open they miss by the size of the curve, about 0.3% in our fit, and the curve itself makes up the rest. That zero is built into Einstein’s equation for an even universe, so it’s a way of keeping the books and not a discovery.
 
 There’s no agreed way to add that up over an endless space, though [one calculation](https://arxiv.org/abs/astro-ph/0212574) gets zero there too. From outside, a bubble costs nothing either: [what the inside gives up goes into its wall](https://arxiv.org/abs/0712.0571).
 
@@ -184,9 +188,9 @@ A witness right beside the light still clocks it at full speed. The shortfall ex
 
 Around a magnetar, the most strongly magnetized kind of dead star, it would be a loss of up to a few parts in a thousand, depending on which way the light is turned. Two 2026 papers read the same magnetar’s X-rays. [One says the effect explains them](https://arxiv.org/abs/2509.19446), and [the other says those X-rays can’t settle it](https://arxiv.org/abs/2601.15452).
 
-**Supported.** A witness is anything that gets hit and carries away a record of it. No mind is needed. Copies of the same record let different observers agree.
+**Supported.** A witness is anything that gets hit and carries away a record of it. No mind is needed. Copies of the same record are why different observers agree on what happened.
 
-[A lab test with six photons](https://arxiv.org/abs/1808.07388) found that several fragments could carry the same information. How one outcome becomes definite is still open.
+[A lab test with six photons](https://arxiv.org/abs/1808.07388) showed it: several separate pieces each ended up carrying the same answer. How one answer gets picked is still open.
 
 Light is by far the busiest witness. One second in, it struck each electron about 10¹⁷ times a second. For an electron left on its own, 99.99997% of all the strikes since then came before atoms formed.
 
@@ -216,9 +220,13 @@ Two holes are left. The quantum rules give only the odds, and [records alone may
 
 **Speculative.** When the push let go, space changed pace suddenly. A jolt like that shakes particles out of empty space, and [cold atoms set up to mimic an expanding universe](https://arxiv.org/abs/2202.10399) do the same. [Worked through for the real one](https://arxiv.org/abs/2210.05214), the known Higgs field can fill it with light and heat, if it also feels the bending of space.
 
-In [our grid test](slope/lattice.md) one choice made enough energy if it all became heat. The result depends on [how the Higgs field acts on itself](https://arxiv.org/abs/2402.06000). At a Higgs mass of 125.2 GeV, a top mass of 171.1 GeV gave a finite result. At 172.5 GeV the field grew until we stopped the calculation. This is a warning about stability. It gives no precise mass cutoff.
+On our slope that’s a balancing act. The Higgs field has to feel the bending strongly enough to make the heat. But [shaken too hard, it tips over for good](https://arxiv.org/abs/2402.06000), and the heavier the top quark, the sooner it tips.
 
-At 171.3 GeV, [four selected starting patterns](slope/stability.md) also made the field grow out of range. Adding the [weak force](slope/thermal.md) upset even the starting pattern that had worked. The field reached four times the scale where its self-interaction changes sign, before the interval used to estimate the heat. That leaves the heating unexplained. The calculation cannot tell us whether the vacuum would actually decay.
+We ran it [on a 3D grid](slope/weak.md) with the weak force left in. With a top quark of 171.3 GeV, one window works. The field makes enough energy and stays in place, even from the four starting patterns that broke a stronger setting. Turn the setting up by another tenth, from 4.5 to 5, and it tips over. At 171.35 GeV the window is gone.
+
+That makes the top quark a real test. Measured directly, it weighs [172.5 ± 0.3](https://arxiv.org/abs/2402.08713) GeV, and by a less direct method [170.5 ± 0.8](https://arxiv.org/abs/1904.05237). Our limit is only [good to about 0.4](https://arxiv.org/abs/1307.3536), which puts the direct number about 2 sigma past it.
+
+One step is still missing. The grid shows the Higgs field holding enough energy. It doesn’t show that energy turning into hot particles.
 
 **Supported.** Colliders knock particles out of empty space too, and some may keep a birthmark. [Collisions at Brookhaven](https://arxiv.org/abs/2506.05499) made pairs of a heavy relative of the proton and its anti-version. When the two came out close together their spins matched, the way a pair in empty space should. Farther apart the match was gone, most likely because other quarks had struck them first. [The LHC looked too](https://arxiv.org/abs/2612.33371), at far higher energy, and didn’t find the match. [One model](https://arxiv.org/abs/2606.17240) fits both, if harder collisions pull out two pairs at a time.
 
@@ -312,11 +320,11 @@ The direction comes from the start. [A beginning with no edge is smooth while it
 
 The same fits can be run forward in time. They give this universe an ending, as long as three things hold: the push only fades, its floor sits at zero, and no bubble goes off in here first.
 
-**Speculative.** These are projections from the best fit under those assumptions, counted from today.
+**Speculative.** This is our best fit under those assumptions, counted from today.
 
 1. **The push fades but never quits.** It takes about 37 billion years to drop to half of today’s strength, and space spreads faster the whole way.
-2. **Hits from the oldest light grow rare.** A stray electron out there gets hit by the oldest light about once every 4,000 years. It has about 1.4 million hits left, and the expected number left falls to one in about 160 billion years. Assuming independent hits, the median time to its last such hit is 163 billion years, with a central 90% range of 136 to 218 billion.
-3. **Other galaxies drop out of reach.** For a group drifting with the expansion at a present distance of 3.6 megaparsecs, light sent from here after about 560 billion years can never reach it.
+2. **Hits from the oldest light grow rare.** A stray electron out there gets hit by the oldest light about once every 4,000 years. It has about 1.4 million hits left. The last one should come in about 160 billion years, and nine times out of ten between 136 and 218 billion.
+3. **Other galaxies drop out of reach.** The nearest ones outside our own group go in about 560 billion years, if they simply drift with the expansion. After that, not even light sent from here can ever reach them.
 4. **The stars go out.** [The last ones fade](https://arxiv.org/abs/astro-ph/9701131) in about 100 trillion years.
 5. **Black holes leak away,** the biggest in roughly 10¹⁰⁰ years. Space thins out their light until it never hits anything again. Cold lumps of matter might outlast them, if protons do.
 
@@ -324,13 +332,13 @@ With other supernova sets, or none, the first three run from 26 to 78 billion ye
 
 **Speculative.** A record is what makes something a settled fact, so a patch of this universe is over when its last record gets made. Nothing is left within reach of anything else, and with no more hits there’s no before and after.
 
-These calculations cover one electron and selected distances. Bound systems can still interact. An endless interior can have events somewhere at arbitrarily late times, even if every patch has its own last event. The fit gives no global ending.
+There’s no last record for the whole thing. From inside, space is endless, so it goes out one patch at a time, and some patch somewhere can always still be going. Things bound together, like our own galaxy, also last far longer than one stray electron.
 
 The start has nothing apart. The end has nothing together. Witnesses only exist in between.
 
 That isn’t a return to the start, because nothing gathers the pieces back. And it’s only our bubble. The sky outside keeps going.
 
-The floor decides all this. Below zero, the pull wins in the end and everything falls back together. [One 2025 model](https://arxiv.org/abs/2506.24011) has that happen in about 20 billion years. Among the negative floors tested, the earliest collapse at a fitted optimum is about 37 billion years away. On the deepest floor, allowing a rise of 4 in χ² gives an example near 25 billion years. Neither is a universal lower bound. Our rule says the floor can’t push or pull, so no crunch, but the data fit about as well either way.
+The floor decides all this. Below zero, the pull wins in the end and everything falls back together. [One 2025 model](https://arxiv.org/abs/2506.24011) has that happen in about 20 billion years. With the floors we tried, the best fits have it in 37 billion years at the soonest, and at 2 sigma the data allow it in about 25 billion. We didn’t try every floor, so neither is a hard limit. Our rule says the floor can’t push or pull, so no crunch, but the data fit about as well either way.
 
 ## Other universes: the fireworks
 
@@ -369,8 +377,8 @@ A mark would settle something else, too. Universes that each came straight out o
 
 Four links have a worked-out answer that is waiting for a test:
 
-1. **Why it comes apart.** Quantum mechanics describes how an existing metastable state can decay. That leaves its origin open, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
-2. **How stuck energy became particles.** One slope connects the bubble to today if we assume efficient heating. Nobody knows why it would have that shape. We still have to show that the Higgs field survives the jolt and turns its energy into heat.
+1. **Why it comes apart.** A stuck state leaks, which is ordinary physics. Where the stuck state came from isn’t. That nothing had to push it rests on theory alone, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
+2. **How stuck energy became particles.** One slope runs the whole way, from the bubble to today, if the top quark is light enough. It needs an odd shape: a bump, a long flat stretch, a cliff and a gentle tail. Nobody knows why it would have one. We also still have to show the energy in the Higgs field turning into heat.
 3. **Why matter won.** Heavy neutrino partners can do it, but none has been seen.
 4. **What dark matter is.** The third partner is the tidiest guess and the weakest link. [X-ray and other searches have ruled out the simplest version](https://arxiv.org/abs/2210.05214), so it needs an extra helper. [A heavier particle that feels only gravity](https://arxiv.org/abs/1903.10973) or [small black holes](https://arxiv.org/abs/2601.06024) could also do the job.
 
@@ -390,9 +398,9 @@ None of this puts the framework outside science. What has to repeat is the measu
 | Dark energy now | It holds perfectly constant. Then every new bit of space brings its own, and it isn’t a leftover. | [Leans toward fading](https://arxiv.org/abs/2605.27221), at about 3 sigma |
 | Dark energy in the past | It was clearly weaker than it is today. A leftover can only run down. | [A free-form reading of the data](https://arxiv.org/abs/2606.05853) shows a past hump at about 2 sigma, but a push that only fades fits about as well |
 | Shape of space | Space curves closed, like a ball. The inside of a bubble has to curve the other way. | Leans open at 2 to 3 sigma, and [at about 2 with the newest map](https://arxiv.org/abs/2608.31136) |
-| Gravitational waves from the burst | A precise result incompatible with the fitted fade and duration would challenge the one-dial version. A ratio below 0.001 would strain the scanned fits. There is no sharp cutoff here. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
+| Gravitational waves from the burst | They’re clearly outside what the fade allows, once both are measured well. Anything below about 0.001 of the ripples’ power would strain the version where one dial sets both ends. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
 | Weight of the three neutrinos | They total well above 0.06 electronvolts. The lightest should weigh almost nothing. | [Capped between 0.056 and 0.152](https://arxiv.org/abs/2607.24742). With a push that only fades, 0.059 is a squeeze unless space curves |
-| Higgs heating | If every coupling that makes enough heat also destabilizes the Higgs field for the measured masses, this route fails. | Top mass estimates include [172.5 ± 0.3 GeV](https://arxiv.org/abs/2402.08713) from direct reconstruction and [170.5 ± 0.8 GeV](https://arxiv.org/abs/1904.05237) from a pole mass fit. Their definitions matter. |
+| Weight of the top quark | It’s firmly above about 171.3 GeV. Then every setting we tried either makes too little heat or tips the Higgs field over, and something else has to make the light. | [172.5 ± 0.3](https://arxiv.org/abs/2402.08713) measured directly, [170.5 ± 0.8](https://arxiv.org/abs/1904.05237) by a less direct method. Our limit is good to about 0.4 |
 | The floor under dark energy | It sits clearly above or below zero. By our rule it can’t push or pull. | Open. Anything from far below zero to 75% of today’s push fits about as well, whichever supernovae go in |
 | Gravity between two tiny crystals | Gravity alone can’t entangle them. Then it isn’t a balance between quantum parts. | [Experiments are designed](https://arxiv.org/abs/2509.01586) but not done |
 

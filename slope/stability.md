@@ -1,6 +1,6 @@
 # Stability at a top input of 171.3 GeV
 
-**Speculative. The reference realization survives the finite calculation. Other realizations of the same model run away.** This is a limitation of the [Union3 candidate](sound.md) even before asking whether the Higgs energy becomes heat. The test fixes the refitted background, ξ = 5, four real components and a Higgs mass of 125.2 GeV. We change one input at a time. The only forces here are those in the [original scalar calculation](lattice.md). The time variable is $x=\ln(a/a_{\rm end})$.
+**Speculative. The reference realization survives the finite calculation. Other realizations of the same model run away.** This is a limitation of the [Union3 candidate](sound.md) even before asking whether the Higgs energy becomes heat. The four starts that fail here all survive at [weaker couplings](weak.md), with the weak force added. The test fixes the refitted background, ξ = 5, four real components and a Higgs mass of 125.2 GeV. We change one input at a time. The only forces here are those in the [original scalar calculation](lattice.md). The time variable is $x=\ln(a/a_{\rm end})$.
 
 ## Changing the initial fluctuations
 

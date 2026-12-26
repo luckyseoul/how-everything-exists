@@ -9,7 +9,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Harlow, Usatyuk and Zhao, 2025](https://arxiv.org/abs/2501.02359): a closed universe has one state, yet anyone inside still sees ordinary quantum physics. The more there is to the observer, the closer it comes to exact.
 - [Abdalla and co-authors, 2025](https://arxiv.org/abs/2501.02632): counted from an observer’s point of view, the one state opens into an enormous number.
 - [Blommaert, Kudler-Flam and Urbach, 2025](https://arxiv.org/abs/2505.14771): with an observer added, the starting state is an even mix of everything.
-- [Abdalla and co-authors, 2026](https://arxiv.org/abs/2602.02682): simple closed-universe states have near-unit normalized overlap with the Hartle–Hawking state. This does not give odds for existence.
+- [Abdalla and co-authors, 2026](https://arxiv.org/abs/2602.02682): math’s version of starting from nothing comes out as nearly the same state as each simple closed universe they compared it with. That gives no odds for any universe existing.
 - [Zhao, 2026](https://arxiv.org/abs/2602.05939): one state from outside and many from inside don’t conflict.
 - [Nomura and Ugajin, 2026](https://arxiv.org/abs/2602.13387): ordinary predictions survive because observers see only part of the whole.
 - [Wei, 2025](https://arxiv.org/abs/2506.21489): the single state and the missing time are two separate problems, and an observer helps with both.
@@ -82,10 +82,10 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Dark Energy Survey, 2026](https://arxiv.org/abs/2605.27221): a changing push at 3.0 sigma with everything combined.
 - [Popovic and co-authors, 2025](https://arxiv.org/abs/2511.07517): recalibrated supernovae bring that hint from 4.2 sigma down to 3.2.
 - [Gialamas and co-authors, 2025](https://arxiv.org/abs/2506.21542): strong evidence that dark energy is fading now, weaker evidence that it ever grew.
-- [Kallosh and co-authors, 2026](https://arxiv.org/abs/2608.19781) give the Exp II slope for the burst and dark energy. We add the bump. Our calculation of scalar radiation uses the full transition on this example.
-- [Linde, 1998](https://arxiv.org/abs/hep-ph/9807493) used a barrier for one-field open inflation. Here we test both a Gaussian bump and one with longer skirts.
-- [Rajantie and Stopyra](https://arxiv.org/abs/1707.09175) discuss competing decay paths. [Koehn, Lavrelashvili and Lehners](https://arxiv.org/abs/1504.04334) give the radial fluctuation equations and their limits.
-- [Garriga and co-authors](https://arxiv.org/abs/astro-ph/9811257), [White, Zhang and Sasaki](https://arxiv.org/abs/1407.5816) and [Handley](https://arxiv.org/abs/1907.08524) supply the continuum states, evolution and normalization for the [open-space test](slope/open_modes.md).
+- [Kallosh and co-authors, 2026](https://arxiv.org/abs/2608.19781): one field for the burst and dark energy. Our slope is theirs with a bump added. We also count the push’s own ripples through the whole jolt, and they come out about 53 times stronger than each kind of gravitational wave.
+- [Linde, 1998](https://arxiv.org/abs/hep-ph/9807493): a one-field slope with a working bubble at the top. The bump is his.
+- [Rajantie and Stopyra, 2017](https://arxiv.org/abs/1707.09175) and [Koehn, Lavrelashvili and Lehners, 2015](https://arxiv.org/abs/1504.04334): how to check that a bubble really is a way for the stuck state to decay. Ours passes the test we could run.
+- [Garriga and co-authors, 1998](https://arxiv.org/abs/astro-ph/9811257), [White, Zhang and Sasaki, 2014](https://arxiv.org/abs/1407.5816) and [Handley, 2019](https://arxiv.org/abs/1907.08524): how to work out ripples in a space that curves open. We use their methods.
 - [Akrami and co-authors, 2017](https://arxiv.org/abs/1712.09693): one dial sets both the burst’s waves and how dark energy behaves late on.
 - [Zhumabek, Denissenya and Linder, 2023](https://arxiv.org/abs/2306.03154): works out that link in full, so finding neither end would rule the model out.
 - [Borys, Masias and Scalisi, 2026](https://arxiv.org/abs/2606.02701): today’s fade rate puts the dial close to 1, where theory likes it.
@@ -94,12 +94,12 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 **Cuts against**
 
-- The [Planck temperature and polarization likelihood](https://arxiv.org/abs/1907.12875) and [lensing reconstruction](https://arxiv.org/abs/1807.06210) penalize our original 171.3 GeV settings. The [new fit](slope/sky.md) improves with adjusted parameters. Planck did not test this specific model.
+- [Planck, 2019](https://arxiv.org/abs/1907.12875) and [2018](https://arxiv.org/abs/1807.06210): the full maps of the oldest light. On those alone, our best history is about 7 points behind flat space with a constant push.
 - [Wu, 2026](https://arxiv.org/abs/2604.23492): the open curve disappears in more flexible models.
 - [Kessler and co-authors, 2026](https://arxiv.org/abs/2606.05853): a free-form reading of the data still shows a past hump.
 - [Omori and co-authors, 2026](https://arxiv.org/abs/2608.31136): a sharper map brings both hints down to about 2 sigma.
 - [Jing, Alestas and Kuroyanagi, 2026](https://arxiv.org/abs/2605.00735): the simplest one-push models leave too many gravitational waves.
-- [Eröncel and co-authors, 2025](https://arxiv.org/abs/2501.17226) find that the field’s own ripples can end the free fall. Their roughly ten e-fold limit depends on the short-scale power. See their Figure 2 for different assumptions.
+- [Eröncel and co-authors, 2025](https://arxiv.org/abs/2501.17226): after a burst like this the push’s own ripples act as extra radiation, so its free fall can only last about 10 stretches of 2.7. The exact limit depends on how strong the smallest ripples are.
 - [Li and co-authors, 2026](https://arxiv.org/abs/2601.07361): dark matter and dark energy trading energy fits as well or better.
 - [Zhang, 2026](https://arxiv.org/abs/2612.04947): a review that says a changing dark energy hasn’t been detected yet.
 - [Cai and Wang, 2026](https://arxiv.org/abs/2606.20434): space near us seems to be spreading faster than this picture allows.
@@ -136,8 +136,10 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 - [Jiang and co-authors, 2024](https://arxiv.org/abs/2407.18047): with some data the cap drops below 0.05, and it gets tighter if dark energy can only fade.
 - [Rodrigues and co-authors, 2025](https://arxiv.org/abs/2503.00126): for a push that starts out steady and then fades, the cap is 0.071.
-- [Enqvist and co-authors](https://arxiv.org/abs/1506.06895) study the Higgs and gauge fields on a lattice. Our [separate SU(2) test](slope/thermal.md) on this expansion history reaches excessive growth even with a model for energy loss. The earlier scalar estimate of heat at 171.3 GeV is unreliable. This result is ours.
-- [Laverda and Rubio, 2024](https://arxiv.org/abs/2402.06000) test Higgs stability. We use their approximate running self-interaction in a different expansion history. Transferring a single mass cutoff between them is unjustified.
+- [Enqvist and co-authors, 2015](https://arxiv.org/abs/1506.06895): how to put the Higgs field and the weak force on a grid together. We use their setup. With the weak force in, our Higgs field tips over at a setting that had looked safe.
+- [Figueroa, Rajantie and Torrentí, 2017](https://arxiv.org/abs/1709.00398): the same tipping over, after a different kind of burst. There the weak force made little difference. On our slope it lowers the strongest setting that works from 5 to 4.5.
+- [Buttazzo and co-authors, 2013](https://arxiv.org/abs/1307.3536): the Higgs field is only fully stable if the top quark weighs less than 171.5 ± 0.4 GeV. That error is about how well our own limit is known.
+- [Laverda and Rubio, 2024](https://arxiv.org/abs/2402.06000): a Higgs field that does the heating can tip over for good. We use their formula for how it acts on itself. On our slope, no setting we tried works with a top quark of 171.35 GeV or more.
 - [ATLAS and CMS, 2024](https://arxiv.org/abs/2402.08713): the top quark weighs 172.5 ± 0.3 GeV, measured directly. [CMS, 2019](https://arxiv.org/abs/1904.05237) gets 170.5 ± 0.8 by a less direct method.
 - [CMS Collaboration, 2026](https://arxiv.org/abs/2612.33371): the LHC looked for the same matching pairs and didn’t find them.
 - [Machado and Pinheiro, 2026](https://arxiv.org/abs/2611.13629): the ordering hint comes from small preferences that partly disagree.
@@ -223,14 +225,14 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Smolin, 2012](https://arxiv.org/abs/1205.3707): a state that has never existed has no law to follow, and enough repeats make one. It comes with a test.
 - [Blum and Furlan, 2022](https://arxiv.org/abs/2206.14664): how John Wheeler came to think that the laws of physics aren’t permanent.
 - [Murphy, Molaro and Leite, 2022](https://arxiv.org/abs/2112.05819): electromagnetism had the same strength over 8 billion years ago, to a few parts in a million. That cuts against rules that are still settling.
-- [Google and co-authors, 2019](https://www.nature.com/articles/s41586-019-1666-5): we compared the first archived rows with later rows in the [public data](https://zenodo.org/records/4458289). The first preparation time is unknown.
+- [Google and co-authors, 2019](https://www.nature.com/articles/s41586-019-1666-5): new quantum states came out as the usual rules predict. Every try is [public](https://zenodo.org/records/4458289), so we checked the first rows ourselves. Nobody can tell from them when the very first try was.
 - [Chiribella, D’Ariano and Perinotti, 2012](https://arxiv.org/abs/1209.5533): quantum rules follow from a few plain statements about information.
 - [Alexander and co-authors, 2021](https://arxiv.org/abs/2104.03902): the universe as something that learns its own laws.
 - [Jacobson, 2015](https://arxiv.org/abs/1505.04753): gravity from a balance between parts.
 - [Faraoni and Cooperstock, 2002](https://arxiv.org/abs/astro-ph/0212574): one way of counting that gives an endless open universe zero energy in total. They say there is no agreed way.
 - [Carlip, 2017](https://arxiv.org/abs/1705.05417): a review. Several unrelated attempts at quantum gravity find that space and time drop to about two dimensions at the smallest distances.
 - [Van Raamsdonk, 2010](https://arxiv.org/abs/1005.3035): space held together by shared quantum links.
-- [Chen and co-authors, 2018](https://arxiv.org/abs/1808.07388) and [Ciampini and co-authors, 2018](https://arxiv.org/abs/1803.01913): lab tests of how information is copied into several parts of the environment.
+- [Chen and co-authors, 2018](https://arxiv.org/abs/1808.07388) and [Ciampini and co-authors, 2018](https://arxiv.org/abs/1803.01913): lab tests of how one record gets copied into several separate pieces, so that everyone reads the same answer.
 - [Pedalino and co-authors, 2026](https://arxiv.org/abs/2507.21211): clumps of more than 7,000 atoms still act quantum, the biggest yet.
 - [Hornberger and co-authors, 2003](https://arxiv.org/abs/quant-ph/0303093) and [Hackermüller and co-authors, 2004](https://arxiv.org/abs/quant-ph/0402146): big molecules stop acting quantum when gas hits them or when they glow with heat, by as much as theory says.
 - [Yin and co-authors, 2017](https://arxiv.org/abs/1707.01339): entangled light still matching at 1,200 kilometers.

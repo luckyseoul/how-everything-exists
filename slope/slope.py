@@ -118,8 +118,16 @@ def bubble(S):
     p0 = .5*(a+c)
     s = shoot(p0, True)
     sky = brentq(lambda p: S.U(p)[1], S.at+1.2*S.b, S.at+(9 if S.shape == 'narrow' else 60)*S.b)
-    return refine(S, dict(at=S.at, out=float(p0), far=float(s.y[0,-1]), top=float(top),
-                          sky=float(sky), sharpness=float(sharp)))
+    # The shot is unstable at its far end, so what it says about the far side is only a hint. Fall back on points just short of the stuck sky.
+    guesses = [float(s.y[0, -1])]+[float(sky-f*(sky-top)) for f in (.05, .02, .1, .2, .01, .3)]
+    for far in guesses:
+        if not top < far < sky:
+            continue
+        try:
+            return refine(S, dict(at=S.at, out=float(p0), far=far, top=float(top), sky=float(sky), sharpness=float(sharp)))
+        except RuntimeError as error:
+            problem = error
+    raise problem
 
 
 class Run:

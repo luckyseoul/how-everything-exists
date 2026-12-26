@@ -2,6 +2,32 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026, late evening: the heating survives at weaker couplings
+
+**What it is.** Nick had Claude check commits `aab61fb`, `e233062` and `ef3b879`. The numbers in them hold up. Two of the conclusions don't, and both are corrected in the text. This supersedes "the proposed heating history fails" in the entry below. That is true at ξ = 5 only.
+
+**What was rerun, and matched**
+
+- The 27.3% heat correction. Both causes were Claude's mistakes.
+- The 3D run at ξ = 5, the SU(2) failure at the same setting, and the control with the weak force almost off.
+- The Planck scores of the first ξ = 5 example, +21.19 and +9.98 at the starting accuracy.
+
+**What changed**
+
+- **Weaker couplings survive.** With the weak force in and a top input of 171.3 GeV, [ξ = 4 and 4.5 stay under control](slope/weak.md) and hold enough energy. That includes the four starts that broke ξ = 5, half steps, a finer grid and modeled decays. At 171.35 GeV nothing works, so the top quark is a real test again.
+- **Space stays open.** The change of sign in the [distance scan](slope/sound.md) came from holding the three sky numbers fixed while adding radiation. [sky_shift.py](slope/sky_shift.py) works out how they move. `feedback.py` and `repeat.py` still hold them, because later files use their saved output.
+- **Two settled histories.** Distances, trajectory and heating were repeated until they agreed. Without retuning, they score −2.95 and +1.62 on Planck, DESI DR2 and Union3 against the best flat ΛCDM, and +7.29 and +12.33 on Planck alone. That's a pass and no more.
+- The framework, the list of gaps and the papers list are back in plain words, with Codex's corrections kept. The drawing no longer calls a black hole's leak measured.
+
+**Soft spots**
+
+- Nothing here turns the Higgs energy into hot particles. The grid has no quarks or leptons.
+- The top quark limit is only as good as the formula behind it, about 0.4 GeV.
+- The four hard starts were picked for breaking ξ = 5. Nobody has searched for the worst ones at ξ = 4 or 4.5.
+- How the sky numbers move is a forecast in a straight line, checked by the two Planck scores.
+
+**Next.** Job 1 in [gaps.md](gaps.md): put the quarks on the grid at ξ = 4 and 4.5 and see if the energy becomes heat.
+
 ## December 25, 2026, the 171.3 GeV heating and Planck tests
 
 **The proposed heating history fails the new tests. The single-field question remains open.** This supersedes the ξ = 5 assessment below. Codex tested the [saved Union3 example](slope/repeat.json) at Nick’s request. The private Claude document and Word copy remain unsynchronized.

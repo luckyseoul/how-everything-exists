@@ -1,6 +1,6 @@
 # One slope, from the bubble to today
 
-**Speculative.** We found examples that connect a bubble, inflation and a fading push today. Heating is the uncertain step. A simplified Higgs field can store enough energy in some runs. In others the field grows out of range. We have yet to show that the Higgs survives and turns this energy into the hot particles we need.
+**Speculative.** We have examples that run from a bubble, through inflation, to a fading push today. The best two are in [weak.md](weak.md). They include the weak force, and they hold up against the full Planck maps. Two things are open. We have yet to show the Higgs energy turning into the hot particles we need, and it all depends on a top quark of about 171.3 GeV or less.
 
 **One field** means the same scalar drives both periods of fast expansion. The Higgs is a spectator during the burst. The amounts of ordinary matter and dark matter are inputs later on.
 
@@ -19,9 +19,10 @@ We set the tail rate $\lambda=\sqrt{2/(3\alpha)}$ from a distance fit. We adjust
 
 1. **A reference calculation.** Keep the original DES-Dovekie distance parameters. Choose exactly enough heat to reach the illustrative extra radiation limit of 0.30. This is the row called `just enough heating` in [slope.json](slope.json).
 2. **A heating estimate.** Evolve a classical Higgs field in three dimensions. Feed the energy back into the trajectory and repeat the field calculation. This still uses the original distance parameters. See [the grid tests](lattice.md).
-3. **A distance check.** Change the sound horizon with the extra radiation, refit the distances, and repeat the trajectory and grid calculation. See [the coupled examples](sound.md). The original fit used standard radiation. These tests use compressed sky information and an approximate sound horizon. Of the three initial 171.3 GeV cases that met the energy target for seed 73, only ξ = 5 converged in the [Union3 retest](sound.md#retest-of-the-three-1713-gev-candidates).
+3. **A distance check.** Change the sound horizon with the extra radiation, refit the distances, and repeat the trajectory and grid calculation. See [the coupled examples](sound.md). The original fit used standard radiation. These tests use compressed sky information and an approximate sound horizon. Of the three initial 171.3 GeV cases that met the energy target for seed 73, only ξ = 5 converged in the [Union3 retest](sound.md#retest-of-the-three-1713-gev-candidates). The first version held the sky numbers fixed, which is [corrected here](sound.md#correction-the-skys-numbers-have-to-move-too).
 4. **Stability and heating.** At 171.3 GeV and ξ = 5, [selected initial fluctuations](stability.md) upset the scalar result. With [weak gauge fields](thermal.md) even the original seed hits the stop well before the heat measurement. Even [strong screening in a uniform gas](screening.md) leaves the stop in place. This example fails to establish a hot bath.
 5. **The oldest light.** Propagate the [continuum modes](primordial.md) through recombination and fit [Planck temperature, polarization and lensing](sky.md), alone and with the distances. The combined fit becomes competitive after adjustment. Rebuilding both fitted histories leaves the same heating problem.
+6. **Turning the coupling down.** With the weak gauge fields in, [ξ = 4 and 4.5 survive](weak.md) at 171.3 GeV and hold enough energy. Both were repeated until the distances, the trajectory and the heating agreed, then scored on the Planck maps without retuning.
 
 The table below compares two earlier runs on the original distance background.
 
@@ -94,12 +95,14 @@ python3 slope/window.py
 For the distance tests, fetch the data using `./fits/get_data.sh` if missing. These runs need the DESI DR2 and Union3 files and the stored CAMB table. DES-Dovekie enters through its saved parameters.
 
 ~~~sh
+python3 slope/sky_shift.py
 python3 slope/sound.py --verify > slope/sound.json
 python3 slope/feedback.py
 python3 slope/repeat.py
 python3 slope/stability.py
 python3 slope/thermal.py
 python3 slope/screening.py
+python3 slope/weak.py
 ~~~
 
-Follow [the Planck instructions](sky.md#reproduce) for the separate sky fit. Run `python3 check.py` to check the saved runs, consistency between files and claims in the text. It does not rerun the solvers.
+Follow [the Planck instructions](sky.md#reproduce) for the separate sky fit, then run `python3 slope/weak_sky.py`. Run `python3 check.py` to check the saved runs, consistency between files and claims in the text. It does not rerun the solvers.

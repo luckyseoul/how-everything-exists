@@ -1,6 +1,8 @@
 # The 171.3 GeV solution against the microwave sky
 
-**Conditional result.** The original settings fit Planck poorly relative to flat ΛCDM. A small change to the matter densities, expansion rate and primordial amplitude recovers most of the loss. The adjusted example fits the combined data about as well as flat ΛCDM. Both adjusted histories still hit the [weak gauge field stop](thermal.md) before the interval in which we estimated the heat.
+**Conditional result.** The original settings fit Planck poorly relative to flat ΛCDM. A small change to the matter densities, expansion rate and primordial amplitude recovers most of the loss. The adjusted example fits the combined data about as well as flat ΛCDM. Both adjusted histories still hit the [weak gauge field stop](thermal.md) before the interval in which we estimated the heat. [Two later histories](weak.md) avoid it.
+
+Most of the original miss comes from [how its distances were fitted](sound.md#correction-the-skys-numbers-have-to-move-too). That fit held the sky's matter still while adding radiation. The joint adjustment below raises the matter density by 0.0015, and the [forecast](sky_shift.py) calls for 0.0016.
 
 ## What changed
 

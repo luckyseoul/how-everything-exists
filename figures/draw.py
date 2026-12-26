@@ -49,7 +49,7 @@ def chain():
          arrow(f'M103 {R1+BH}V{R2}'), arrow(f'M309 {R1+BH}V{R2}'), arrow(f'M103 {R2+BH}V{R3}'), arrow(f'M250 {R2+BH}V{R2+BH+15}H160V{R3}'),
          arrow(f'M198 {R3+37}H222'), arrow(f'M103 {R3+BH}V{R4}'), arrow(f'M198 {R4+37}H222'), arrow(f'M416 {R1+BH}V{R4}')]
     b += box(100, 40, 240, 'guess', 'Nothing and everything', 'One state from outside,', 'every state from inside')
-    b += [text(230, 135, 'possible bubble formation', 12, fill=QUIET)]
+    b += [text(230, 135, 'a region lets go', 12, fill=QUIET)]
     b += box(8, R1, 190, 'supported', 'Light breaks loose', 'Its gravity pulls', 'things together')
     b += box(222, R1, 210, 'unseen', 'One push that fades', 'First the burst,', 'then dark energy')
     b += box(8, R2, 190, 'unseen', 'Neutrino partners', 'Two tip it toward matter,', 'one may be dark matter')
@@ -57,8 +57,8 @@ def chain():
     b += box(8, R3, 190, 'measured', 'Atoms and stars', 'Each step is built', 'from the last one')
     b += box(222, R3, 174, 'guess', 'First life', 'A chain copies itself,', 'then gets a wall')
     b += [text(113, R3+BH+19, 'gravity gathers it', 12, fill=QUIET)]
-    b += box(8, R4, 190, 'measured', 'Black holes', 'Their mergers produce', 'gravitational waves')
-    b += box(222, R4, 210, 'guess', 'Thin, even and dark', 'Distant groups can', 'lose contact')
+    b += box(8, R4, 190, 'measured', 'Black holes', 'Hide what falls in,', 'and ring when they merge')
+    b += box(222, R4, 210, 'guess', 'Thin, even and dark', 'Black holes leak away,', 'and space thins the light')
     for x, kind, name in ((8, 'measured', 'Measured'), (112, 'supported', 'Supported'), (224, 'guess', 'Guess'), (312, 'unseen', 'Not seen yet')):
         b += [rect(x, 588, 24, 16, kind), text(x+30, 600, name, 12, fill=QUIET)]
     return svg(440, 616, t, b)

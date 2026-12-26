@@ -1,6 +1,6 @@
 # What happens before the proposed 171.3 GeV bath?
 
-**Speculative. The original heating estimate fails this test.** On the [saved Union3 trajectory](repeat.json) at ξ = 5, seed 73 finished in the [scalar model](lattice.md). Adding the weak SU(2) gauge fields sends the Higgs into the negative part of its fitted self-interaction well before the interval used to estimate the heat. The excursion persists when energy can pass to a model of decay products. This calculation cannot establish physical vacuum decay or rule out a rescue by other interactions.
+**Speculative. The original heating estimate fails this test at ξ = 5.** Weaker couplings pass it. See [weak.md](weak.md). On the [saved Union3 trajectory](repeat.json) at ξ = 5, seed 73 finished in the [scalar model](lattice.md). Adding the weak SU(2) gauge fields sends the Higgs into the negative part of its fitted self-interaction well before the interval used to estimate the heat. The excursion persists when energy can pass to a model of decay products. This calculation cannot establish physical vacuum decay or rule out a rescue by other interactions.
 
 ## Following the field
 

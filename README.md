@@ -15,7 +15,7 @@ A speculative framework that runs from nothing to first life in one chain, and o
 3. Dark energy is the receipt, the part that never separated.
 4. Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell.
 5. Black holes take some of it partway back. Space spreads the rest until it's thin, even and dark.
-6. If the push fades to zero on our fitted slope, distant groups lose contact. An end to all records in a patch is a further guess.
+6. It ends patch by patch, when nothing is left within reach of anything else. That's worked out from our own fits, and it assumes the push fades all the way to zero.
 7. Ours is one universe among many, and the whole is far older than our 13.8 billion years.
 
 Two proposed additions to the known physics are one push that fades, and three partners for the neutrinos. Three smaller guesses come with them.
@@ -32,14 +32,14 @@ Two proposed additions to the known physics are one push that fades, and three p
 | [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
 | `check.py` | Checks calculations and compares saved fit results with the text |
 | `fits/` | Dark energy and the curve of space, fitted to public data |
-| [slope/](slope/README.md) | One field from the bubble to today. Tests of tunneling, open-space ripples, Higgs stability, heating and the [Planck sky](slope/sky.md) |
+| [slope/](slope/README.md) | One field from the bubble to today, with every test it has been through. The [two settings that survive](slope/weak.md) are the place to start |
 | `first-tries/` | The first archived runs of 200 circuits score much like later ones |
 | `scan/` | The 281 paper searches, the 14,757 papers they found, and a script that finds new ones |
 | `figures/`, `graphic/` | The drawings, and the code that makes them |
 | `workings/` | Earlier calculations, kept as they were run |
 | `archive/` | The November 2026 write-up this grew out of |
 
-For the current numbers use [framework.md](framework.md). The older text is in the [live document](https://claude.ai/artifact/722iy8jHivVK3Vc1Gi2poE). The [graphic](https://claude.ai/artifact/7vVhipaJUU14TndU6jVZz4) shows the steps from the first ripple to the first cell. Both are private.
+The easiest version to read is the [live document](https://claude.ai/artifact/722iy8jHivVK3Vc1Gi2poE), which matches [framework.md](framework.md) and [papers.md](papers.md). The [graphic](https://claude.ai/artifact/7vVhipaJUU14TndU6jVZz4) shows the steps from the first ripple to the first cell. Both are private.
 
 A related note, on what a universe with no light would do, has [its own repo](https://github.com/luckyseoul/universe-without-light).
 
