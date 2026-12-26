@@ -3,8 +3,10 @@ numpy>=2.0
 scipy>=1.14
 requests>=2.32
 
-# Only to check the expansion code or rebuild its small table: fits/camb_check.py, workings/head_start.py
-camb>=2.0
+# Expansion checks and the optional Planck 2018 fit in slope/sky.md
+# The latter uses clipy's internal channel representation and the tested CAMB version.
+camb==2.0.5
+clipy-like==0.15
 
 # Only to redraw the graphic: graphic/build.py and graphic/shoot.py
 rdkit>=2025.3

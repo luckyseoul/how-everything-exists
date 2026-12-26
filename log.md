@@ -101,3 +101,9 @@ Nick requested a review of Claude's attempt. Codex checked the later-block distr
 At Nick’s request, Codex first reproduced Claude’s nine original trajectories. Entropy dilution and a wider mode band raise the required heat by 27.3% on the reference example. A two-sided bubble solution, radial mode count, curved-space perturbations and a three-dimensional Higgs test replace the earlier estimates. The previous claim that a single top mass could decide the model is withdrawn.
 
 Codex then fed the estimated radiation back into distance fits with and without Union3. Conditional examples remain open in curvature. In the fixed-radiation scan, increasing ΔN_eff can change the preferred sign. The [calculation](slope/README.md) is a numerical research model. Turning the Higgs energy into a thermal bath and testing the full microwave sky remain open.
+
+## December 25, 2026, the 171.3 GeV candidate
+
+At Nick’s request, Codex retested the ξ = 5 solution. Selecting large fluctuations before nonlinear evolution found failures missed by the first 96 seeds. Adding the weak fields also upset the original seed. Allowing energy loss and an extreme filled gas of fermions did not restore the [heating history](slope/thermal.md).
+
+Codex propagated the open spectra through CAMB and used the full Planck 2018 baseline likelihoods. The original cosmology lost about 21 points on the sky. Adjusting it and rebuilding the bubble brought that to about three. With the distances the adjusted score was about two points better than flat ΛCDM. The [two rebuilt histories](slope/sky.md) still hit the gauge stop. Keep the sky comparison as a conditional test and withdraw this example as evidence for successful heating.

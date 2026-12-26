@@ -94,6 +94,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 **Cuts against**
 
+- The [Planck temperature and polarization likelihood](https://arxiv.org/abs/1907.12875) and [lensing reconstruction](https://arxiv.org/abs/1807.06210) penalize our original 171.3 GeV settings. The [new fit](slope/sky.md) improves with adjusted parameters. Planck did not test this specific model.
 - [Wu, 2026](https://arxiv.org/abs/2604.23492): the open curve disappears in more flexible models.
 - [Kessler and co-authors, 2026](https://arxiv.org/abs/2606.05853): a free-form reading of the data still shows a past hump.
 - [Omori and co-authors, 2026](https://arxiv.org/abs/2608.31136): a sharper map brings both hints down to about 2 sigma.
@@ -135,6 +136,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 - [Jiang and co-authors, 2024](https://arxiv.org/abs/2407.18047): with some data the cap drops below 0.05, and it gets tighter if dark energy can only fade.
 - [Rodrigues and co-authors, 2025](https://arxiv.org/abs/2503.00126): for a push that starts out steady and then fades, the cap is 0.071.
+- [Enqvist and co-authors](https://arxiv.org/abs/1506.06895) study the Higgs and gauge fields on a lattice. Our [separate SU(2) test](slope/thermal.md) on this expansion history reaches excessive growth even with a model for energy loss. The earlier scalar estimate of heat at 171.3 GeV is unreliable. This result is ours.
 - [Laverda and Rubio, 2024](https://arxiv.org/abs/2402.06000) test Higgs stability. We use their approximate running self-interaction in a different expansion history. Transferring a single mass cutoff between them is unjustified.
 - [ATLAS and CMS, 2024](https://arxiv.org/abs/2402.08713): the top quark weighs 172.5 ± 0.3 GeV, measured directly. [CMS, 2019](https://arxiv.org/abs/1904.05237) gets 170.5 ± 0.8 by a less direct method.
 - [CMS Collaboration, 2026](https://arxiv.org/abs/2612.33371): the LHC looked for the same matching pairs and didn’t find them.

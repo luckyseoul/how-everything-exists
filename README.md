@@ -32,7 +32,7 @@ Two proposed additions to the known physics are one push that fades, and three p
 | [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
 | `check.py` | Checks calculations and compares saved fit results with the text |
 | `fits/` | Dark energy and the curve of space, fitted to public data |
-| [slope/](slope/README.md) | One field from the bubble to today. Tests of tunneling, open-space ripples, heating and distance fits |
+| [slope/](slope/README.md) | One field from the bubble to today. Tests of tunneling, open-space ripples, Higgs stability, heating and the [Planck sky](slope/sky.md) |
 | `first-tries/` | The first archived runs of 200 circuits score much like later ones |
 | `scan/` | The 281 paper searches, the 14,757 papers they found, and a script that finds new ones |
 | `figures/`, `graphic/` | The drawings, and the code that makes them |
@@ -58,7 +58,7 @@ python3 fits/future.py        # runs the fits forward to the end; a few seconds
 python3 figures/draw.py       # redraws the chain and the chart
 
 python3 slope/slope.py        # bubble to today, including the radiation grid. Needs gcc
-# See slope/README.md for the independent checks, 3D heating runs and distance tests.
+# See slope/README.md for the independent checks, 3D heating runs, distance tests and Planck fit.
 
 ./first-tries/run.sh          # 2.2 GB of public quantum computer runs, then about two minutes
 

@@ -2,6 +2,17 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026, the 171.3 GeV heating and Planck tests
+
+**The proposed heating history fails the new tests. The single-field question remains open.** This supersedes the ξ = 5 assessment below. Codex tested the [saved Union3 example](slope/repeat.json) at Nick’s request. The private Claude document and Word copy remain unsynchronized.
+
+- [Higgs stability](slope/stability.md). The first 96 draws finish the early interval. Four of eight selected stress cases stop even with refinement. The selection cannot give a decay probability.
+- [Heating](slope/thermal.md). Weak SU(2) fields drive the original seed to four times the first quartic zero scale by about 1.68 log units of expansion. The heat window began at 2.5. Modeled losses and [uniform fermion screening](slope/screening.md) do not restore the trajectory. The nearly uncoupled control recovers the old scalar result. There is no measured thermal yield here or proof of physical vacuum decay.
+- [Full Planck likelihood](slope/sky.md). Relative to flat ΛCDM the original point costs +20.97 on Planck and +9.88 with DESI DR2 and Union3. Reconstructing the two local fits gives +3.27 and −2.17 respectively. All assume complete visible thermalization of the scalar energy. Both reconstructions stop with gauge fields. Do not use the joint score as evidence for successful heating.
+- [Reproduction](slope/README.md#reproduce-from-the-repository-root). Follow the separate [Planck steps](slope/sky.md#reproduce) for the release data. The five original distance fits remain unchanged.
+
+**Next.** Test the growth with a matched short-wavelength prescription and actual production of fermions, including the mass cost and their effect on the Higgs. A surviving trajectory needs an energy spectrum and an equilibration test before inferring extra radiation. No mass cutoff follows from this calculation.
+
 ## December 25, 2026, single-field audit and three-dimensional heating
 
 **Status is open.** This entry supersedes the six-target and top-mass claims in the earlier night entry. Codex reproduced Claude’s original nine trajectories before changing them. Run the [updated sequence](slope/README.md) to regenerate the saved outputs. The private Claude document and Word copy have not been synchronized.

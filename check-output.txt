@@ -113,6 +113,23 @@ Classical heating and distance sensitivity
   ok   Union3 retest at 171.3 GeV and ξ = 5: ΔN_eff = 0.1116
   ok   first Union3 updates at higher coupling: growth stop at ξ = 5.5 and 6
 
+The 171.3 GeV candidate
+  ok   scalar evolution, unselected seeds and selected stress tests: 0 of 96 early stops, then [1083, 181, 301, 1598]
+  ok   stop on three meshes, seed 1083: [1.7091, 1.7064, 1.7057]
+  ok   SU(2) with and without modeled decays, four times the first zero: [1.6782, 1.6759]
+  ok   gauge constraint and step refinement: 21 runs
+  ok   conditional minimum visible fraction at the 0.30 budget: 0.940333
+  ok   continuum in CAMB conventions: 1206 samples, r = 0.00261483
+  ok   bubble wall and tensor quadrupole check: peak p = 0.00369
+  ok   Planck reference scores, foreground fits and fixed background: 100 theta* = 1.040973
+  ok   Planck then joint differences from flat, fixed then refitted, search: [21.19, 9.98, 3.5, -1.99]
+  ok   Planck then joint differences from flat, fixed then refitted, tighter: [20.98, 9.89, 3.31, -2.12]
+  ok   sensitivity to primordial shape at fixed parameters: change below 0.03 in Planck score
+  ok   refitted bubble, scalar and SU(2) test, cmb: conditional ΔN_eff = 0.11138, gauge stop at 1.6736
+  ok   refitted bubble, scalar and SU(2) test, joint: conditional ΔN_eff = 0.11123, gauge stop at 1.6729
+  ok   Planck then joint, original and rebuilt differences in each: [20.97, 3.27, 9.88, -2.17]
+  ok   fermion response, zero coupling and two extreme gas assignments: [1.67594, 1.67747, 1.69621]
+
 One dial, two ends
   ok   gravitational waves from the fade rate: 0.0031 to 0.0094, best 0.0046
   ok   the same from the slope itself: 0.0031 to 0.0090

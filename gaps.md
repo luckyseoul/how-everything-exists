@@ -31,22 +31,24 @@ These are the original benchmarks. The first two use distance fits with standard
 
 The push’s own ripples carry about 53 times the energy of each kind of gravitational wave in the reference run. [Eröncel and co-authors](https://arxiv.org/abs/2501.17226) explain why such ripples can cut the free fall short. A second problem is that the extra radiation changes the distance fit used to set the slope. See the [test with and without Union3](slope/sound.md).
 
-On the longest [sampled wavelength in open space](slope/open_modes.md), power is 1.6% below a simple extrapolation for the narrow bump and 47% below for a much taller and wider one. The old narrow calculation gave an excess. These are waves before the light travelled to us. Comparing them with a sky map takes another calculation.
+On the longest [sampled wavelength in open space](slope/open_modes.md), power is 1.6% below a simple extrapolation for the narrow bump and 47% below for a much taller and wider one. The old narrow calculation gave an excess. These are waves before the light travelled to us. The [Planck comparison](slope/sky.md) uses the narrow bump on the updated 171.3 GeV background.
 
 In the four-component grid, all nine couplings tested at 172.5 GeV hit the numerical stop. At 171.3 GeV, three met the energy target for the first seed. One of those three failed with a different seed. The [grid notes](slope/lattice.md) report every case. After updating the background with Union3, only ξ = 5 converged at ΔN_eff = 0.1116. The other two hit the stop on the first update.
 
 With a lighter top input of 171.1 GeV and ξ = 8, the [Union3 iteration](slope/sound.md) with four Higgs components gives ΔN_eff = 0.0258, tilt 0.96711, wave ratio 0.00292 and curvature +0.00267. This assumes full conversion to heat and uses a simplified distance fit. These numbers describe one example.
 
-The grid tests leave the transfer to known particles and the stability of the Higgs field unresolved. We also need the full sky calculation with the extra radiation included.
+**The 171.3 GeV example fails the next heating test.** In the [scalar test](slope/stability.md), 96 unselected starts finish the early interval. Four of eight selected for stress testing hit the growth stop. With [weak gauge fields and modeled decays](slope/thermal.md) even seed 73 runs out of range before the heat estimate. The [Planck fit](slope/sky.md) assumes efficient heating. The two refitted backgrounds still hit the gauge stop. Even the [uniform gas test](slope/screening.md) with all decay energy going into hypothetical tops delays the stop by only 0.02 in log expansion.
+
+Relative to flat ΛCDM, Planck alone costs 20.97 points in the original example and 3.27 after adjustment. With DESI and Union3 the combined cost falls from +9.88 to −2.17. Most of the gain in the joint comparison comes from Union3. These are local differences in penalized −2 log likelihood. They give no detection of the proposed field.
 
 The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denissenya and Linder](https://arxiv.org/abs/2306.03154) worked it out in 2023, and their formula gives 0.005 for our fit, next to our own 0.0046.
 
 ## Order of work
 
-1. **Test the coupled calculation.** Check the [heating](slope/lattice.md) with particle interactions and a controlled treatment of short wavelengths. Propagate the [open modes](slope/open_modes.md) through recombination with the resulting radiation and fit the sky and distances together.
+1. **Test the early instability.** Resolve fermion production, plasma screening and the treatment of short wavelengths on the [gauge background](slope/thermal.md). Check whether any surviving energy actually reaches thermal equilibrium before assigning it a temperature or feeding it back into the sky fit.
 2. **A third partner with no helper.** Work out what it would have to weigh for the jolt alone to make all the dark matter. There are two leads under link 4, and if either works, the chain needs one guess less.
 3. **Try the one-dimension version.** A hidden dimension about a micron wide might take the place of both unseen parts ([a 2026 review](https://arxiv.org/abs/2610.04909)). Fit [its fading push](https://arxiv.org/abs/2507.03090) to our data with the curve left free, and see if it does as well as ours. It would need a new start, because its energy ceiling is about a million times below our burst. The full case for and against is in [log.md](log.md).
-4. **Better fits.** The fits squeeze the oldest light into three numbers. Rerun them with the full sky maps. That is a job for the lab machine.
+4. **Better fits.** The [Planck calculation](slope/sky.md) covers one candidate and a flat comparison. If the heating works, vary the slope and curvature within that calculation and repeat with the other supernova sets. The five old distance fits still use three numbers from the oldest light.
 5. **Rescan every month.** Run `python3 scan/scan.py --since 2026-12-23 --add`, moving the date up to the last scan each time. Read what matters and update [papers.md](papers.md).
 
 ## Answers waiting for a test
@@ -129,6 +131,8 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to home come out higher, and [a 2026 review](https://arxiv.org/abs/2606.20434) calls the gap a likely crisis. The fading push makes it slightly worse, because the same data give 68.2 with a constant one.
 
 ## The case against
+
+- Our [171.3 GeV candidate](slope/thermal.md) loses its heat estimate when the weak fields are included. Adjusting the cosmology helps the sky fit and leaves that failure in place.
 
 - The fade and the curve are 2 to 3 sigma hints. Physicists usually wait for 5.
 - The usual formula, with dark energy growing and then fading, comes out slightly ahead in four of our five fits.

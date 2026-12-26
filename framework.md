@@ -140,7 +140,7 @@ We followed [one field](slope/README.md) from a bubble to today. We used [their 
 - **The bubble.** A bump 1% high gives a smooth path through the barrier in the equations. This assumes a stuck sky to begin with.
 - **The heating is the hard part.** The push shakes loose ripples of its own. In this example they carry about 53 times the energy of each kind of gravitational wave. If they stay separate from ordinary matter, the jolt has to make a lot of heat to dilute them.
 
-Extra radiation changes the distance light and sound could travel. When we [allowed for this](slope/sound.md), even the sign of the best fit for the curve could change. We still need to test the whole calculation against the oldest light.
+Extra radiation changes the distance light and sound could travel. When we [allowed for this](slope/sound.md), even the sign of the best fit for the curve could change. For the [171.3 GeV example](slope/sky.md) we then tested the full Planck temperature, polarization and lensing data. The original settings fit poorly compared with flat space and a constant push. Adjusting the matter densities, expansion rate and ripple strength brings the combined fit close. It still assumes the Higgs energy turned into heat.
 
 **Speculative.** The receipt isn’t the jitter of empty space. That jitter is the floor, the lowest any field can go. Counted in full, it would push 10¹²⁰ to 10¹²⁴ times harder than what we see, depending on where the count stops. But if forces come from things being set apart, the floor can’t push, because there’s nothing for it to be apart from. The receipt can. It’s energy still standing above the floor, and it fades as it comes down.
 
@@ -217,6 +217,8 @@ Two holes are left. The quantum rules give only the odds, and [records alone may
 **Speculative.** When the push let go, space changed pace suddenly. A jolt like that shakes particles out of empty space, and [cold atoms set up to mimic an expanding universe](https://arxiv.org/abs/2202.10399) do the same. [Worked through for the real one](https://arxiv.org/abs/2210.05214), the known Higgs field can fill it with light and heat, if it also feels the bending of space.
 
 In [our grid test](slope/lattice.md) one choice made enough energy if it all became heat. The result depends on [how the Higgs field acts on itself](https://arxiv.org/abs/2402.06000). At a Higgs mass of 125.2 GeV, a top mass of 171.1 GeV gave a finite result. At 172.5 GeV the field grew until we stopped the calculation. This is a warning about stability. It gives no precise mass cutoff.
+
+At 171.3 GeV, [four selected starting patterns](slope/stability.md) also made the field grow out of range. Adding the [weak force](slope/thermal.md) upset even the starting pattern that had worked. The field reached four times the scale where its self-interaction changes sign, before the interval used to estimate the heat. That leaves the heating unexplained. The calculation cannot tell us whether the vacuum would actually decay.
 
 **Supported.** Colliders knock particles out of empty space too, and some may keep a birthmark. [Collisions at Brookhaven](https://arxiv.org/abs/2506.05499) made pairs of a heavy relative of the proton and its anti-version. When the two came out close together their spins matched, the way a pair in empty space should. Farther apart the match was gone, most likely because other quarks had struck them first. [The LHC looked too](https://arxiv.org/abs/2612.33371), at far higher energy, and didn’t find the match. [One model](https://arxiv.org/abs/2606.17240) fits both, if harder collisions pull out two pairs at a time.
 
@@ -368,7 +370,7 @@ A mark would settle something else, too. Universes that each came straight out o
 Four links have a worked-out answer that is waiting for a test:
 
 1. **Why it comes apart.** Quantum mechanics describes how an existing metastable state can decay. That leaves its origin open, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
-2. **How stuck energy became particles.** One slope now runs all the way from the bubble to today. Nobody knows why it would have that shape. We still have to show that the Higgs field survives the jolt and turns its energy into heat.
+2. **How stuck energy became particles.** One slope connects the bubble to today if we assume efficient heating. Nobody knows why it would have that shape. We still have to show that the Higgs field survives the jolt and turns its energy into heat.
 3. **Why matter won.** Heavy neutrino partners can do it, but none has been seen.
 4. **What dark matter is.** The third partner is the tidiest guess and the weakest link. [X-ray and other searches have ruled out the simplest version](https://arxiv.org/abs/2210.05214), so it needs an extra helper. [A heavier particle that feels only gravity](https://arxiv.org/abs/1903.10973) or [small black holes](https://arxiv.org/abs/2601.06024) could also do the job.
 

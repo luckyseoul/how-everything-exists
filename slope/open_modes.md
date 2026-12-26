@@ -1,5 +1,7 @@
 # The largest primordial ripples in open space
 
+The [full spectrum](primordial.md) and [Planck fit](sky.md) use the later ξ = 5 trajectory at 171.3 GeV. The samples here test the original backgrounds.
+
 Run `python3 slope/open_modes.py` after `python3 slope/slope.py`. It writes [open_modes.json](open_modes.json). It uses four saved trajectories, reconstructs the evolution from their bubble exits and checks the pivot amplitude, expansion rate, curvature radius and tail slope before evolving the large modes. The pivot and tilt still use the short-wavelength approximation in `slope.py`.
 
 The six samples use the same scale labels as the original flat calculation. A label $j$ means $p=j a_0 H_0/3.2$, where $p$ is a continuous wavenumber in units of inverse curvature radius. The scalar Laplacian eigenvalue is $-(p^2+1)$. The samples are primordial powers divided by a power law with the same pivot and tilt. **They are not sky multipoles.** Each angular power $C_\ell$ receives contributions from many modes. Testing the sky requires the open-space radiation transfer functions and a likelihood.

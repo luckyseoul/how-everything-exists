@@ -15,11 +15,15 @@ $$
 
 We set the tail rate $\lambda=\sqrt{2/(3\alpha)}$ from a distance fit. We adjust $M^2$, $g$ and $\phi_b$ to match the scalar power $2.1\times10^{-9}$ at $0.05$ per Mpc, the present expansion rate and the curvature. The shape, height $A=0.01$ and width $b=0.02$ are choices. The initial false vacuum and the quantum state are assumed. This says nothing about how the first state came to exist.
 
-## Three distinct tests
+## Tests
 
 1. **A reference calculation.** Keep the original DES-Dovekie distance parameters. Choose exactly enough heat to reach the illustrative extra radiation limit of 0.30. This is the row called `just enough heating` in [slope.json](slope.json).
 2. **A heating estimate.** Evolve a classical Higgs field in three dimensions. Feed the energy back into the trajectory and repeat the field calculation. This still uses the original distance parameters. See [the grid tests](lattice.md).
-3. **A distance check.** Change the sound horizon with the extra radiation, refit the distances, and repeat the trajectory and grid calculation. See [the coupled examples](sound.md). The original fit used standard radiation. These tests use compressed sky information and an approximate sound horizon. Of the three initial 171.3 GeV cases that met the energy target for seed 73, only ξ = 5 converged in the [Union3 retest](sound.md#retest-of-the-three-1713-gev-candidates). The full sky likelihood is still missing.
+3. **A distance check.** Change the sound horizon with the extra radiation, refit the distances, and repeat the trajectory and grid calculation. See [the coupled examples](sound.md). The original fit used standard radiation. These tests use compressed sky information and an approximate sound horizon. Of the three initial 171.3 GeV cases that met the energy target for seed 73, only ξ = 5 converged in the [Union3 retest](sound.md#retest-of-the-three-1713-gev-candidates).
+4. **Stability and heating.** At 171.3 GeV and ξ = 5, [selected initial fluctuations](stability.md) upset the scalar result. With [weak gauge fields](thermal.md) even the original seed hits the stop well before the heat measurement. Even [strong screening in a uniform gas](screening.md) leaves the stop in place. This example fails to establish a hot bath.
+5. **The oldest light.** Propagate the [continuum modes](primordial.md) through recombination and fit [Planck temperature, polarization and lensing](sky.md), alone and with the distances. The combined fit becomes competitive after adjustment. Rebuilding both fitted histories leaves the same heating problem.
+
+The table below compares two earlier runs on the original distance background.
 
 | Quantity | Reference at the radiation limit | One real Higgs component, ξ = 8 |
 | --- | ---: | ---: |
@@ -42,7 +46,7 @@ The right column assumes that all the grid energy becomes visible heat. The temp
 
 [The radial test](radial.py) finds one negative eigenvalue in each of the nine cases using the Hamiltonian reduction of [Koehn, Lavrelashvili and Lehners](https://arxiv.org/abs/1504.04334), equations 27–34. The lowest pair for the reference is −1.023 and +4.948 in units of $M^2$. The kinetic factor stays positive. Three grid sizes, a node count and an analytic four-sphere test check this result. The count covers the rotationally symmetric sector of this reduction only. [Other branches can occur](https://arxiv.org/abs/1707.09175).
 
-**Largest ripples.** The [open-space calculation](open_modes.md) finds a small deficit on the longest sampled scale for the narrow bump. The earlier flat approximation gave an excess. The broad, tall bump gives a much larger deficit. The saved `largest` entries in slope.json are the earlier approximation for comparison. Use [open_modes.json](open_modes.json) for the curved calculation. These powers have yet to be projected onto the sky.
+**Largest ripples.** The [open-space calculation](open_modes.md) finds a small deficit on the longest sampled scale for the narrow bump. The earlier flat approximation gave an excess. The broad, tall bump gives a much larger deficit. The saved `largest` entries in slope.json are the earlier approximation for comparison. Use [open_modes.json](open_modes.json) for the curved calculation. The [sky calculation](sky.md) projects the spectra of the later ξ = 5 candidate.
 
 **Small ripples.** [The radiation calculation](radiation.py) follows the canonical scalar and two gravitational wave polarizations through the smooth transition. The scalar feels $z''/z$ with $z=a\,d\phi/d\ln a$, and the tensors feel $a''/a$. We start and finish each mode well inside the horizon, project on an adiabatic basis and integrate $k^4|\beta_k|^2/(2\pi^2)$ per logarithmic interval. Near the end of inflation these wavelengths are tiny compared with the curvature radius.
 
@@ -93,7 +97,9 @@ For the distance tests, fetch the data using `./fits/get_data.sh` if missing. Th
 python3 slope/sound.py --verify > slope/sound.json
 python3 slope/feedback.py
 python3 slope/repeat.py
-python3 check.py
+python3 slope/stability.py
+python3 slope/thermal.py
+python3 slope/screening.py
 ~~~
 
-The last command checks the saved runs, consistency between files and claims in the text. It does not rerun the solvers.
+Follow [the Planck instructions](sky.md#reproduce) for the separate sky fit. Run `python3 check.py` to check the saved runs, consistency between files and claims in the text. It does not rerun the solvers.

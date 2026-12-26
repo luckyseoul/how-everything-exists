@@ -18,7 +18,7 @@ At 0.30, keeping space open or flat puts the optimum at the flat boundary. That 
 
 - We varied ΔN_eff independently of the slope and the heating. Each row in the scan tests the late exponential approximation. The iteration below recomputes the radiation on the resulting trajectories.
 - At each trial pair of matter densities we kept the standard recombination and drag redshifts fixed as ΔN_eff changed. We inferred the drag redshift from the stored CAMB ratio of the two sound horizons. We scaled each ruler by the ratio of sound integrals with and without extra radiation and evolved the field with the same extra radiation.
-- The [DESI compression](https://arxiv.org/abs/2503.14738) is held fixed. This omits changes in recombination, damping and the phase of the acoustic peaks. The χ² shifts are a sensitivity check. Reliable constraints need new recombination and perturbation calculations and a full sky likelihood.
+- The [DESI compression](https://arxiv.org/abs/2503.14738) is held fixed. This omits changes in recombination, damping and the phase of the acoustic peaks. The χ² shifts are a sensitivity check. For the ξ = 5 candidate, the [later Planck fit](sky.md) recomputes these quantities and replaces the compression.
 
 ## Reproduce
 
@@ -36,7 +36,7 @@ After `fits/get_data.sh`, run `python3 slope/sound.py --verify > slope/sound.jso
 | None | 1 | 0.1155 | +0.00121 | 0.636 | 0.96731 | 0.00513 | −0.939 |
 | Union3 | 4 | 0.0258 | +0.00267 | 0.857 | 0.96711 | 0.00292 | −0.891 |
 
-These are fixed points of alternating calculations. Each distance fit holds extra radiation fixed while it varies the five other parameters. Minimizing a likelihood in which the radiation varies at every trial point is a different calculation. The full sky test also requires the primordial spectra, a recombination calculation and the perturbations of the extra radiation. No significance or preference for the complete model follows from these examples.
+These are fixed points of alternating calculations. Each distance fit holds extra radiation fixed while it varies the five other parameters. Minimizing a likelihood in which the radiation varies at every trial point is a different calculation. The [full Planck test](sky.md) concerns the 171.3 GeV case below. No significance or preference for the complete model follows from these examples.
 
 ## Retest of the three 171.3 GeV candidates
 

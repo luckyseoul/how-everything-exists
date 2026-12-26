@@ -260,7 +260,7 @@ check('the usual formula peaks', f'{top:.1f} billion years ago', 4 <= top <= 4.5
 head('One slope, from the bubble to today (slope/slope.json)')
 sl = json.load(open(os.path.join(HERE, 'slope', 'slope.json')))
 one, jolt, runs = sl['runs']['just enough heating'], sl['jolt'], sl['runs']
-check('curve, expansion and fade today match the fits', f"{one['curve']:.4f}, {one['h']:.4f}, w = {one['w']:.4f}", near(one['curve'], sl['fit']['curve'], .001) and near(one['h'], sl['fit']['h'], .001) and abs(one['w']-sl['fit']['w']) < 1e-4, 'One slope now runs all the way from the bubble to today')
+check('curve, expansion and fade today match the fits', f"{one['curve']:.4f}, {one['h']:.4f}, w = {one['w']:.4f}", near(one['curve'], sl['fit']['curve'], .001) and near(one['h'], sl['fit']['h'], .001) and abs(one['w']-sl['fit']['w']) < 1e-4, 'One slope connects the bubble to today if we assume efficient heating')
 
 def saved_field(name):
     with open(os.path.join(HERE, 'slope', name+'.json')) as file:
@@ -409,6 +409,131 @@ check('Union3 retest at 171.3 GeV and ξ = 5', f"ΔN_eff = {candidate['run']['le
 check('first Union3 updates at higher coupling', 'growth stop at ξ = 5.5 and 6',
       all(retest[k]['field']['stopped'] and not retest[k]['history'] and
           matched_ok(retest[k]['run']) and len(retest[k]['repeat'])==4 and all(r['stopped'] for r in retest[k]['repeat']) for k in ('5.5','6.0')))
+
+head('The 171.3 GeV candidate')
+fixed_run = candidate['run']
+st = saved_field('stability')
+ss = st['summary']
+bad_seeds = [1083,181,301,1598]
+check('scalar evolution, unselected seeds and selected stress tests', f"0 of 96 early stops, then {ss['ranked_stops']}",
+      st['params']==candidate['field']['params'] and all(fixed_run[k]==v for k,v in st['background'].items())
+      and ss['screen_stops']==0 and all(not st['screen']['seed '+str(i)]['stopped'] and
+          st['screen']['seed '+str(i)]['last_x'] >= 2.1 for i in range(96))
+      and ss['score_range']==[96,2047] and len(ss['ranked_seeds'])==8
+      and ss['ranked_stops']==ss['repeated_stops']==ss['lowpass_stops']==bad_seeds and
+      all(st['late']['ranked '+str(i)]['stopped']==(i in bad_seeds) for i in ss['ranked_seeds']) and
+      all(st['probes'][k+str(i)]['stopped'] for k in ('repeat ','lowpass ') for i in bad_seeds),
+      'four selected starting patterns', '171.3 GeV')
+xs = [st['probes'][k]['stop_x'] for k in ['repeat fine 48','repeat 1083','repeat fine 80']]
+check('stop on three meshes, seed 1083', [round(x,4) for x in xs],
+      max(xs)-min(xs)<.004 and 1.7<min(xs)<1.71 and
+      st['late']['high 57']['max_mu_over_zero']>1.1 and not st['late']['high 57']['stopped'] and
+      all(st['late'][k+' change finer']['stopped'] for k in ('top','Higgs','scale')))
+th = saved_field('thermal')
+gauge = th['runs']
+deep = [gauge['deep '+k] for k in ('reference','nine channels')]
+check('SU(2) with and without modeled decays, four times the first zero', [round(r['stop'],4) for r in deep],
+      all(v==(st['params'] if k=='params' else fixed_run[k]) for k,v in th['input'].items())
+      and near(th['zero_GeV'],st['barrier']['quartic_zero_GeV'],1e-10)
+      and [r['channels'] for r in deep]==[0.,9.] and
+      all(r['peak_scale_GeV']>=4*th['zero_GeV'] and r['seed']==73 and r['threshold']==4
+          and 1.67<r['stop']<1.68 and 'heat' not in r for r in deep)
+      and near(gauge['weak control']['heat'],candidate['field']['heat'],.001),
+      'four times the scale', 'before the interval used to estimate the heat')
+check('gauge constraint and step refinement', f"{len(gauge)} runs",
+      len(gauge)==21 and all(v['gauss']<1.e-9 and v['energy_error']<.003 for v in gauge.values()) and
+      all(abs(gauge[k]['stop']-gauge[v]['stop'])<.003 for k,v in
+          [('reference','half step'),('reference','finer'),('nine channels','nine half step'),
+           ('extended','extended half step'),('selected 1083','selected 1083 half step')]))
+rate = th['rates']
+check('conditional minimum visible fraction at the 0.30 budget', f"{rate['visible_fraction']:.6f}",
+      near(rate['visible_fraction'],(1+fixed_run['dark']/fixed_run['heat'])/(1+.3/factor),1.e-10)
+      and 0 < rate['early_depth_scale'] < .004 < rate['required_depth'] < rate['late_depth_scale'])
+prim = saved_field('primordial')
+wall = saved_field('primordial_wall')
+quad = saved_field('primordial_tt')
+with open(os.path.join(HERE,'slope','primordial.dat')) as file:
+    spectrum = [list(map(float,l.split())) for l in file if not l.startswith('#')]
+point = next(data for data in spectrum if data[0]==.05)
+check('continuum in CAMB conventions', f"{len(spectrum)} samples, r = {point[2]/point[1]:.8f}",
+      prim['input']==candidate['modes']['input'] and prim['points']==len(spectrum)==1206 and
+      all(len(p)==3 and min(p)>0 and all(map(math.isfinite,p)) for p in spectrum) and
+      all(a[0]<b[0] for a,b in zip(spectrum,spectrum[1:])) and near(point[1],prim['As'],1.e-10)
+      and near(point[2]/point[1],prim['r'],1.e-10) and near(prim['r'],fixed_run['waves'],.0002)
+      and max(prim['six_samples']+prim['join']+prim['varied'])<1e-6)
+check('bubble wall and tensor quadrupole check', f"peak p = {wall['peak_p']:.5f}",
+      wall['input']==[fixed_run['g'],fixed_run['M2'],fixed_run['bubble']['out']] and
+      wall['flux']<1e-6 and len(quad)==3 and all(near(v['recovered'],v['base'],.01)
+      and .0038<v['difference_even']<.0042 and .0038<v['difference_flat']<.0042 for v in quad))
+planck = saved_field('sky')
+sky = planck['profiles']
+fine = saved_field('sky_checks')
+pin = sky['fixed']
+
+
+def scores_ok(r):
+    p = r['parts']
+    return (set(p)=={'Plik','lowT','lowE','lensing','DESI','Union3','priors'} and
+            abs(r['joint']-sum(p.values()))<1.e-7 and
+            abs(r['joint']-r['cmb']-p['DESI']-p['Union3'])<1.e-7)
+
+
+check('Planck reference scores, foreground fits and fixed background', f"100 theta* = {pin['derived']['thetastar']:.6f}",
+      [round(x,4) for x in planck['reference']]==[-1172.4654,-11.6257,-197.9898,-4.421] and
+      all(scores_ok(r) and len(r['nuisance'])==21 and r['steps'][-1]['max_shift']<.1 and
+          max(v['Plik_error'] for v in r['steps'])<1.e-5 for r in sky.values())
+      and pin['free']==['tau'] and pin['x']['h']==fixed_run['h'] and pin['x']['log_As_ratio']==0
+      and pin['x']['wb']==candidate['fit']['wb'] and pin['x']['wbc']==candidate['fit']['wbc']
+      and near(pin['derived']['w0'],fixed_run['w'],1.e-5)
+      and near(pin['derived']['N_eff'],3.044+fixed_run['leftover'],1.e-8))
+for data, who, values in [(sky,'search',[21.19,9.98,3.5,-1.99]),(fine,'tighter',[20.98,9.89,3.31,-2.12])]:
+    deltas = [data['fixed' if pinning else 'field_'+k][k]-data['flat_'+k][k]
+              for pinning in (True,False) for k in ('cmb','joint')]
+    check('Planck then joint differences from flat, fixed then refitted, '+who,
+          [round(d,2) for d in deltas], all(abs(a-b)<.02 for a,b in zip(deltas,values)))
+check('sensitivity to primordial shape at fixed parameters', 'change below 0.03 in Planck score',
+      all(scores_ok(r) for r in fine.values()) and all(abs(fine[k]['cmb']-fine['fixed']['cmb'])<.03
+      for k in ['powerlaw','wall','no_low_p']) and fine['standard']['cmb']-fine['fixed']['cmb']>150)
+
+
+back = saved_field('sky_return')
+for code in ('cmb','joint'):
+    tag = 'field_'+code
+    r = back[tag]
+    field, trial, weak = r['run'], r['scalar'], r['gauge']
+    check('refitted bubble, scalar and SU(2) test, '+code, f"conditional ΔN_eff = {field['leftover']:.5f}, gauge stop at {weak['stop']:.4f}",
+          r['x']==sky[tag]['x'] and matched_ok(field) and near(field['h'],r['x']['h'],1.e-4)
+          and field['lam']==fixed_run['lam'] and near(field['curve'],fixed_run['curve'],.0003)
+          and not trial['stopped'] and trial['params']==st['params'] and r['track'][-1]['error']<.0002
+          and near(trial['heat'],field['heat'],.0002) and near(r['As'],2.1e-9*math.exp(r['x']['log_As_ratio']),.0002)
+          and near(r['r'],field['waves'],.0002) and near(r['derived']['N_eff'],3.044+field['leftover'],1.e-9)
+          and near(r['derived']['w0'],field['w'],1.e-5) and abs(fine[tag][code]-r[code])<.2
+          and scores_ok(r) and r['Plik_error']<1.e-5 and weak['channels']==9 and weak['seed']==73
+          and 'heat' not in weak and weak['gauss']<1.e-9 and weak['energy_error']<.001
+          and weak['peak_scale_GeV']>=4*th['zero_GeV'] and 1.67<weak['stop']<1.68)
+
+
+final_deltas = []
+for code in ('cmb','joint'):
+    base = fine['flat_'+code]['profiled']
+    for trial in (fine['fixed']['profiled'],back['field_'+code]):
+        final_deltas.append(round(trial[code]-base[code],2))
+check('Planck then joint, original and rebuilt differences in each', final_deltas,
+      final_deltas==[20.97,3.27,9.88,-2.17] and
+      all(scores_ok(fine[k]['profiled']) and fine[k]['profiled']['Plik_error']<1.e-5 for k in sky),
+      'Planck alone costs 20.97', 'combined cost falls from +9.88 to −2.17', page=GAPS)
+gas = saved_field('screening')
+sr = gas['runs']
+check('fermion response, zero coupling and two extreme gas assignments',
+      [round(sr[k]['stop'],5) for k in ('free','light','top')],
+      gas['input']['original_params']==st['params'] and gas['input']['H_end_GeV']==fixed_run['H_end_GeV']
+      and gas['quadrature_error']<1.e-11 and near(sr['free']['stop'],deep[1]['stop'],1.e-9)
+      and near(sr['free']['final']['gas'],deep[1]['final_daughters'],1.e-8)
+      and all(v['gauss']<1.e-9 and v['energy_error']<.002 and v['deposit_error']<1.e-12 and
+              v['final']['peak_over_zero']>=4 and 1.67<v['stop']<1.70 for v in sr.values())
+      and all(abs(sr[k]['stop']-sr[k+' half']['stop'])<.0004 for k in ('top','light'))
+      and .02<sr['top']['stop']-sr['free']['stop']<.021)
+
 
 head('One dial, two ends')
 lam = prof['lambda']
