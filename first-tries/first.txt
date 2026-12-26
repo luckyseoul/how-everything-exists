@@ -1,6 +1,6 @@
 200 circuits, 12 to 30 qubits, 500,000 tries each. Fidelity 0.41 down to 0.078. One try number: 1 ± 0.38
 
-first k tries      R    ± (from later blocks)   sigma from 1   sigma from 0   later blocks that came out lower
+first k tries      R    ± (from later blocks)   later SD from 1   later SD from 0   later blocks that came out lower
        1       1.201   0.377                0.5            3.2         70.9% of 499,000
        2       0.963   0.266               -0.1            3.6         45.3% of 249,500
        3       0.970   0.218               -0.1            4.5         45.0% of 166,333

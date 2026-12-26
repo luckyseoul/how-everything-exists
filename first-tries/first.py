@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """Do the first few tries of a brand-new quantum state follow the rules as well as the rest?
 
-w/*.f32 holds, for each circuit and in the order the tries were made, w_i = 2^n p(bits on try i) - 1. Its average is the
+w/*.f32 holds, for each circuit and in archived order, w_i = 2^n p(bits on try i) - 1. Its average is the
 fidelity F: how much of the quantum prediction survives the noise. If the rules only settle in after some repeats, the
 early tries should average less than F. Each circuit gets weight F/s^2, which is the best weight for spotting that.
 
-R(block) = the average match in that block over the average match in the rest of the run. 1 means the rules already held. 0 means
-the tries were random. The error bar comes from the spread of R over thousands of other blocks of the same length, later in the
-same runs, so it assumes nothing about the noise.
+R(block) = the average match in that block over the average match in the rest of the run. One is the later reference. Uniform bits have expected score zero. The error bar comes from the spread of R over thousands of other blocks of the same length, later in the
+same runs, so it is a descriptive spread, not a null distribution.
 """
 import glob, json, math, re, sys
 import numpy as np
@@ -37,7 +36,7 @@ def score(a, b):
     return x, sd, lower, m
 
 
-print('\nfirst k tries      R    ± (from later blocks)   sigma from 1   sigma from 0   later blocks that came out lower')
+print('\nfirst k tries      R    ± (from later blocks)   later SD from 1   later SD from 0   later blocks that came out lower')
 for k in (1, 2, 3, 5, 10, 20, 30, 50, 100, 300, 1000):
     x, sd, lower, m = score(0, k)
     out['first'][k] = [x, sd, lower]

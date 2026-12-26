@@ -15,10 +15,10 @@ A speculative framework that runs from nothing to first life in one chain, and o
 3. Dark energy is the receipt, the part that never separated.
 4. Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell.
 5. Black holes take some of it partway back. Space spreads the rest until it's thin, even and dark.
-6. It ends patch by patch, when nothing is left within reach of anything else. That's worked out from our own fits, and it assumes the push fades all the way to zero.
+6. If the push fades to zero on our fitted slope, distant groups lose contact. An end to all records in a patch is a further guess.
 7. Ours is one universe among many, and the whole is far older than our 13.8 billion years.
 
-Only two parts of the chain haven't been seen: one push that fades, and three partners for the neutrinos. Three smaller guesses come with them.
+Two proposed additions to the known physics are one push that fades, and three partners for the neutrinos. Three smaller guesses come with them.
 
 ## Where to look
 
@@ -30,10 +30,10 @@ Only two parts of the chain haven't been seen: one push that fades, and three pa
 | [log.md](log.md) | Where each idea came from, and why some were dropped |
 | [HANDOFF.md](HANDOFF.md) | Where things stand today. Start here to pick up the work |
 | [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
-| `check.py` | Recomputes every number the framework calls its own |
+| `check.py` | Checks calculations and compares saved fit results with the text |
 | `fits/` | Dark energy and the curve of space, fitted to public data |
 | [slope/](slope/README.md) | One slope for the push, run from the bubble to today |
-| `first-tries/` | A test of whether brand-new quantum states follow the rules from the first try. They do |
+| `first-tries/` | The first archived runs of 200 circuits score much like later ones |
 | `scan/` | The 281 paper searches, the 14,757 papers they found, and a script that finds new ones |
 | `figures/`, `graphic/` | The drawings, and the code that makes them |
 | `workings/` | Earlier calculations, kept as they were run |

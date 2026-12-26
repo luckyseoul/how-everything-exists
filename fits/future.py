@@ -83,7 +83,7 @@ class Universe:
             V = self.V0*np.exp(-self.lam*ph)
             s, ds = self.S(a)
             return [ad, a*(s+.5*ds-v*v/3+V+self.floor), v, -3*ad/a*v+3*self.lam*V]
-        crunch = lambda t, y: y[0]-1e-3
+        crunch = lambda t, y: y[0]-.1  # switch clocks before the final singularity
         crunch.terminal = True
         turn = lambda t, y: y[1]
         turn.direction = -1
@@ -104,8 +104,25 @@ class Universe:
 
 def fate(u):
     s = u.forward(3e4 if u.V0 and not u.floor > 0 else 1.5e3)       # a floor or a constant push grows space so fast that less time is plenty
+    if not s.success:
+        raise RuntimeError(s.message)
+    if len(s.t_events[1]) and not len(s.t_events[0]):
+        raise RuntimeError("Only a turnaround was reached. Extend the integration.")
     if len(s.t_events[1]):                                           # once it stops growing nothing can turn it back, so the run ends at the crunch
-        return dict(crunch=float(u.gyr(s.t[-1])), turns=float(u.gyr(s.t_events[1][0])))
+        # On the contracting branch, use ln(a) as a clock. Integrate to a=10^-6.
+        # With P=a^3 dphi/dt the kinetic term no longer sends the integrator out of range.
+        a, ad, ph, v = s.y_events[0][0]
+        def contract(n, y):
+            a = np.exp(n)
+            ph, P, dt = y
+            V = u.V0*np.exp(-u.lam*ph)
+            H = -np.sqrt(u.S(a)[0]+u.Ok/a**2+u.floor+V+(P/a**3)**2/6)
+            return [P/a**3/H, 3*u.lam*V*a**3/H, 1/H]
+        z = solve_ivp(contract, (np.log(a), np.log(1e-6)), [ph, v*a**3, 0.],
+                      method='DOP853', rtol=1e-10, atol=1e-13)
+        if not z.success:
+            raise RuntimeError(z.message)
+        return dict(crunch=float(u.gyr(s.t[-1]+z.y[2, -1])), turns=float(u.gyr(s.t_events[1][0])))
     t = np.concatenate([[0], np.geomspace(1e-4, s.t[-1], 40001)])
     a, ad, ph, v = s.sol(t)
     G = u.gyr(t)
@@ -127,10 +144,14 @@ def fate(u):
     rate = PHOTONS*SIGMA_T*C/a**3
     hp = .5*dt*(rate[1:]+rate[:-1])*sec
     left = np.concatenate([np.cumsum(hp[::-1])[::-1], [0]])
-    last = float(np.interp(0, -np.log(np.maximum(left, 1e-300)), G))
+    # For independent scattering on one free electron, P(no hits after t) = exp(-left(t)).
+    def when(count):
+        return float(np.interp(-np.log(count), -np.log(np.maximum(left, 1e-300)), G))
+    quantiles = {str(p): when(-np.log(p)) for p in (.05, .5, .95)}
     ne = u.wb*1.87834e-29/1.67262e-24*(1-.245/2)                     # loose electrons per cubic centimeter if all the gas is spread out
     out.update(push_halves=None if half is None else float(half), push_tenth=None if tenth is None else float(tenth), gone=gone,
-               years_between_hits_now=float(1/rate[0]/3.15576e7), hits_left=float(left[0]), last_hit=last, photon_hits_left=float(left[0]/PHOTONS*ne),
+               years_between_hits_now=float(1/rate[0]/3.15576e7), hits_left=float(left[0]), one_hit_left=when(1.), last_hit_quantiles=quantiles,
+               photon_hits_left=float(left[0]/PHOTONS*ne),
                size_at={str(x): float(np.interp(x, G, a)) for x in (10, 50, 100)})
     return out
 
@@ -161,5 +182,5 @@ if __name__ == '__main__':
         g = np.linspace(t[0], t[-1], 20001)
         d, T = CubicSpline(t, bad)(g), np.exp(PchipInterpolator(t, np.log(end))(g))
         out['soonest'][sn] = {str(k): float(T[d <= k*k].min()) for k in (1, 2, 3) if d[-1] > k*k}
-        print(f"{'':12s} the soonest the data allow, at 1, 2 and 3 sigma: ", ', '.join(f'{v:.1f}' for v in out['soonest'][sn].values()))
+        print(f"{'':12s} earliest on the scanned deep floor at delta chi2 = 1, 4, 9: ", ', '.join(f'{v:.1f}' for v in out['soonest'][sn].values()))
     json.dump(out, open(os.path.join(HERE, 'future.json'), 'w'), indent=1)

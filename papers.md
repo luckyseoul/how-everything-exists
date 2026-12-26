@@ -9,7 +9,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Harlow, Usatyuk and Zhao, 2025](https://arxiv.org/abs/2501.02359): a closed universe has one state, yet anyone inside still sees ordinary quantum physics. The more there is to the observer, the closer it comes to exact.
 - [Abdalla and co-authors, 2025](https://arxiv.org/abs/2501.02632): counted from an observer’s point of view, the one state opens into an enormous number.
 - [Blommaert, Kudler-Flam and Urbach, 2025](https://arxiv.org/abs/2505.14771): with an observer added, the starting state is an even mix of everything.
-- [Abdalla and co-authors, 2026](https://arxiv.org/abs/2602.02682): nothing and any closed universe come out as nearly the same state, or exactly the same. The authors add that this can’t tell universes apart, so it predicts nothing useful.
+- [Abdalla and co-authors, 2026](https://arxiv.org/abs/2602.02682): simple closed-universe states have near-unit normalized overlap with the Hartle–Hawking state. This does not give odds for existence.
 - [Zhao, 2026](https://arxiv.org/abs/2602.05939): one state from outside and many from inside don’t conflict.
 - [Nomura and Ugajin, 2026](https://arxiv.org/abs/2602.13387): ordinary predictions survive because observers see only part of the whole.
 - [Wei, 2025](https://arxiv.org/abs/2506.21489): the single state and the missing time are two separate problems, and an observer helps with both.
@@ -219,14 +219,14 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Smolin, 2012](https://arxiv.org/abs/1205.3707): a state that has never existed has no law to follow, and enough repeats make one. It comes with a test.
 - [Blum and Furlan, 2022](https://arxiv.org/abs/2206.14664): how John Wheeler came to think that the laws of physics aren’t permanent.
 - [Murphy, Molaro and Leite, 2022](https://arxiv.org/abs/2112.05819): electromagnetism had the same strength over 8 billion years ago, to a few parts in a million. That cuts against rules that are still settling.
-- [Google and co-authors, 2019](https://www.nature.com/articles/s41586-019-1666-5): brand-new quantum states came out as the usual rules predict. That cuts against it too. Every try is [public](https://zenodo.org/records/4458289), so we checked the first few ourselves.
+- [Google and co-authors, 2019](https://www.nature.com/articles/s41586-019-1666-5): we compared the first archived rows with later rows in the [public data](https://zenodo.org/records/4458289). The first preparation time is unknown.
 - [Chiribella, D’Ariano and Perinotti, 2012](https://arxiv.org/abs/1209.5533): quantum rules follow from a few plain statements about information.
 - [Alexander and co-authors, 2021](https://arxiv.org/abs/2104.03902): the universe as something that learns its own laws.
 - [Jacobson, 2015](https://arxiv.org/abs/1505.04753): gravity from a balance between parts.
 - [Faraoni and Cooperstock, 2002](https://arxiv.org/abs/astro-ph/0212574): one way of counting that gives an endless open universe zero energy in total. They say there is no agreed way.
 - [Carlip, 2017](https://arxiv.org/abs/1705.05417): a review. Several unrelated attempts at quantum gravity find that space and time drop to about two dimensions at the smallest distances.
 - [Van Raamsdonk, 2010](https://arxiv.org/abs/1005.3035): space held together by shared quantum links.
-- [Chen and co-authors, 2018](https://arxiv.org/abs/1808.07388) and [Ciampini and co-authors, 2018](https://arxiv.org/abs/1803.01913): lab tests of how records turn a quantum blur into a shared fact.
+- [Chen and co-authors, 2018](https://arxiv.org/abs/1808.07388) and [Ciampini and co-authors, 2018](https://arxiv.org/abs/1803.01913): lab tests of how information is copied into several parts of the environment.
 - [Pedalino and co-authors, 2026](https://arxiv.org/abs/2507.21211): clumps of more than 7,000 atoms still act quantum, the biggest yet.
 - [Hornberger and co-authors, 2003](https://arxiv.org/abs/quant-ph/0303093) and [Hackermüller and co-authors, 2004](https://arxiv.org/abs/quant-ph/0402146): big molecules stop acting quantum when gas hits them or when they glow with heat, by as much as theory says.
 - [Yin and co-authors, 2017](https://arxiv.org/abs/1707.01339): entangled light still matching at 1,200 kilometers.

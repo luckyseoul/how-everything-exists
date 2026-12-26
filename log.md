@@ -91,3 +91,7 @@ Nothing rules these out. None of them takes a guess away, so they stay here unti
 | Dec 25 | Where the quantum part fits, how many dimensions the nothing has, and an ending worked out from our own fits. A Word copy for Nick |
 | Dec 25, evening | Astra 6.3's review: five claims that said too much cut back to what the evidence says, and the soonest crunch moved from 50 billion years to about 25 |
 | Dec 25, night | One slope run from the bubble to today. It passes all six targets if the heating is strong enough, and it adds a new way to prove us wrong: weigh the top quark |
+
+## December 25, 2026 · Codex follow-up
+
+Nick requested a review of Claude's attempt. Codex checked the later-block distribution and separated a local scattering count from the end of the universe. A solver failure during collapse prompted a change of clock on the contracting branch. The new run preserves the rounded collapse examples. The next test is the entropy conversion in the single-field run.

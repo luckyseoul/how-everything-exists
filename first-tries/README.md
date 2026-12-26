@@ -1,6 +1,6 @@
 # Do brand-new states follow the rules from the first try?
 
-**Yes, from the first tries on record.** In 200 new quantum states, the first ten tries matched the rules 0.98 ± 0.12 times as well as the rest of the run did. If those tries had been random, that number would be 0, about 8 sigma away. Even the single first try leans the same way, at 1.20 ± 0.38.
+**No clear drop in the first archived rows.** Across 200 circuits, the first ten rows score 0.98 ± 0.12 relative to later rows. Of 49,900 later blocks, 42.9% score at or below them. The first row alone scores 1.20 ± 0.38.
 
 ## Why we looked
 
@@ -10,9 +10,9 @@ Quantum computers make new states all the time. In 2019 Google ran about a thous
 
 ## How it works
 
-Each line of the data is one try: the bits that came out, and the odds the quantum rules gave them. Take those odds, multiply by the number of possible answers and subtract 1. The average is 1 for a perfect machine, 0 for random bits, and between 0.08 and 0.41 for this one, because it's noisy.
+Each line of the data is one try: the bits that came out, and the odds the quantum rules gave them. Take those odds, multiply by the number of possible answers and subtract 1. For these random circuits the average is near 1 for ideal sampling, zero in expectation for uniform bits, and between 0.08 and 0.41 for this one, because it's noisy.
 
-`first.py` compares the first tries with the rest of the same run, over 200 circuits of 12 to 30 qubits with 500,000 tries each. The comparison was fixed before we looked at any first tries. The error bars come from the spread among thousands of later blocks of the same length, so they assume nothing about the noise.
+`first.py` compares the first tries with the rest of the same run, over 200 circuits of 12 to 30 qubits with 500,000 tries each. The comparison was fixed before we looked at any first tries. The error bars come from the spread among thousands of later blocks of the same length, so they describe later variations under the device conditions. Dividing the score by that spread does not give a calibrated significance against uniformly random bits.
 
 | Tries | Match, compared with the rest of the run |
 | --- | --- |
@@ -22,13 +22,13 @@ Each line of the data is one try: the bits that came out, and the odds the quant
 | The first 100 | 1.006 ± 0.038 |
 | The first 1,000 | 1.005 ± 0.013 |
 
-The rest is in [first.txt](first.txt). The files are in the order the tries were made. In 50 of the 60 we checked with `order.c`, some bits drift between the first half and the second by far more than a shuffled file would allow.
+The rest is in [first.txt](first.txt). A separate check found evidence against complete shuffling in the measurement files. In 50 of the 60 we checked with `order.c`, some bits drift between the first half and the second by far more than a shuffled file would allow.
 
 ## What it can't say
 
-- **It doesn't rule out Smolin's idea.** The 8 sigma is against ten random tries and nothing else. He doesn't say how many tries a law needs, or what the early ones look like. He also allows for parts that do have a past, and these states were built from gates that had been run many times before.
+- **It doesn't rule out Smolin's idea.** His proposal does not specify a distribution for the first ten scores. He doesn't say how many tries a law needs, or what the early ones look like. He also allows for parts that do have a past, and these states were built from gates that had been run many times before.
 - **The first try on record may not be the first ever.** Google could have run some of these circuits in practice, and we found nothing in the paper that says either way. A law that settles in within a handful of tries could hide there.
-- **It says nothing about the start of the universe.** It only rules out settling that we could still catch in the act.
+- **It says nothing about the start of the universe.** Shuffling within either half would leave the drift check unchanged. The score uses amplitude files, so drift in a measurement file also cannot establish their exact row order.
 - It's one machine, and nobody else has checked this.
 
 A search of arXiv on December 23, 2026, found no earlier test.

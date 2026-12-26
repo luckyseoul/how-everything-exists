@@ -2,6 +2,14 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026, follow-up review of a7d67cf
+
+Claude had already corrected the force ratio, expanded the floor scan and widened the tensor range. Codex retained those changes. The no-boundary comparison concerns assumed states. The first ten archived rows are ordinary relative to later blocks. The old 8 sigma comparison used the wrong reference scatter for random bits. Neither that null nor strict file ordering was tested.
+
+The future solver now checks its exit status and switches clocks during contraction. It runs to a millionth of today's scale. Union3 at a floor share of −10 gives 39.49 billion years with the revised fit. The 37 and 25 billion year examples depend on the finite scan. A last scattering time is a distribution for a single electron. The private Claude document and its Word export have not been synchronized.
+
+**Next.** Audit the radiation calculation and solve the single-field model with a consistent entropy conversion. The six-target claim remains provisional.
+
 ## December 25, 2026, night: one slope, from the bubble to today
 
 **What it is.** Job 1, first version. `slope/slope.py` takes the slope from [2608.19781](https://arxiv.org/abs/2608.19781), adds a narrow bump, and follows one field through the tunneling, the burst, the jolt, the free fall, the long wait and today's fade. The score is in [gaps.md](gaps.md) and the details are in [slope/README.md](slope/README.md).
