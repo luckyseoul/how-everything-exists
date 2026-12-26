@@ -675,6 +675,118 @@ def check_particles():
 
 check_particles()
 
+
+def check_scattering():
+    head('Scattering and a common gas at ξ = 4.5')
+    source = saved_field('handoff_gas')
+    swapped = {n:saved_field('match_'+n) for n in source}
+    def inventory(r):
+        e = r['energy']
+        if not (r['xi']==4.5 and r['seed']==73 and r['energy_error']<.002
+                and r['gauss']<1.e-9 and r['ledger_error']<1.e-10 and
+                near(sum(e[k] for k in ('higgs','gauge','collective','top','light')),e['total'],1.e-10)):
+            return False
+        for k in ('light','top'):
+            a = r[k]
+            h = a['dp']
+            numbers = [a['states']*h**3*((j+.5)**2+(1/12 if k=='light' else 0))*v/(2*math.pi**2)
+                       for j,v in enumerate(a['f'])]
+            if not (min(a['f'])>=-1.e-12 and max(a['f'])<=1+1.e-9
+                    and near(sum(numbers),a['number'],1.e-9)
+                    and near(sum((j+.5)*h*v for j,v in enumerate(numbers)),a['E0'],1.e-9)
+                    and near(sum(math.hypot((j+.5)*h,a['mass'])*v for j,v in enumerate(numbers)),e[k],1.e-9)):
+                return False
+        return True
+    check('energy, charge and the incoming distributions at two times', sorted(source),
+          set(source)=={'16','24','48'} and all(
+          source[n]['source_error']<1.e-8 and source[n]['L']==swapped[n]['L']
+          and {source[n]['x'],swapped[n]['x']}=={2.8,3.4}
+          and all(inventory(d[n]) for d in (source,swapped))
+          and near(swapped[n]['series'][-1]['total'],swapped[n]['energy']['total'],1.e-10) for n in source))
+    rates = saved_field('hard_rate')
+    ev = rates['evolution']
+    times = [round(ev[k]['within_one_percent']['x'],2) for k in ('mean','high_tight')]
+    check('four lepton states, 1% kinetic shape, two cuts', times,
+          times==[7.19,9.29] and near(ev['mean']['rate'],rates['grids']['48']['runs']['mean']['rate'],.001)
+          and all(max(r['conservation_error'],r['balance_error'])<1.e-9 for r in ev.values()))
+    evap, drift = saved_field('evaporation'), saved_field('drift')
+    check('Higgs amplitude, angular integrals and weak drift',
+          f"reference rate {drift['mean']['rate']:.4g}",
+          max(evap['max_trace_error'],evap['max_quadrature_relative_change'])<1.e-7
+          and sum(bool(r['reached']) for r in evap['fast_bath'])==3
+          and all(near(r['rate'],r['coarse'],.01) and r['se']<.005*r['rate'] for r in drift.values()))
+    tests = saved_field('scatter_checks')
+    check('direct reaction sums, derivatives, equilibrium and thermal rate',
+          f"max relative rate error {max(abs(r['relative']) for r in tests['thermal_limit']):.2g}",
+          all(max(r['energy'],r['equilibrium'],r['fold'])<1.e-12 and
+              r['entropy']>0 and r['jacobian']<1.e-7 for r in tests['kernels'].values())
+          and tests['kernels']['closed']['number']<1.e-12 and tests['count']['DN_lower']>1.
+          and all(abs(r['relative'])<.001 for r in tests['thermal_limit']))
+    hard, contact = saved_field('scatter_channels'), saved_field('scatter_contact')
+    def valid(r):
+        a = r['inputs']
+        d = (swapped if a['alternate'] else source)[str(a['grid'])]
+        E = d['energy']['total']
+        f = r['end']['gas']
+        D = done['4.5']['dark']
+        minimum = (1+D/E)/(1+.30/factor)
+        initial = (d['light']['E0']+d['top']['E0'])/E
+        if not (near(E,r['E'],1.e-10) and near(initial,r['initial']['gas'],1.e-9)
+                and near(r['initial']['x'],d['x'],1.e-10) and near(r['minimum'],minimum,1.e-10)
+                and near(r['extra_if_gas_thermal'],factor*(1-f+D/E)/f,1.e-8)
+                and r['min_f']>=-1.e-6 and r['min_number']>=-1.e-6 and r['max_pauli']<=1.00001
+                and r['energy_error']<3.e-7):
+            return False
+        for key,tol in [('thermal',.01),('strict',.001)]:
+            def passed(v):
+                return max(v['DE'],v['DN'],v['species']/2)<=tol+1.e-9 and v['overlap']>=minimum-1.e-9
+            if passed(r['end'])!=(r[key] is not None):
+                return False
+            if r[key] and not (passed(r[key]) and d['x']<=r[key]['x']<=r['end']['x']):
+                return False
+        for row in [r['initial'],r['end']]+r.get('track',[]):
+            if (not near(row['gas']+sum(row['reservoir'])+a['locked']*(1-initial),1.,3.e-7)
+                    or not near(row['overlap'],row['gas']*(1-row['DE']),1.e-8)):
+                return False
+        return True
+    check('energy, exclusion, overlap and extra radiation', len(hard)+len(contact),
+          len(hard)==37 and len(contact)==7 and all(valid(r) for r in [*hard.values(),*contact.values()]))
+    early = hard['hard']
+    pct = [round(100*hard[k]['end']['gas'],1) for k in ('hard','hard8')]
+    check('common gas at equality, two Higgs cuts in percent', pct,
+          pct==[94.9,81.9] and round(early['minimum']*100)==93 and hard['hard8']['thermal'] is None
+          and round(early['thermal']['x'],2)==10.12 and early['strict'] and hard['hard5']['strict']
+          and all(abs(hard[k]['thermal']['x']-early['thermal']['x'])<.002 for k in ('fine','short','tolerance')),
+          'need about 93%', 'the gas reached 94.9%', 'it reached 81.9%')
+    check('closed channels and incomplete equilibration',
+          f"gas alone {100*hard['only_gas']['end']['gas']:.2f}%",
+          all(hard[k]['thermal'] is None for k in ('no_weak','no_higgs','no_scatter','only_gas','line_only'))
+          and contact['locked10']['strict'] and contact['locked15']['thermal'] is None
+          and contact['no_exchange']['end']['gas']>.999 and contact['no_exchange']['thermal'] is None)
+    late = [hard['late'+n] for n in source]
+    check('delayed switch, current held or released', [round(r['end']['gas'],4) for r in late],
+          all(hard[k]['strict'] for k in ('early16','early24','hard'))
+          and all(not r['thermal'] for r in late)
+          and all(hard['drift'+n]['strict'] for n in source)
+          and all(near(r['current'],hard[r['name']]['initial']['reservoir'][2],1.e-9)
+                  and near(1-r['release'],min(1.,(1-r['minimum'])/r['current']),1.e-9)
+                  and abs(r['depth']-r['epsilon']*r['available']*drift['mean']['rate'])<1.e-9
+                  for r in tests['floor']))
+    late48 = next(r for r in tests['floor'] if r['name']=='late48')
+    check('48³, minimum fraction of stored current energy needed', f"{100*late48['release']:.2f}%",
+          round(100*late48['release'],2)==64.38 and .000078<late48['epsilon']<.000080
+          and hard['below']['thermal'] is None and hard['above']['strict']
+          and round(100*hard['late48']['end']['gas'],1)==80.3
+          and round(100*hard['faint48']['end']['gas'],2)==94.62
+          and hard['tight_faint']['thermal'] is None and hard['higher_cut_at_late']['strict']
+          and hard['tight_early_fast']['thermal'] is None
+          and all(near(r['end']['reservoir'][2],late48['current']*math.exp(-late48['available']*r['inputs']['drift']),.001)
+                  for r in (hard[k] for k in ('late48','below','above','faint48','heavy_drift'))),
+          'at least 64% of the energy stored in weak currents')
+
+
+check_scattering()
+
 head('One dial, two ends')
 lam = prof['lambda']
 r = {}                                                # waves against ripples

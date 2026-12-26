@@ -155,6 +155,17 @@ Fermion production and plasma screening at 171.3 GeV
   ok   runaways despite the response, two imposed patches and ξ = 5: [1.6141, 1.7343, 1.6886]
   ok   extended gas spectra, distance from Fermi–Dirac: [0.587, 0.641, 0.594, 0.645]
 
+Scattering and a common gas at ξ = 4.5
+  ok   energy, charge and the incoming distributions at two times: ['16', '24', '48']
+  ok   four lepton states, 1% kinetic shape, two cuts: [7.19, 9.29]
+  ok   Higgs amplitude, angular integrals and weak drift: reference rate 5.738e-06
+  ok   direct reaction sums, derivatives, equilibrium and thermal rate: max relative rate error 0.00032
+  ok   energy, exclusion, overlap and extra radiation: 44
+  ok   common gas at equality, two Higgs cuts in percent: [94.9, 81.9]
+  ok   closed channels and incomplete equilibration: gas alone 37.47%
+  ok   delayed switch, current held or released: [0.803, 0.8325, 0.794]
+  ok   48³, minimum fraction of stored current energy needed: 64.38%
+
 One dial, two ends
   ok   gravitational waves from the fade rate: 0.0031 to 0.0094, best 0.0046
   ok   the same from the slope itself: 0.0031 to 0.0090

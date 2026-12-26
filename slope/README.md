@@ -1,6 +1,6 @@
 # One slope, from the bubble to today
 
-**Speculative.** We followed one field from a bubble through inflation to a fading push today. [Two settings](weak.md) meet the energy target for ordinary starts at a top input of 171.3 GeV. Their sky fits assume the energy becomes heat. [The particle tests](fermions.md) find fermions but leave that assumption open. Large starting patches can still run away.
+**Speculative.** We followed one field from a bubble through inflation to a fading push today. [Two settings](weak.md) meet the energy target for ordinary starts at a top input of 171.3 GeV. Their sky fits assume the energy becomes heat. [The particle tests](fermions.md) find fermions but leave that assumption open. A [gas with collisions](scatter.md) can pass at ξ = 4.5, depending on how energy leaves the fields. Large starting patches can still run away.
 
 **One field** means the same scalar drives both periods of fast expansion. The Higgs is a spectator during the burst. The amounts of ordinary matter and dark matter are inputs later on.
 
@@ -24,6 +24,7 @@ We set the tail rate $\lambda=\sqrt{2/(3\alpha)}$ from a distance fit. We adjust
 5. **The oldest light.** Propagate the [continuum modes](primordial.md) through recombination and fit [Planck temperature, polarization and lensing](sky.md), alone and with the distances. The combined fit becomes competitive after adjustment. Rebuilding both fitted histories leaves the same heating problem.
 6. **Turning the coupling down.** With the weak gauge fields in, [ξ = 4 and 4.5 survive](weak.md) at 171.3 GeV and hold enough energy. Both were repeated until the distances, the trajectory and the heating agreed, then scored on the Planck maps without retuning.
 7. **Particles and screening.** In the [combined calculation](fermions.md), the plasma responds too late to protect the [large patches](rare.md). A separate [3D calculation](dirac.md) resolves particle production, with a strong dependence on grid spacing.
+8. **Scattering and heat.** We saved the [initial distributions](handoff_gas.md), calculated a [weak scattering rate](hard_rate.md) and a [Higgs conversion rate](evaporation.md), then [evolved six groups of particles](scatter.md). A thermal shape can appear before enough energy gets into the gas. The outcome changes with the time we switch models and with the scattering cuts. See [how to repeat it](scatter.md#reproduce).
 
 The table below compares two earlier runs on the original distance background.
 

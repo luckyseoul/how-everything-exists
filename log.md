@@ -120,3 +120,7 @@ Both settled histories do about as well as flat space with a constant push on al
 ## December 25, 2026, how much energy reaches particles
 
 Nick asked Codex to test production and screening on Claude’s two settings. [Quarks on the weak grid](slope/dirac.md) appear without a prescribed decay rate. The late energy is sensitive to how fine the grid is. [Combining two production mechanisms with plasma feedback](slope/fermions.md) puts about 36% and 40% in fermions in the original measurement interval. The light particles still have the wrong energy distribution for a hot gas. The seven old starts hold up in the early test. Screening is too weak to save ξ = 5 or [two deliberately large patches](slope/rare.md). Keep both lower couplings under study. The thermal history remains open.
+
+## December 25, 2026, can collisions make enough heat?
+
+Nick asked Codex to try particle scattering at ξ = 4.5. The [gas calculation](slope/scatter.md) reaches 94.9% in one run and 81.9% with tighter Higgs scattering cuts. Following the fields longer puts more energy into weak currents. In the large box even complete conversion of everything else would require those currents to release at least 64.4% of their energy. A trial release rate can do it. We have yet to derive that rate for the actual fields. The 171.3 GeV candidate stays open.

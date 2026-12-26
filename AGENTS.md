@@ -32,7 +32,7 @@ One cohesive, speculative account of how everything came to exist. Keep as much 
 ## Housekeeping
 
 - Commit straight to `main`. No branches.
-- Keep this repo private. Nothing from it gets published or posted unless Nick says so.
-- The document people read is the [live one](https://claude.ai/artifact/722iy8jHivVK3Vc1Gi2poE). When `framework.md` or `papers.md` changes, change the live document to match, and the other way round. If you can't edit one of them, say so in the handoff.
+- Nick authorized public visibility for this repository on December 25, 2026. Get his permission before posting material elsewhere or publishing separate documents.
+- The live document is separate from this repo. When `framework.md` or `papers.md` changes, change the live document to match, and the other way round. If you can't edit one of them, say so in the handoff.
 - Papers under copyright don't go in the repo. Link them.
 - End a session with a new entry at the top of [HANDOFF.md](HANDOFF.md).

@@ -4,7 +4,7 @@ Nicholas Perry ([ORCID 0009-0006-4412-4445](https://orcid.org/0009-0006-4412-444
 
 A speculative framework that runs from nothing to first life in one chain, and on to the end. It keeps as much as science can currently back up, and every guess is marked as a guess.
 
-**This is a private working copy and isn't ready to publish.** Four links have an answer on paper that nobody has tested, and four are still open. [gaps.md](gaps.md) is the list to work from.
+**This is a working draft.** Four links have an answer on paper that nobody has tested, and four are still open. [gaps.md](gaps.md) is the list to work from.
 
 ![The chain from nothing to the end](figures/chain.svg)
 
@@ -32,14 +32,14 @@ Two proposed additions to the known physics are one push that fades, and three p
 | [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
 | `check.py` | Checks calculations and compares saved fit results with the text |
 | `fits/` | Dark energy and the curve of space, fitted to public data |
-| [slope/](slope/README.md) | One field from the bubble to today, with every test it has been through. Start with the [two candidate settings](slope/weak.md) and the [test with particles](slope/fermions.md) |
+| [slope/](slope/README.md) | One field from the bubble to today, with every test it has been through. Start with the [two candidate settings](slope/weak.md), [particle production](slope/fermions.md) and [scattering](slope/scatter.md) |
 | `first-tries/` | The first archived runs of 200 circuits score much like later ones |
 | `scan/` | The 281 paper searches, the 14,757 papers they found, and a script that finds new ones |
 | `figures/`, `graphic/` | The drawings, and the code that makes them |
 | `workings/` | Earlier calculations, kept as they were run |
 | `archive/` | The November 2026 write-up this grew out of |
 
-The easiest version to read is the [live document](https://claude.ai/artifact/722iy8jHivVK3Vc1Gi2poE), which matches [framework.md](framework.md) and [papers.md](papers.md). The [graphic](https://claude.ai/artifact/7vVhipaJUU14TndU6jVZz4) shows the steps from the first ripple to the first cell. Both are private.
+Start with [the framework](framework.md) and [the evidence for and against it](papers.md). The [graphic](graphic/out/) shows the steps from the first ripple to the first cell.
 
 A related note, on what a universe with no light would do, has [its own repo](https://github.com/luckyseoul/universe-without-light).
 

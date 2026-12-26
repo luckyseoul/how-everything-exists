@@ -33,7 +33,7 @@ The two blue boxes are the new parts. Everything with a solid border has been me
 
 ## The picture: simple parts to first life
 
-Every step uses what the earlier steps made, and the count of pieces climbs from 1 to about 80 billion. A [larger version with notes on each step](https://claude.ai/artifact/7vVhipaJUU14TndU6jVZz4) is easier to read on a phone.
+Every step uses what the earlier steps made, and the count of pieces climbs from 1 to about 80 billion. See the [larger version with notes on each step](graphic/out/).
 
 ![Thirteen panels: nothing and everything, the first ripple, quarks and electrons, protons and neutrons, helium nuclei, first atoms, first stars, carbon to iron, gold and uranium, Sun and Earth, one letter of RNA, a chain that copies itself, and the first cell](figures/from-a-ripple-to-a-cell.png)
 
@@ -228,7 +228,9 @@ That makes the top quark a real test. Measured directly, it weighs [172.5 ± 0.3
 
 [The next test](slope/fermions.md) made quarks and other particles. They pushed back too little to stop the runaway at 5. At 4 and 4.5 all seven starts held up in the early test, but [making one patch unusually strong](slope/rare.md) broke both. We don’t know how often that would happen.
 
-At the end of our main runs, [about 36% and 40%](slope/fermions.md) of the energy was in quarks and leptons, two kinds of particles called fermions. Their energies still didn’t follow the pattern we expect in a hot gas. They have time to collide and share energy before light takes over. We haven’t shown that they do.
+At the end of our main runs, [about 36% and 40%](slope/fermions.md) of the energy was in quarks and leptons, two kinds of particles called fermions. Their energies still didn’t follow the pattern we expect in a hot gas.
+
+**Speculative.** At 4.5 we need about 93% of the energy to reach a hot gas if the rest stays as unseen radiation. We let [the particles collide](slope/scatter.md) and take energy from the fields. In one test the gas reached 94.9%. When we counted only higher energy collisions with the Higgs field, it reached 81.9%. When we followed the fields longer before starting collisions, the gas needed at least 64% of the energy stored in weak currents in the large box. We still need to follow the fields and collisions together.
 
 **Supported.** Colliders knock particles out of empty space too, and some may keep a birthmark. [Collisions at Brookhaven](https://arxiv.org/abs/2506.05499) made pairs of a heavy relative of the proton and its anti-version. When the two came out close together their spins matched, the way a pair in empty space should. Farther apart the match was gone, most likely because other quarks had struck them first. [The LHC looked too](https://arxiv.org/abs/2612.33371), at far higher energy, and didn’t find the match. [One model](https://arxiv.org/abs/2606.17240) fits both, if harder collisions pull out two pairs at a time.
 

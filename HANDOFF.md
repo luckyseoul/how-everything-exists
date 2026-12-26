@@ -2,6 +2,15 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026, scattering at ξ = 4.5
+
+**Still open.** Nick asked Codex to test the 93% requirement for the 171.3 GeV candidate. [The six-group gas](slope/scatter.md) passes in some runs. Keep the sky results conditional. We did not change the fit or the mass limit.
+
+- **What worked.** With seed 73 and the early switch at 2.8, 94.9% enters a common gas in the 48³ case. A [weak reaction](slope/hard_rate.md) separately equilibrates the momenta of four light states. A [Higgs reaction](slope/evaporation.md) can supply energy. The remaining gas rates and the field frequencies are estimates.
+- **What failed.** Keeping only harder Higgs scattering leaves 81.9%. All three later starts miss with the weak current energy held back. Its share in the large box grows from 5.1% to 19.7%. At least 64.4% of that later store must come back. The lepton drift rate gives a scale to compare against. The link to current damping remains unknown.
+- **Next.** Put collisions into the field evolution and track charge, current and energy locally. Test the dependence on switch time, box size and the Higgs frequency spectrum. [Reproduction instructions](slope/scatter.md#reproduce) cover all 44 gas runs.
+- **Documents.** Nick authorized making the repository public. Readers can use the files here. The separate live document, graphic and Word file were left unchanged.
+
 ## December 25, 2026, fermion production and plasma screening
 
 **Status.** At Nick’s request Codex started from Claude’s `c1fb03f` and tested the two 171.3 GeV [candidate histories](slope/weak.md). Both remain candidates. Neither has established thermalization or a physical survival probability. Keep the distance and Planck results conditional on the original energy conversion assumption. There is no new sky fit or mass limit.
@@ -235,5 +244,5 @@ It also caught the framework contradicting itself. The Outside section said that
 
 **Where the live versions are**
 
-- [Document](https://claude.ai/artifact/722iy8jHivVK3Vc1Gi2poE), tabs Framework and Papers. `framework.md` and `papers.md` match it as of today.
-- [Graphic](https://claude.ai/artifact/7vVhipaJUU14TndU6jVZz4). `graphic/build.py` rebuilds its two boards exactly.
+- Private document, tabs Framework and Papers. `framework.md` and `papers.md` match it as of today.
+- Private graphic. `graphic/build.py` rebuilds its two boards exactly.
