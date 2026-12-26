@@ -420,7 +420,7 @@ check('scalar evolution, unselected seeds and selected stress tests', f"0 of 96 
       and ss['ranked_stops']==ss['repeated_stops']==ss['lowpass_stops']==bad_seeds and
       all(st['late']['ranked '+str(i)]['stopped']==(i in bad_seeds) for i in ss['ranked_seeds']) and
       all(st['probes'][k+str(i)]['stopped'] for k in ('repeat ','lowpass ') for i in bad_seeds),
-      'the four starting patterns that broke a stronger setting')
+      'including the four that broke a stronger setting')
 xs = [st['probes'][k]['stop_x'] for k in ['repeat fine 48','repeat 1083','repeat fine 80']]
 check('stop on three meshes, seed 1083', [round(x,4) for x in xs],
       max(xs)-min(xs)<.004 and 1.7<min(xs)<1.71 and
@@ -542,7 +542,7 @@ def cell(mt, x): return next(r for r in wk['grid'] if r['mt'] == mt and r['xi'] 
 
 okay = {mt: [x for x in (3., 3.5, 4., 4.5, 5.) if 'stop' not in cell(mt, x) and cell(mt, x)['energy'] > need] for mt in sorted({r['mt'] for r in wk['grid']})}
 check('couplings that hold enough energy, by top mass', okay, okay[171.3] == [4., 4.5] and not okay[171.35] and not okay[171.4] and all('stop' in cell(171.4, x) for x in (3., 3.5, 4., 4.5, 5.))
-      and 'stop' in cell(171.3, 5.) and all('stop' in r for r in wk['checks'] if r['mt'] == 171.4 or r['xi'] == 5.), 'With a top quark of 171.3 GeV, one window works', 'At 171.35 GeV the window is gone')
+      and 'stop' in cell(171.3, 5.) and all('stop' in r for r in wk['checks'] if r['mt'] == 171.4 or r['xi'] == 5.), 'With a top quark of 171.3 GeV, two settings passed the first test', 'At 171.35 GeV none of the settings we tried passed')
 same = [r for r in wk['checks'] if r['mt'] == 171.3 and r['xi'] < 5]
 
 check('other starts, finer steps, finer grids and decays at 4 and 4.5', f"{len(same)} runs, {min(r['energy'] for r in same if r['xi'] == 4.):.0f} to {max(r['energy'] for r in same if r['xi'] == 4.):.0f} and "
@@ -558,12 +558,122 @@ check('the same in the list of gaps', [f"{done[k]['lam']:.2f}, {done[k]['waves']
       '0.0027 and 0.0024', '0.86 and 0.88', '0.0029 and 0.0027', '0.080 and 0.184', '7.4 and 4.0 × 10⁷ GeV', page=GAPS)
 turn = [(1+v['dark']/v['heat'])/(1+.3/factor) for v in (done['4.5'], done['4.0'])]
 check('least share of the energy that has to become heat', ', '.join(f'{t:.4f}' for t in turn), [int(100*t) for t in turn] == [93, 96],
-      'More than 93% of the energy has to make it at ξ = 4.5, and more than 96% at ξ = 4', page=GAPS)
+      'more than 93% of the energy has to make it at ξ = 4.5, and more than 96% at ξ = 4', page=GAPS)
 gap = [[wsky[k]['tighter'][t]-fine['flat_'+t]['profiled'][t] for t in ('joint', 'cmb')] for k in ('4.5', '4.0')]
 check('full Planck maps against the best flat universe, with distances and alone', ', '.join(f'{a:+.2f} {b:+.2f}' for a, b in gap),
       [[round(v, 1) for v in g] for g in gap] == [[-2.9, 7.3], [1.6, 12.3]], 'comes out 3 points ahead', 'it’s 7 points behind')
 past = [(172.52-e)/math.hypot(.33, .42) for e in (171.3, 171.35)]
 check('the direct top mass over our limit', f'{past[1]:.2f} to {past[0]:.2f} sigma', all(round(v) == 2 for v in past), 'about 2 sigma past it')
+
+def check_particles():
+    head('Fermion production and plasma screening at 171.3 GeV')
+    methods = saved_field('fermion_checks')
+    spin = methods['dirac']
+    wave = methods['wave']
+    k2 = (2*math.sin(math.pi/16))**2
+    check('free jump, local weak rotations, dense exponential, static screening',
+          f"wave mean {wave['mean'][-1]:.6f}, exact {wave['static']:.6f}",
+          spin['errors']['quench']<1e-6 and all(v<1e-11 for k,v in spin['errors'].items() if k!='quench')
+          and near(wave['static'],k2/(k2+.6**2),1e-12) and abs(wave['mean'][-1]-wave['static'])<1e-5
+          and wave['gauss']<1e-10 and max(methods['top'].values())<1e-10
+          and all(3.9<a/b<4.1 for series in (spin['split'],wave['max_error']) for a,b in zip(series,series[1:])))
+    probes = saved_field('fermions')
+
+    def observed(xi, n=16, **changes):
+        args = dict(dict(xi=xi,n=n,y=.5,degree=255,noise=0,dt=.02,frozen=False), **changes)
+        (row,) = [r for r in probes if all(r[k]==v for k,v in args.items())]
+        return sum(row['trace'][-1]['energy'])/2
+
+    def constrained(r):
+        return r['gauss']<1e-9 and r.get('energy_error',r.get('error',1.))<.01
+
+    settings = [4.,4.5]
+    check('3D probe on both original histories', [round(observed(x,48),3) for x in settings],
+          len(probes)==20 and all(constrained(r) and all(p['norm_error']<1.e-10 and min(p['energy'])>0
+                and min(p['number'])>0 for p in r['trace']) for r in probes)
+          and all(near(r['E'],wk['settled'][str(r['xi'])]['field']['energy'],1.e-8)
+                  for r in probes if r['xi'] in settings and r['n']==48)
+          and max(max(p['energy']) for r in probes if r['frozen'] for p in r['trace'])<1.2e-7
+          and [round(observed(x,48),3) for x in settings]==[4.457,4.748])
+    ratios = [observed(x,32)/observed(x) for x in settings]
+    check('late probe energy when doubling resolution at fixed volume', [round(x,2) for x in ratios],
+          min(ratios)>4 and all(near(observed(x,**p),observed(x),.01)
+              for x in settings for p in [dict(dt=.01),dict(noise=1),dict(degree=511)])
+          and all(1.4<observed(x,y=0.)<1.5 for x in settings))
+    rare = saved_field('rare')
+    top = saved_field('yukawa')['runs']
+    light = saved_field('kinetic')['runs']
+    check('top modes alone, energy shares', [round(top[str(x)+' full']['R_over_E'],4) for x in settings],
+          len(top)==18 and all(constrained(r) and r['spin_error']<1e-9 and r['peak_occupation']<=1+1.e-10
+              and ('E' not in r or near(1+r['R_over_E'],1+r['R']/r['E'],1.e-9)) for r in top.values())
+          and all(top[str(x)+' full']['final']['peak_occupation']>.9 and top[str(x)+' free']['peak_R']<1e-12
+              and 'stop' in top[str(x)+' tail'] for x in settings)
+          and [round(top[str(x)+' full']['R_over_E'],4) for x in settings]==[.064,.0919])
+    check('light decay pairs alone, energy shares', [round(light[k]['fraction'],3) for k in ('4','4.5')],
+          all(constrained(r) and r['peak_f']<=1+1e-10 and r['deposit_error']<1e-11
+              and ('fraction' not in r or near(r['fraction'],r['fermions']/r['total'],1.e-9))
+              for r in light.values()) and all(.25<light[k]['fraction']<.37 and 'stop' in light[k+' stress']
+              for k in ('4','4.5')))
+    for x, target in [(4.,14.),(4.5,8.)]:
+        r = rare[str(x)]
+        a = r['conditioned']
+        check('imposed fluctuation, ξ = '+str(x), [round(a[k]['stop'],4) for k in ('reference','half','finer')],
+              near(r['H_end_GeV'],done[str(x)]['H_end_GeV'],1.e-11)
+              and all(constrained(t) and t['target']==target and t['zero_crossing']<t['stop']<2.1
+                  for t in a.values()) and a['finer']['n']==64 and a['half']['dt']==.005
+              and max(abs(a[k]['stop']-a['reference']['stop']) for k in ('half','finer'))<.003
+              and all(constrained(t) and 'stop' in t for t in r['gas'].values())
+              and 'stop' not in r['smaller']['48'] and (x!=4 or 'stop' in r['smaller']['64']))
+    combined, longer, starts = [saved_field(k) for k in ('plasma','later_pairs','starts')]
+    full = sorted((r for r in combined if r['n']==48 and r['response']==1 and r['end']==2.8),
+                  key=lambda r:r['xi'])
+    check('both sources and the weak current, shares at 4 and 4.5', [f"{100*r['fraction']:.2f}%" for r in full],
+          [r['xi'] for r in full]==settings and [round(100*r['fraction']) for r in full]==[36,40]
+          and all(r['seed']==73 and r['peak_over_zero']<.6 and r['peak_collective']>0
+                  and r['current_variation']/r['total']<.006 and r['equal_energy_FD_distance']>.59
+                  and r['highest']['debye2']<.01*r['highest']['W_mass2'] for r in full),
+          'about 36% and 40%')
+    check('balance of work, charge and particle energy', f"{len(combined+longer+starts)} runs",
+          len(combined)==16 and all(constrained(r) and r['spin_error']<1.e-9 and r['deposit_error']<1.e-11
+          and r['current_variation']+1.e-10>=abs(r['current_work'])
+          and 0<=r['peak_top']<=1+1.e-10 and 0<=r['peak_light']<=1+1.e-10
+          and (r['response']!=0 or r['peak_collective']==r['current_work']==0.)
+          for r in combined+longer+starts)
+          and all(near(r['fraction'],(r['light']+r['top'])/r['total'],1.e-9)
+                  and near(r['extra_if_all'],factor*done[str(r['xi'])]['dark']/r['total'],1.e-9)
+                  and near(r['needed'],(factor+r['extra_if_all'])/(factor+.30),1.e-9)
+                  and ('energy_by_p' not in r or near(sum(r['energy_by_p']),r['final']['light'],1.e-9))
+                  for r in combined+longer if 'fraction' in r))
+    small = [r for r in combined if r['n']==24]
+    check('separate source limits and time step test', [round(r['fraction'],4) for r in small],
+          len(small)==9 and near(small[-1]['fraction'],top['4.5 small']['R_over_E'],1.e-8)
+          and near(small[-2]['fraction'],light['small']['fraction'],1.e-8)
+          and small[3]['dt']==.01 and small[3]['energy_error']<.3*small[0]['energy_error']
+          and abs(small[3]['fraction']-small[0]['fraction'])<.001)
+    check('seven earlier starts with both sources, peak / first zero',
+          [round(max(r['peak_over_zero'] for r in full+starts if r['xi']==x),3) for x in settings],
+          len(starts)==12 and all({r['seed'] for r in full+starts if r['xi']==x}==
+          {73,11,19,1083,181,301,1598} for x in settings)
+          and all(r['n']==48 and r['L']==32 and r['response']==1 and r['end']>=2.1
+                  and r['peak_over_zero']<1 and 'stop' not in r for r in full+starts),
+          'all seven starts held up in the early test')
+    stops = sorted((r for r in combined if 'stop' in r),key=lambda r:r['xi'])
+    check('runaways despite the response, two imposed patches and ξ = 5',
+          [round(r['stop'],4) for r in stops],
+          [(r['xi'],r.get('target')) for r in stops]==[(4.,14.),(4.5,8.),(5.,None)] and
+          all(r['peak_over_zero']>=4 and r['crossing']['x']<r['stop']<1.8 and
+              r['crossing']['light_mass2']+r['crossing']['top_mass2']<.002*abs(r['crossing']['curvature'])
+              and r['crossing']['debye2']<.01*r['crossing']['W_mass2'] for r in stops))
+    check('extended gas spectra, distance from Fermi–Dirac',
+          [round(r['equal_energy_FD_distance'],3) for r in longer],
+          {(r['xi'],r['n']) for r in longer}=={(x,n) for x in settings for n in (16,24)}
+          and all(r['end']==3.4 and .58<r['equal_energy_FD_distance']<.66
+                  and [a['end'] for a in r['windows']]==[2.8,3.1,3.4]
+                  and all(near(a['fraction'],(a['light']+a['top'])/a['total'],1.e-9)
+                          and .35<a['fraction']<.44 for a in r['windows']) for r in longer))
+
+
+check_particles()
 
 head('One dial, two ends')
 lam = prof['lambda']

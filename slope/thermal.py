@@ -23,6 +23,20 @@ case = json.loads((HERE/'repeat.json').read_text())['5.0']
 lattice.OVERRIDE = row = case['run']
 
 
+def use_history(xi):
+    """Select saved expansion history without loading the distance-fit data."""
+    global row
+    if xi == 5:
+        row = case['run']
+    else:
+        rows = json.loads((HERE/'weak.json').read_text())['settled']
+        row = rows[str(float(xi))]['run']
+    lattice.OVERRIDE = row
+    lattice.background.cache_clear()
+    lattice.modes.cache_clear()
+    return row
+
+
 def initial(n,L,cut,seed,g,xi=5.):
     f,v,vac,err = lattice.sample(xi,n,L,cut,seed,4)
     f,v = [np.ascontiguousarray(z[:,2:-2,2:-2,2:-2].transpose(1,2,3,0)) for z in (f,v)]

@@ -140,6 +140,21 @@ Two settings that survive the weak force (slope/weak.json)
   ok   full Planck maps against the best flat universe, with distances and alone: -2.95 +7.29, +1.62 +12.33
   ok   the direct top mass over our limit: 2.19 to 2.28 sigma
 
+Fermion production and plasma screening at 171.3 GeV
+  ok   free jump, local weak rotations, dense exponential, static screening: wave mean 0.297210, exact 0.297206
+  ok   3D probe on both original histories: [4.457, 4.748]
+  ok   late probe energy when doubling resolution at fixed volume: [4.37, 4.62]
+  ok   top modes alone, energy shares: [0.064, 0.0919]
+  ok   light decay pairs alone, energy shares: [0.292, 0.331]
+  ok   imposed fluctuation, ξ = 4.0: [1.6026, 1.6021, 1.6017]
+  ok   imposed fluctuation, ξ = 4.5: [1.7106, 1.7104, 1.7084]
+  ok   both sources and the weak current, shares at 4 and 4.5: ['35.56%', '40.44%']
+  ok   balance of work, charge and particle energy: 32 runs
+  ok   separate source limits and time step test: [0.4054, 0.4054, 0.3953, 0.4062, 0.4079, 0.3914, 0.4527, 0.3292, 0.0886]
+  ok   seven earlier starts with both sources, peak / first zero: [0.51, 0.766]
+  ok   runaways despite the response, two imposed patches and ξ = 5: [1.6141, 1.7343, 1.6886]
+  ok   extended gas spectra, distance from Fermi–Dirac: [0.587, 0.641, 0.594, 0.645]
+
 One dial, two ends
   ok   gravitational waves from the fade rate: 0.0031 to 0.0094, best 0.0046
   ok   the same from the slope itself: 0.0031 to 0.0090

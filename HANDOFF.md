@@ -2,6 +2,16 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026, fermion production and plasma screening
+
+**Status.** At Nick’s request Codex started from Claude’s `c1fb03f` and tested the two 171.3 GeV [candidate histories](slope/weak.md). Both remain candidates. Neither has established thermalization or a physical survival probability. Keep the distance and Planck results conditional on the original energy conversion assumption. There is no new sky fit or mass limit.
+
+- **Production.** A [3D quantum doublet](slope/dirac.md) produces particles and holes in the changing fields on both 48³ histories. It takes no energy out of the fields. Halving the spacing in a smaller box changes the late excitation energy by factors of 4.37 and 4.62. Use this as evidence of production in the finite model only.
+- **Feedback.** [Combined runs](slope/fermions.md) evolve direct top production at the average Higgs amplitude, a decay model for light fermions, and two moments of the weak plasma response. The particles hold 35.6% of the energy at ξ = 4 and 40.4% at 4.5 over the original averaging interval. The light spectra are far from equilibrium even at the end of the longer small-box runs. The eventual heat requirement concerns all visible species.
+- **Stability.** All seven earlier starts survived through at least x = 2.1 at both settings. Only seed 73 was carried to 2.8 in each large box. With [one deliberately enlarged patch](slope/rare.md) per setting the Higgs still ran away, as it did for the original ξ = 5 control. At the first crossing the positive mass term from the produced particles was under 0.2% of the magnitude of the curvature term. This is a comparison of forces in the approximation. The two imposed amplitudes give no failure rate.
+- **Checks.** Start at [the reproduction instructions](slope/fermions.md#reproduce). The single-source limits match the independent runs. A sudden mass change, gauge covariance, matrix evolution and a longitudinal screening wave have direct checks. All 144 repository checks passed. The live document and Word file were left at the prior revision.
+- **Next.** Test the short-distance subtraction and the spatial fermion force. Include scattering and local feedback before claiming a heat yield. A separate statistical study must determine whether dangerous patches are likely. Keep these questions distinct.
+
 ## December 25, 2026, late evening: the heating survives at weaker couplings
 
 **What it is.** Nick had Claude check commits `aab61fb`, `e233062` and `ef3b879`. The numbers in them hold up. Two of the conclusions don't, and both are corrected in the text. This supersedes "the proposed heating history fails" in the entry below. That is true at ξ = 5 only.

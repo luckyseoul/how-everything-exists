@@ -136,6 +136,8 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 - [Jiang and co-authors, 2024](https://arxiv.org/abs/2407.18047): with some data the cap drops below 0.05, and it gets tighter if dark energy can only fade.
 - [Rodrigues and co-authors, 2025](https://arxiv.org/abs/2503.00126): for a push that starts out steady and then fades, the cap is 0.071.
+- [Saffin and Tranberg, 2011](https://arxiv.org/abs/1111.7136) simulated quantum fermions alongside classical weak and Higgs fields. In [our simpler 3D calculation](slope/dirac.md) the late particle energy still changes strongly with grid spacing.
+- [Bödeker, Moore and Rummukainen, 1999](https://arxiv.org/abs/hep-ph/9907545) used extra fields to follow a plasma’s response. Our [two-moment approximation](slope/fermions.md) fails to stop the runaway in [two large patches](slope/rare.md). The ordinary starts survive, but making particles has yet to establish a hot gas.
 - [Enqvist and co-authors, 2015](https://arxiv.org/abs/1506.06895): how to put the Higgs field and the weak force on a grid together. We use their setup. With the weak force in, our Higgs field tips over at a setting that had looked safe.
 - [Figueroa, Rajantie and Torrentí, 2017](https://arxiv.org/abs/1709.00398): the same tipping over, after a different kind of burst. There the weak force made little difference. On our slope it lowers the strongest setting that works from 5 to 4.5.
 - [Buttazzo and co-authors, 2013](https://arxiv.org/abs/1307.3536): the Higgs field is only fully stable if the top quark weighs less than 171.5 ± 0.4 GeV. That error is about how well our own limit is known.

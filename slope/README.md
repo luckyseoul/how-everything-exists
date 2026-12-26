@@ -1,6 +1,6 @@
 # One slope, from the bubble to today
 
-**Speculative.** We have examples that run from a bubble, through inflation, to a fading push today. The best two are in [weak.md](weak.md). They include the weak force, and they hold up against the full Planck maps. Two things are open. We have yet to show the Higgs energy turning into the hot particles we need, and it all depends on a top quark of about 171.3 GeV or less.
+**Speculative.** We followed one field from a bubble through inflation to a fading push today. [Two settings](weak.md) meet the energy target for ordinary starts at a top input of 171.3 GeV. Their sky fits assume the energy becomes heat. [The particle tests](fermions.md) find fermions but leave that assumption open. Large starting patches can still run away.
 
 **One field** means the same scalar drives both periods of fast expansion. The Higgs is a spectator during the burst. The amounts of ordinary matter and dark matter are inputs later on.
 
@@ -23,6 +23,7 @@ We set the tail rate $\lambda=\sqrt{2/(3\alpha)}$ from a distance fit. We adjust
 4. **Stability and heating.** At 171.3 GeV and ξ = 5, [selected initial fluctuations](stability.md) upset the scalar result. With [weak gauge fields](thermal.md) even the original seed hits the stop well before the heat measurement. Even [strong screening in a uniform gas](screening.md) leaves the stop in place. This example fails to establish a hot bath.
 5. **The oldest light.** Propagate the [continuum modes](primordial.md) through recombination and fit [Planck temperature, polarization and lensing](sky.md), alone and with the distances. The combined fit becomes competitive after adjustment. Rebuilding both fitted histories leaves the same heating problem.
 6. **Turning the coupling down.** With the weak gauge fields in, [ξ = 4 and 4.5 survive](weak.md) at 171.3 GeV and hold enough energy. Both were repeated until the distances, the trajectory and the heating agreed, then scored on the Planck maps without retuning.
+7. **Particles and screening.** In the [combined calculation](fermions.md), the plasma responds too late to protect the [large patches](rare.md). A separate [3D calculation](dirac.md) resolves particle production, with a strong dependence on grid spacing.
 
 The table below compares two earlier runs on the original distance background.
 
@@ -103,6 +104,15 @@ python3 slope/stability.py
 python3 slope/thermal.py
 python3 slope/screening.py
 python3 slope/weak.py
+# The following tests use the saved weak.json and repeat.json.
+python3 slope/rare.py
+python3 slope/kinetic.py
+python3 slope/yukawa.py
+python3 slope/plasma.py
+python3 slope/starts.py
+python3 slope/later_pairs.py
+python3 slope/fermions.py    # also needs g++ with C++17
+python3 slope/fermion_checks.py
 ~~~
 
 Follow [the Planck instructions](sky.md#reproduce) for the separate sky fit, then run `python3 slope/weak_sky.py`. Run `python3 check.py` to check the saved runs, consistency between files and claims in the text. It does not rerun the solvers.

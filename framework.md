@@ -142,9 +142,9 @@ We followed [one field](slope/README.md) from a bubble to today. We used [their 
 - **The bump can be tiny.** A bump 1% high does it, as long as it’s narrow.
 - **The heating is the hard part.** When the push lets go, it also shakes loose ripples of its own. They carry about 53 times the energy of each kind of gravitational wave, and they never turn into light. So the jolt has to make a lot of heat to drown them out.
 
-Whatever is left of those ripples counts as extra radiation, and that shifts every distance in the fit. So we [ran the whole loop](slope/weak.md) until it agreed with itself: the distances, the slope, the jolt and the leftover ripples. Space still curves open, by 0.0024 to 0.0027.
+Whatever is left of those ripples counts as extra radiation, and that shifts every distance in the fit. Assuming all the energy in the Higgs and weak fields eventually becomes heat, we [repeated the calculation](slope/weak.md) until the distances, the slope and the leftover ripples agreed. Space still curves open, by 0.0024 to 0.0027.
 
-Then we scored it, without retuning, on the full Planck maps of the oldest light plus the galaxy distances and the Union3 supernovae. The better version comes out 3 points ahead of the best flat space with a constant push, which is too close to mean anything. On the Planck maps alone it’s 7 points behind. So the data leave room for it, and that’s all they do.
+Then we scored it, without retuning, using the [Planck measurements](slope/sky.md) of the oldest light plus the galaxy distances and the Union3 supernovae. The better version comes out 3 points ahead of the best flat space with a constant push, which is too close to mean anything. On Planck alone it’s 7 points behind. So the data leave room for it, and that’s all they do.
 
 **Speculative.** The receipt isn’t the jitter of empty space. That jitter is the floor, the lowest any field can go. Counted in full, it would push 10¹²⁰ to 10¹²⁴ times harder than what we see, depending on where the count stops. But if forces come from things being set apart, the floor can’t push, because there’s nothing for it to be apart from. The receipt can. It’s energy still standing above the floor, and it fades as it comes down.
 
@@ -222,11 +222,13 @@ Two holes are left. The quantum rules give only the odds, and [records alone may
 
 On our slope that’s a balancing act. The Higgs field has to feel the bending strongly enough to make the heat. But [shaken too hard, it tips over for good](https://arxiv.org/abs/2402.06000), and the heavier the top quark, the sooner it tips.
 
-We ran it [on a 3D grid](slope/weak.md) with the weak force left in. With a top quark of 171.3 GeV, one window works. The field makes enough energy and stays in place, even from the four starting patterns that broke a stronger setting. Turn the setting up by another tenth, from 4.5 to 5, and it tips over. At 171.35 GeV the window is gone.
+We ran it [on a 3D grid](slope/weak.md) with the weak force left in. With a top quark of 171.3 GeV, two settings passed the first test. At 4 and 4.5 the field stored enough energy and stayed in place for seven starting patterns, including the four that broke a stronger setting. At 5 even the original pattern ran away. At 171.35 GeV none of the settings we tried passed.
 
 That makes the top quark a real test. Measured directly, it weighs [172.5 ± 0.3](https://arxiv.org/abs/2402.08713) GeV, and by a less direct method [170.5 ± 0.8](https://arxiv.org/abs/1904.05237). Our limit is only [good to about 0.4](https://arxiv.org/abs/1307.3536), which puts the direct number about 2 sigma past it.
 
-One step is still missing. The grid shows the Higgs field holding enough energy. It doesn’t show that energy turning into hot particles.
+[The next test](slope/fermions.md) made quarks and other particles. They pushed back too little to stop the runaway at 5. At 4 and 4.5 all seven starts held up in the early test, but [making one patch unusually strong](slope/rare.md) broke both. We don’t know how often that would happen.
+
+At the end of our main runs, [about 36% and 40%](slope/fermions.md) of the energy was in quarks and leptons, two kinds of particles called fermions. Their energies still didn’t follow the pattern we expect in a hot gas. They have time to collide and share energy before light takes over. We haven’t shown that they do.
 
 **Supported.** Colliders knock particles out of empty space too, and some may keep a birthmark. [Collisions at Brookhaven](https://arxiv.org/abs/2506.05499) made pairs of a heavy relative of the proton and its anti-version. When the two came out close together their spins matched, the way a pair in empty space should. Farther apart the match was gone, most likely because other quarks had struck them first. [The LHC looked too](https://arxiv.org/abs/2612.33371), at far higher energy, and didn’t find the match. [One model](https://arxiv.org/abs/2606.17240) fits both, if harder collisions pull out two pairs at a time.
 
@@ -378,7 +380,7 @@ A mark would settle something else, too. Universes that each came straight out o
 Four links have a worked-out answer that is waiting for a test:
 
 1. **Why it comes apart.** A stuck state leaks, which is ordinary physics. Where the stuck state came from isn’t. That nothing had to push it rests on theory alone, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
-2. **How stuck energy became particles.** One slope runs the whole way, from the bubble to today, if the top quark is light enough. It needs an odd shape: a bump, a long flat stretch, a cliff and a gentle tail. Nobody knows why it would have one. We also still have to show the energy in the Higgs field turning into heat.
+2. **How stuck energy became particles.** One slope runs the whole way, from the bubble to today, if the top quark is light enough. It needs an odd shape: a bump, a long flat stretch, a cliff and a gentle tail. Nobody knows why it would have one. The field makes particles in our tests. We still have to show that they share the energy fast enough.
 3. **Why matter won.** Heavy neutrino partners can do it, but none has been seen.
 4. **What dark matter is.** The third partner is the tidiest guess and the weakest link. [X-ray and other searches have ruled out the simplest version](https://arxiv.org/abs/2210.05214), so it needs an extra helper. [A heavier particle that feels only gravity](https://arxiv.org/abs/1903.10973) or [small black holes](https://arxiv.org/abs/2601.06024) could also do the job.
 

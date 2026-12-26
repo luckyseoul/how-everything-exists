@@ -14,11 +14,11 @@ Updated December 25, 2026. This is the list to work from.
 
 The framework as a whole is a map, and most of the results on it belong to other people. One piece could stand as a paper of its own: **a single slope for the push, run from the bubble to today.**
 
-**One [calculation](slope/README.md) now gets through all six tests below, with strings attached.** It assumes a stuck sky to start from and a bump shaped to fit. The energy in the Higgs field still has to be shown turning into heat. And the top quark has to weigh about 171.3 GeV or less.
+**One [calculation](slope/README.md) meets all six targets below if the energy turns into heat.** It assumes a stuck sky to start from and a bump shaped to fit. The field makes particles. They have yet to show the energy distribution of a hot gas. And the top quark has to weigh about 171.3 GeV or less.
 
 Each half was already in print. [Kallosh and co-authors](https://arxiv.org/abs/2608.19781) have one field that drives the burst and then fades into dark energy, and [Jing and co-authors](https://arxiv.org/abs/2605.00735) followed that kind of slope from the burst to today. [Chudaykin and co-authors](https://arxiv.org/abs/2607.28445) say what an open bubble needs, a sharp peak in the slope, and suggest adding one to a slope like this. The December 2026 scan found no paper that puts it all in one model. Renata Kallosh and Andrei Linde are on both papers, and the second lists related work in progress, so check for something new from them first.
 
-The last column is the pair of histories we ran until everything agreed, with the weak force in and the Union3 supernovae ([slope/weak.md](slope/weak.md)). The first number is for ξ = 4.5 and the second for ξ = 4, where ξ is how strongly the Higgs field feels the bending of space.
+The last column assumes full conversion to heat. It gives the two histories we ran until the energy and distances agreed, with the weak force in and the Union3 supernovae ([slope/weak.md](slope/weak.md)). The first number is for ξ = 4.5 and the second for ξ = 4, where ξ is how strongly the Higgs field feels the bending of space.
 
 | What | Target | Where the target comes from | What our slope gives |
 | --- | --- | --- | --- |
@@ -31,9 +31,9 @@ The last column is the pair of histories we ran until everything agreed, with th
 
 **The heat.** The push’s own ripples carry about 53 times the energy of each kind of gravitational wave, and [Eröncel and co-authors](https://arxiv.org/abs/2501.17226) explain why such ripples can cut the free fall short. Drowning them out takes [27% more heat](slope/README.md#why-the-heating-requirement-changed) than our first estimate said. That was our mistake, and Codex caught it.
 
-**The weak force matters.** Without it the Higgs field looked safe at ξ = 5 with a top quark of 171.3 GeV. [Four starting patterns](slope/stability.md) broke that, and [adding the weak force](slope/thermal.md) broke it from every start we tried. At ξ = 4 and 4.5 the field [stays put with the weak force in](slope/weak.md), from those four starts and three others, and still holds enough energy. At a top mass of 171.35 GeV nothing works. The [earlier scans](slope/lattice.md) leave the weak force out.
+**The weak force matters.** Without it the Higgs field looked safe at ξ = 5 with a top quark of 171.3 GeV. [Four starting patterns](slope/stability.md) broke that, and [adding the weak force](slope/thermal.md) broke it from the three starts tried on the original large grid. At ξ = 4 and 4.5 the field [stays put with the weak force in](slope/weak.md), from those four starts and three others, and still holds enough energy. At a top mass of 171.35 GeV none of the settings tested passed both checks. The [earlier scans](slope/lattice.md) leave the weak force out.
 
-**The full sky.** We scored both histories on the [full Planck maps](slope/sky.md) without retuning them. With the galaxy distances and Union3 added, they come out 2.9 points better and 1.6 points worse than the best flat universe with a constant push. On Planck alone they're 7.3 and 12.3 points worse. That's a pass and nothing more. An [earlier version](slope/sound.md#correction-the-skys-numbers-have-to-move-too) missed Planck by 21 points, because its distance fit held the sky's matter still while adding radiation.
+**The full sky.** We scored the two original histories using the [Planck likelihoods](slope/sky.md) without retuning them. With the galaxy distances and Union3 added, they come out 2.9 points better and 1.6 points worse than the best flat universe with a constant push. On Planck alone they're 7.3 and 12.3 points worse. That's a pass and nothing more. An [earlier version](slope/sound.md#correction-the-skys-numbers-have-to-move-too) missed Planck by 21 points, because its distance fit held the sky's matter still while adding radiation.
 
 **The largest ripples.** On the longest [sampled wavelength in open space](slope/open_modes.md), power is 1.6% below a simple extrapolation for the narrow bump and 47% below for a much taller and wider one.
 
@@ -41,7 +41,7 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 
 ## Order of work
 
-1. **Turn the Higgs energy into heat.** Start from the [two settings that survive](slope/weak.md). Put the quarks and other light particles on the grid, follow them as they're made, and see how fast the energy spreads out. Then redo the top quark limit with the full running of the forces, because ours is only good to about 0.4 GeV.
+1. **Follow the particles into a hot gas.** The [new tests](slope/fermions.md) show production and a response to the fields. Resolve the short waves, let the particles scatter and feed their local charge and force back into the same grid. Follow the energy long enough to measure how much is shared. Check how often a large patch runs away. Then redo the top quark limit with the full running of the forces, because ours is only good to about 0.4 GeV.
 2. **A third partner with no helper.** Work out what it would have to weigh for the jolt alone to make all the dark matter. There are two leads under link 4, and if either works, the chain needs one guess less.
 3. **Try the one-dimension version.** A hidden dimension about a micron wide might take the place of both unseen parts ([a 2026 review](https://arxiv.org/abs/2610.04909)). Fit [its fading push](https://arxiv.org/abs/2507.03090) to our data with the curve left free, and see if it does as well as ours. It would need a new start, because its energy ceiling is about a million times below our burst. The full case for and against is in [log.md](log.md).
 4. **Better fits.** The full Planck maps have scored a few finished histories, and nothing has been fitted to them with the slope and the curve left free. Do that, and repeat it with the other supernova sets. The five old distance fits still use three numbers from the oldest light.
@@ -62,9 +62,10 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 
 - [Higgs heating](https://arxiv.org/abs/2210.05214) is a candidate. On [our slope](slope/README.md), the simple treatment at ξ = 2 leaves far too much extra radiation.
 - **A hint from colliders:** energy can knock matching pairs out of empty space. [Brookhaven saw it](https://arxiv.org/abs/2506.05499), and [the LHC didn't](https://arxiv.org/abs/2612.33371).
-- On a grid with the weak force in, [ξ between 4 and 4.5 works](slope/weak.md) with a top quark of 171.3 GeV. At 171.35 nothing does. An averaging shortcut without the weak force had put the least ξ between 4.8 and 7.8.
+- With the weak force in, [ξ = 4 and 4.5](slope/weak.md) passed the original tests at 171.3 GeV. At 171.35 none passed. An averaging shortcut without the weak force had put the least ξ between 4.8 and 7.8.
 - **What it has to get past:** the top quark. [The direct measurement](https://arxiv.org/abs/2402.08713) is 172.5 ± 0.3 GeV, and [a less direct one](https://arxiv.org/abs/1904.05237) is 170.5 ± 0.8. The limit itself is [good to about 0.4](https://arxiv.org/abs/1307.3536), so the direct number sits about 2 sigma past it. The two methods don't measure quite the same thing.
-- **Missing:** the step from a shaking Higgs field to hot particles. More than 93% of the energy has to make it at ξ = 4.5, and more than 96% at ξ = 4, if the rest stays as unseen radiation.
+- The [particle calculations](slope/fermions.md) find quarks, but the late energy depends on how fine the grid is. Screening leaves both [deliberately amplified patches](slope/rare.md) unstable in these tests.
+- **Missing.** We need the share that eventually joins the hot gas. On the original two histories, more than 93% of the energy has to make it at ξ = 4.5, and more than 96% at ξ = 4, if the rest stays as unseen radiation.
 - **Missing:** a reason for the odd slope.
 - [High-frequency gravitational waves](https://arxiv.org/abs/1905.06823) could test such a jolt. Other sources can also make them.
 - **Next:** job 1, keeping count of the leftover radiation.
@@ -141,7 +142,7 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 - Two proposed rules of quantum gravity forbid a stuck sky that lasts. They're under gap 1.
 - A push that only fades [makes the neutrinos' weight harder to fit](https://arxiv.org/abs/2407.18047). In `fits/neutrinos.py` the signed-mass diagnostic puts the lab minimum 2.7 sigma off in flat space and 1.6 with the curve, so if the curve goes away, this gets worse. Those fits use distances alone. With constant dark energy they give 1.9 and nothing, where [fuller data](https://arxiv.org/abs/2603.13208) give 2.6 and 1.2, so those results should be kept separate. The reference allows negative mass and the sound horizon table uses a fixed mass.
 - Volovik's liquids, which back our rule about the floor, don't let a stuck sky push. That's under gap 6.
-- The reference grid run needs efficient conversion to heat. Raising the top mass can drive the field out of the tested range. Extra radiation can also weaken the case for open space.
+- The [plasma test](slope/fermions.md) leaves a gas out of equilibrium. The two ordinary starts survive, but stronger patches can still run away. Raising the top mass can drive the field out of the tested range. Extra radiation can also weaken the case for open space.
 
 ## What to watch
 

@@ -116,3 +116,7 @@ Nick had Claude check Codex's three commits. The heat correction, the 3D runs, t
 - **The curve doesn't change sign.** That came from holding the oldest light's three numbers still while adding radiation. [Let them move](slope/sound.md#correction-the-skys-numbers-have-to-move-too) and space stays open at every amount tried. The full Planck maps back this up.
 
 Both settled histories do about as well as flat space with a constant push on all the data together, and worse on Planck alone. Turning the Higgs energy into hot particles is still undone.
+
+## December 25, 2026, how much energy reaches particles
+
+Nick asked Codex to test production and screening on Claude’s two settings. [Quarks on the weak grid](slope/dirac.md) appear without a prescribed decay rate. The late energy is sensitive to how fine the grid is. [Combining two production mechanisms with plasma feedback](slope/fermions.md) puts about 36% and 40% in fermions in the original measurement interval. The light particles still have the wrong energy distribution for a hot gas. The seven old starts hold up in the early test. Screening is too weak to save ξ = 5 or [two deliberately large patches](slope/rare.md). Keep both lower couplings under study. The thermal history remains open.

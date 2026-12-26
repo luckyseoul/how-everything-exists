@@ -1,6 +1,8 @@
 # Two settings that survive the weak force
 
-**Speculative.** [Adding the weak force](thermal.md) wrecked the ξ = 5 example. It doesn't wreck the idea. With a top input of 171.3 GeV, the Higgs field stays under control at ξ = 4 and ξ = 4.5 and holds enough energy to dilute the push's leftover ripples. We then repeated the distances, the trajectory and the heating until they agreed, and scored the result on the full Planck maps. At 171.35 GeV nothing works: every coupling tried either runs away or holds too little energy.
+**Later tests.** These are the original histories, with full conversion to heat assumed. [Adding fermions and plasma screening](fermions.md) keeps seed 73 below the instability scale at both settings. [Deliberately amplified patches](rare.md) can still run away. The particle energies have yet to settle into a thermal distribution.
+
+**Speculative.** [Adding the weak force](thermal.md) wrecked the ξ = 5 example. It doesn't wreck the idea. With a top input of 171.3 GeV, the Higgs field stays under control at ξ = 4 and ξ = 4.5 and holds enough energy to dilute the push's leftover ripples. We then repeated the distances, the trajectory and the heating until they agreed, and scored the result on the Planck likelihoods. At 171.35 GeV the scan finds no success. Every coupling tried either runs away or holds too little energy.
 
 This uses Codex's gauge solver, unchanged except that the coupling and the masses can now be set. ξ is how strongly the Higgs field feels the bending of space.
 
@@ -28,7 +30,7 @@ A lighter top leaves more room, and at 171.35 GeV there is none. Below about 171
 
 All at 171.3 GeV on 48³ cells and up to $x=2.1$, unless it says otherwise. The runs to $x=2.8$ are in the next section.
 
-- **Other starts.** Seeds 11 and 19 survive at both couplings. So do seeds 1083, 181, 301 and 1598, the four that [broke ξ = 5](stability.md) even without the weak force. The energies run from 116 to 121 at ξ = 4 and 282 to 296 at 4.5, counting every check here. Those four were picked for breaking ξ = 5. Nobody has searched for the worst starts at ξ = 4 or 4.5.
+- **Other starts.** Seeds 11 and 19 survive at both couplings. So do seeds 1083, 181, 301 and 1598, the four that [broke ξ = 5](stability.md) even without the weak force. The energies run from 116 to 121 at ξ = 4 and 282 to 296 at 4.5, counting every check here. Those four were picked for breaking ξ = 5. The [later stress tests](rare.md) change a different part of the initial field.
 - **Numbers.** Seed 73 gives 115.8 at ξ = 4 and 282.1 at 4.5. Half the time step gives 115.8 and 282.4, and a 64³ grid 117.6 and 287.8. Energy is accounted for to 0.13% in every run that finishes, and the charge constraint holds to better than one part in a billion.
 - **Decays.** With nine channels for the W bosons to decay through, the energies are 121.4 and 296.0.
 - **The edges.** At ξ = 5, seeds 73, 11 and 19 all pass four times the zero scale, at $x$ between 1.65 and 1.68. On 48³ cells at 171.4 GeV, ξ = 3 and 3.5 both stop, at 1.82 and 1.67. Weaker couplings than that hold too little energy.
@@ -55,7 +57,7 @@ The Planck rows are changes in the penalized score $-2\ln L$, as in [sky.md](sky
 
 ## What this doesn't show
 
-- **Heat.** The grid ends with energy in shaking Higgs and weak fields. It has no quarks or leptons, so it can't show hot particles. If the energy that doesn't convert stays as unseen radiation, nearly all of it has to convert, as the table says.
+- **Heat.** This grid ends with energy in shaking Higgs and weak fields. See [the follow-up](fermions.md) for quarks and leptons. If the energy that doesn't convert stays as unseen radiation, nearly all of it has to convert, as the table says.
 - **The top quark.** [The direct measurement](https://arxiv.org/abs/2402.08713) is 172.5 ± 0.3 GeV, and [a pole mass fit](https://arxiv.org/abs/1904.05237) gives 170.5 ± 0.8. [Published work](https://arxiv.org/abs/1307.3536) puts the edge of full stability at 171.53 ± 0.42 GeV, so our own edge can't be known better than that. Taking it as 171.3 ± 0.42 puts the direct number a little over 2 sigma past it. The direct number and the pole mass aren't quite the same quantity, which adds to the doubt.
 - **The weak force done properly.** The fields are classical, the coupling is fixed at 0.55, and hypercharge is missing. [Figueroa, Rajantie and Torrentí](https://arxiv.org/abs/1709.00398) found that the weak force changed little after a different kind of burst. Here it lowers the strongest coupling that works from 5 to 4.5.
 
