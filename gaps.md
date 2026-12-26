@@ -14,11 +14,11 @@ Updated December 25, 2026. This is the list to work from.
 
 The framework as a whole is a map, and most of the results on it belong to other people. One piece could stand as a paper of its own: **a single slope for the push, run from the bubble to today.**
 
-**A first version ran on December 25, 2026.** It's in [slope/](slope/README.md), and it passes with one condition.
+**The [calculation](slope/README.md) has conditional examples.** It assumes a stuck sky, a chosen bump and an efficient way to turn the Higgs energy into heat. All six tests together remain open.
 
 Each half was already in print. [Kallosh and co-authors](https://arxiv.org/abs/2608.19781) have one field that drives the burst and then fades into dark energy, and [Jing and co-authors](https://arxiv.org/abs/2605.00735) followed that kind of slope from the burst to today. [Chudaykin and co-authors](https://arxiv.org/abs/2607.28445) say what an open bubble needs, a sharp peak in the slope, and suggest adding one to a slope like this. The December 2026 scan found no paper that puts it all in one model. Renata Kallosh and Andrei Linde are on both papers, and the second lists related work in progress, so check for something new from them first.
 
-The slope has to pass all six of these at once:
+These are the original benchmarks. The first two use distance fits with standard radiation. The other rows use the field with extra radiation.
 
 | What | Target | Where the target comes from | What our slope gives |
 | --- | --- | --- | --- |
@@ -26,20 +26,24 @@ The slope has to pass all six of these at once:
 | Today's fade | λ = 0.67, give or take 0.2 | `fits/profiles.json` | 0.67, set by the dial |
 | Tilt of the ripples | 0.969 ± 0.004 | [2607.28445](https://arxiv.org/abs/2607.28445) | 0.967 |
 | Waves from the burst | Below 0.033 | [2612.16093](https://arxiv.org/abs/2612.16093) | 0.0046. The fade's 1 sigma range gives 0.003 to 0.009, and at 2 sigma anything down to 0.002 |
-| Leftover radiation from the jolt | ΔN_eff below about 0.3 | [2608.19781](https://arxiv.org/abs/2608.19781) | 8 to 37 with the published heating. Below 0.3 if the Higgs field feels the bending of space at ξ of about 5.5 or more, against the published 2 |
-| Heat when light takes over | Hot enough to make helium afterward | [2608.19781](https://arxiv.org/abs/2608.19781) | 2 × 10⁷ GeV, billions of times more than it takes |
+| Leftover radiation from the jolt | ΔN_eff below about 0.3 | [2608.19781](https://arxiv.org/abs/2608.19781) | 10 to 48 at ξ = 2 in four averaging models. About 0.105 in one grid example at ξ = 8, assuming full conversion to heat |
+| Heat when light takes over | Hot enough to make helium afterward | [2608.19781](https://arxiv.org/abs/2608.19781) | 2.35 × 10⁷ GeV when visible radiation equals kinetic energy in the run set to ΔN_eff = 0.3 |
 
-The leftover radiation is the tight one. The jolt shakes loose the push's own ripples, and they come out about 50 times stronger per kind than gravitational waves. The published estimate had them no stronger. [Eröncel and co-authors](https://arxiv.org/abs/2501.17226) found the same excess in 2025, for any free fall like this one. The heating can go up, but [a Higgs field shaken that hard](https://arxiv.org/abs/2402.06000) tips over for good unless the top quark weighs less than about 171.5 GeV.
+The push’s own ripples carry about 53 times the energy of each kind of gravitational wave in the reference run. [Eröncel and co-authors](https://arxiv.org/abs/2501.17226) explain why such ripples can cut the free fall short. A second problem is that the extra radiation changes the distance fit used to set the slope. See the [test with and without Union3](slope/sound.md).
 
-We also expected a seventh prediction, that the very largest ripples come out weaker. That depends on the bump. With a narrow one they change by less than 2%. With one ten times taller and five times wider, the largest are 45% weaker, so sky maps that already exist can limit its width.
+On the longest [sampled wavelength in open space](slope/open_modes.md), power is 1.6% below a simple extrapolation for the narrow bump and 47% below for a much taller and wider one. The old narrow calculation gave an excess. These are waves before the light travelled to us. Comparing them with a sky map takes another calculation.
 
-What it still needs to be a paper: the heating done on a lattice, the largest ripples worked out in curved space, and one fit of everything to the full sky maps.
+In the four-component grid, all nine couplings tested at 172.5 GeV hit the numerical stop. At 171.3 GeV, three met the energy target for the first seed. One of those three failed with a different seed. The [grid notes](slope/lattice.md) report every case. After updating the background with Union3, only ξ = 5 converged at ΔN_eff = 0.1116. The other two hit the stop on the first update.
+
+With a lighter top input of 171.1 GeV and ξ = 8, the [Union3 iteration](slope/sound.md) with four Higgs components gives ΔN_eff = 0.0258, tilt 0.96711, wave ratio 0.00292 and curvature +0.00267. This assumes full conversion to heat and uses a simplified distance fit. These numbers describe one example.
+
+The grid tests leave the transfer to known particles and the stability of the Higgs field unresolved. We also need the full sky calculation with the extra radiation included.
 
 The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denissenya and Linder](https://arxiv.org/abs/2306.03154) worked it out in 2023, and their formula gives 0.005 for our fit, next to our own 0.0046.
 
 ## Order of work
 
-1. **Firm up the slope.** The first version is in [slope/](slope/README.md). Its weakest number is the heating, which uses an averaging shortcut. Redo that on a lattice, with the Higgs field's self-coupling changing with energy the way it should. Then work out the largest ripples in curved space, and fit the bump and the dial to the full sky maps together.
+1. **Test the coupled calculation.** Check the [heating](slope/lattice.md) with particle interactions and a controlled treatment of short wavelengths. Propagate the [open modes](slope/open_modes.md) through recombination with the resulting radiation and fit the sky and distances together.
 2. **A third partner with no helper.** Work out what it would have to weigh for the jolt alone to make all the dark matter. There are two leads under link 4, and if either works, the chain needs one guess less.
 3. **Try the one-dimension version.** A hidden dimension about a micron wide might take the place of both unseen parts ([a 2026 review](https://arxiv.org/abs/2610.04909)). Fit [its fading push](https://arxiv.org/abs/2507.03090) to our data with the curve left free, and see if it does as well as ours. It would need a new start, because its energy ceiling is about a million times below our burst. The full case for and against is in [log.md](log.md).
 4. **Better fits.** The fits squeeze the oldest light into three numbers. Rerun them with the full sky maps. That is a job for the lab machine.
@@ -58,12 +62,12 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 
 ### 2. How stuck energy became particles
 
-- **Have:** the Higgs field can do it if it feels the bending of space, [worked through in 2022](https://arxiv.org/abs/2210.05214). On [our own slope](slope/README.md) it does, with stronger heating than that.
+- [Higgs heating](https://arxiv.org/abs/2210.05214) is a candidate. On [our slope](slope/README.md), the simple treatment at ξ = 2 leaves far too much extra radiation.
 - **A hint from colliders:** energy can knock matching pairs out of empty space. [Brookhaven saw it](https://arxiv.org/abs/2506.05499), and [the LHC didn't](https://arxiv.org/abs/2612.33371).
-- **What it has to get past:** leftover radiation. [The published count](https://arxiv.org/abs/2608.19781) was 0.13 to 0.18, inside the limit of 0.3. On the real slope it's 8 to 37 with the same heating, because the push's own ripples are far stronger than that count assumed. The Higgs field has to feel the bending of space at ξ of about 5.5 or more. Depending on how it's counted, that's anywhere from 4.5 to 7.3.
-- **The catch:** [shaken that hard, the Higgs field could tip over for good](https://arxiv.org/abs/2402.06000). It takes a top quark lighter than about 171.5 GeV to prevent that. Direct measurements give [172.5 ± 0.3](https://arxiv.org/abs/2402.08713), and a less direct method gives [170.5 ± 0.8](https://arxiv.org/abs/1904.05237).
+- With a fixed self-interaction and an averaging approximation, the estimated crossing of ΔN_eff = 0.3 is at ξ = 5.8 in the reference case. The four estimates range from 4.8 to 7.8. The three-dimensional grid gives different answers.
+- [Higgs stability](https://arxiv.org/abs/2402.06000) depends on the masses, the high-energy interaction and the expansion history. Our grid reaches its stop at a top input of 172.5 GeV. [Direct reconstruction](https://arxiv.org/abs/2402.08713) and [a pole mass fit](https://arxiv.org/abs/1904.05237) use different definitions.
 - **Missing:** a reason for the odd slope.
-- **Would settle it:** a background of very high-pitched gravitational waves, which is [what this kind of jolt leaves behind](https://arxiv.org/abs/1905.06823).
+- [High-frequency gravitational waves](https://arxiv.org/abs/1905.06823) could test such a jolt. Other sources can also make them.
 - **Next:** job 1, keeping count of the leftover radiation.
 
 ### 3. Why matter won
@@ -136,7 +140,7 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 - Two proposed rules of quantum gravity forbid a stuck sky that lasts. They're under gap 1.
 - A push that only fades [makes the neutrinos' weight harder to fit](https://arxiv.org/abs/2407.18047). In `fits/neutrinos.py` the signed-mass diagnostic puts the lab minimum 2.7 sigma off in flat space and 1.6 with the curve, so if the curve goes away, this gets worse. Those fits use distances alone. With constant dark energy they give 1.9 and nothing, where [fuller data](https://arxiv.org/abs/2603.13208) give 2.6 and 1.2, so those results should be kept separate. The reference allows negative mass and the sound horizon table uses a fixed mass.
 - Volovik's liquids, which back our rule about the floor, don't let a stuck sky push. That's under gap 6.
-- Our one slope only works with strong heating and a light top quark. That's under gap 2.
+- The reference grid run needs efficient conversion to heat. Raising the top mass can drive the field out of the tested range. Extra radiation can also weaken the case for open space.
 
 ## What to watch
 
@@ -144,9 +148,9 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 | --- | --- | --- |
 | 2027 | [DESI's next data release](https://arxiv.org/abs/2607.28918) | Whether the push is fading, and whether space curves |
 | June 2027 | [Euclid's full first release](https://arxiv.org/abs/2611.16510) | The same two things, from a separate telescope |
-| 2027 to 2035 | [Simons Observatory](https://arxiv.org/abs/2512.15833), at double size | Waves from the burst. Its forecast error is 0.0012, so our best guess of 0.0046 would show at 3 to 4 sigma. Finding them would also rule out one of the two rules that forbid the dark sky |
+| 2027 to 2035 | [Simons Observatory](https://arxiv.org/abs/2512.15833), at double size | Waves from the burst. Its forecast error is 0.0012, so the original example of 0.0046 would show at 3 to 4 sigma. Finding them would also rule out one of the two rules that forbid the dark sky |
 | Now on | [JUNO](https://arxiv.org/abs/2609.37895) and other neutrino experiments | Whether the three weights come in the order this chain needs |
-| Now on | The LHC | How much the top quark weighs. If it's firmly above about 171.5 GeV, the Higgs field can't have done the heating on our slope |
+| Now on | The LHC | Better Higgs and top masses narrow the stability test. The current model gives no sharp top mass cutoff. |
 | Now on | LIGO, Virgo and KAGRA | Whether any black hole is lighter than the Sun |
 | Now on | [X-ray and laser labs](https://arxiv.org/abs/2611.04531) | Whether strong fields make empty space act on light, as they should around a magnetar |
 | No date yet | [Sound in chilled atoms](https://arxiv.org/abs/2609.14155) | Whether clearing out some of the jitter speeds things up. In atoms the effect should be about 10²⁸ times bigger than with light |

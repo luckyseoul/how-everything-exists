@@ -1,47 +1,99 @@
 # One slope, from the bubble to today
 
-**It works, with one condition.** A single field on a single slope can sit in a stuck sky, tunnel out as a bubble, drive the first burst, fill the bubble with light and heat, and then fade into today's dark energy. It passes all six targets in [gaps.md](../gaps.md), but only if the Higgs field feels the bending of space more than twice as strongly as the published recipe has it.
+**Speculative.** We found examples that connect a bubble, inflation and a fading push today. Heating is the uncertain step. A simplified Higgs field can store enough energy in some runs. In others the field grows out of range. We have yet to show that the Higgs survives and turns this energy into the hot particles we need.
 
-## The slope
+**One field** means the same scalar drives both periods of fast expansion. The Higgs is a spectator during the burst. The amounts of ordinary matter and dark matter are inputs later on.
 
-It's the "Exp II" slope of [Kallosh and co-authors](https://arxiv.org/abs/2608.19781), whose floor sits at zero, with a narrow bump added near the top. The bump is [Andrei Linde's trick](https://arxiv.org/abs/hep-ph/9807493) from 1998 for getting a bubble out of a one-field slope, and [Chudaykin and co-authors](https://arxiv.org/abs/2607.28445) suggested adding one to a slope like this. [Jing and co-authors](https://arxiv.org/abs/2605.00735) had already followed this kind of slope from the burst to today. As far as our search found, nobody had put the bubble on as well.
+## What goes in
 
-Four things are matched to the data and not predicted: how strong the ripples are (the slope's height), how strong the push is today (how far it drops), how fast it fades (the dial), and how much space curves (where the bump sits). The rest comes out.
+We use the Exp II potential in [Kallosh and co-authors](https://arxiv.org/abs/2608.19781), equation 5.1, with a barrier near the top. [Linde](https://arxiv.org/abs/hep-ph/9807493) used a barrier in a simpler model. [Chudaykin and co-authors](https://arxiv.org/abs/2607.28445) discuss a sharp peak, and [Jing and co-authors](https://arxiv.org/abs/2605.00735) follow related slopes from inflation to today. In reduced Planck units our narrow version is
 
-## What comes out
+$$
+ V(\phi)=M^2 e^{-2g}\left[\exp\left(g[1+\tanh(\phi/\sqrt{6\alpha})]\right)-1\right]
+ \left[1+A\exp\left(-\frac{(\phi-\phi_b)^2}{2b^2}\right)\right].
+$$
 
-| What | Target | This slope |
-| --- | --- | --- |
-| Curve of space | 0.0028 ± 0.0012 | 0.0028, by placing the bump |
-| Today's fade | λ = 0.67, give or take 0.2 | 0.67, by setting the dial. Today's w comes out at -0.932, the same as in the fits |
-| Tilt of the ripples | 0.969 ± 0.004 | 0.967 |
-| Waves from the burst | Below 0.033 | 0.0046, and 0.0031 to 0.0090 over the 1 sigma range of the fade |
-| Leftover radiation, ΔN_eff | Below about 0.3 | 8 to 37 with the published heating. Below 0.3 only with stronger heating |
-| Heat when light takes over | Hot enough to make helium | 2 × 10⁷ GeV |
+We set the tail rate $\lambda=\sqrt{2/(3\alpha)}$ from a distance fit. We adjust $M^2$, $g$ and $\phi_b$ to match the scalar power $2.1\times10^{-9}$ at $0.05$ per Mpc, the present expansion rate and the curvature. The shape, height $A=0.01$ and width $b=0.02$ are choices. The initial false vacuum and the quantum state are assumed. This says nothing about how the first state came to exist.
 
-## What the run taught us
+## Three distinct tests
 
-- **The push's own ripples are the trouble.** The jolt shakes them loose along with gravitational waves, and per kind they come out about 50 times stronger. They froze in while the slope was gentle, and they grow as it steepens. They never turn into light, so they count as leftover radiation. The published estimate took them to be no stronger than gravitational waves. [Eröncel and co-authors](https://arxiv.org/abs/2501.17226) found the same excess for any free fall of this kind in 2025.
-- **How strong the heating has to be.** The Higgs field has to feel the bending of space at ξ = 5.5 or more, where the published recipe uses about 2. The answer runs from 4.5 to 7.3, depending on how strongly the Higgs field acts on itself at that energy and on whether one or all four of its parts are counted.
-- **The bump can be small.** One 1% high and 0.02 Planck masses wide is enough for a bubble. The leak through it is so slow that the sky outside grows far faster than bubbles can fill it.
-- **It has to be compact.** Linde's own shape has long skirts, and they push the tilt to 0.978, more than 2 sigma off.
-- **The largest ripples say how wide it is.** With the narrow bump they change by less than 2%. With one ten times taller and five times wider, the very largest come out 45% weaker.
+1. **A reference calculation.** Keep the original DES-Dovekie distance parameters. Choose exactly enough heat to reach the illustrative extra radiation limit of 0.30. This is the row called `just enough heating` in [slope.json](slope.json).
+2. **A heating estimate.** Evolve a classical Higgs field in three dimensions. Feed the energy back into the trajectory and repeat the field calculation. This still uses the original distance parameters. See [the grid tests](lattice.md).
+3. **A distance check.** Change the sound horizon with the extra radiation, refit the distances, and repeat the trajectory and grid calculation. See [the coupled examples](sound.md). The original fit used standard radiation. These tests use compressed sky information and an approximate sound horizon. Of the three initial 171.3 GeV cases that met the energy target for seed 73, only ξ = 5 converged in the [Union3 retest](sound.md#retest-of-the-three-1713-gev-candidates). The full sky likelihood is still missing.
 
-## What it can't say
+| Quantity | Reference at the radiation limit | One real Higgs component, ξ = 8 |
+| --- | ---: | ---: |
+| Curvature Ω_k, matched | 0.00282 | 0.00282 |
+| Tail rate λ, chosen | 0.6721 | 0.6721 |
+| Pressure over density today, w | −0.93241 | −0.93241 |
+| Remaining e-folds at pivot | 61.77 | 61.50 |
+| Tilt, n_s | 0.96745 | 0.96731 |
+| Tensor to scalar ratio, r | 0.004575 | 0.004614 |
+| Extra radiation, ΔN_eff | 0.300 by construction | 0.105 conditional |
+| Temperature at visible and kinetic equality | 2.35 × 10⁷ GeV | 5.23 × 10⁷ GeV |
 
-- **Why the slope has this shape.** It's put in by hand.
-- **How good the heating number is.** The Higgs field is treated with an averaging shortcut (Hartree). It gives the published answers to within about a factor of two for the published setup. [Lattice runs](https://arxiv.org/abs/2307.03774) seem to give a few times more heat at stronger couplings, so 5.5 may be on the high side.
-- **Whether the Higgs field survives it.** Shaken this hard it would tip over for good, unless the top quark weighs less than about 171.5 GeV ([Laverda and Rubio](https://arxiv.org/abs/2402.06000)).
-- **The exact size of the largest ripples.** The curve of space is in the background here but not in the ripples themselves. That should matter by less than about 1% for anything we can see.
+The tail rate is its asymptotic value. The local rate at the slow end of the fade scan differs from it by about 0.18%.
 
-## Checks
+The right column assumes that all the grid energy becomes visible heat. The temperature refers to the later crossing of two energy densities. The time needed to reach thermal equilibrium is unknown. The underlying [targets](../gaps.md) come from different analyses.
 
-- The quanta were redone one at a time with a different solver and a different variable. They agree to within 1%.
-- For a sudden stop, the solver gives the textbook answer to within 0.3%.
-- Far down the slope the field sees a plain exponential, so the last stretch is the same as in `fits/`. Today's w agrees to five digits.
+## What survived the review
 
-## Run it
+**Bubble.** [The solver](bounce.py) starts at both regular poles and matches the two sides at maximum radius. All nine cases cross the barrier once and pass the constraint and two action checks. The reference action difference is $B=4.625\times10^9$, below the homogeneous Hawking–Moss value $1.423\times10^{10}$. The saved key `leak` is $B$. A decay rate needs a prefactor and a check of other branches.
+
+[The radial test](radial.py) finds one negative eigenvalue in each of the nine cases using the Hamiltonian reduction of [Koehn, Lavrelashvili and Lehners](https://arxiv.org/abs/1504.04334), equations 27–34. The lowest pair for the reference is −1.023 and +4.948 in units of $M^2$. The kinetic factor stays positive. Three grid sizes, a node count and an analytic four-sphere test check this result. The count covers the rotationally symmetric sector of this reduction only. [Other branches can occur](https://arxiv.org/abs/1707.09175).
+
+**Largest ripples.** The [open-space calculation](open_modes.md) finds a small deficit on the longest sampled scale for the narrow bump. The earlier flat approximation gave an excess. The broad, tall bump gives a much larger deficit. The saved `largest` entries in slope.json are the earlier approximation for comparison. Use [open_modes.json](open_modes.json) for the curved calculation. These powers have yet to be projected onto the sky.
+
+**Small ripples.** [The radiation calculation](radiation.py) follows the canonical scalar and two gravitational wave polarizations through the smooth transition. The scalar feels $z''/z$ with $z=a\,d\phi/d\ln a$, and the tensors feel $a''/a$. We start and finish each mode well inside the horizon, project on an adiabatic basis and integrate $k^4|\beta_k|^2/(2\pi^2)$ per logarithmic interval. Near the end of inflation these wavelengths are tiny compared with the curvature radius.
+
+In units of $H_{\rm end}^4(a_{\rm end}/a)^4$, the scalar gives 7.81348 and the two tensors together give 0.29347. The scalar carries 53 times as much as one tensor polarization. [Eröncel and co-authors](https://arxiv.org/abs/2501.17226) describe why this source matters. Their Figure 2 shows the dependence on small-scale power. Our clock starts at the end of acceleration, before pure kinetic domination. We evolve the short modes instead of extending the observed tilt unchanged to those scales.
+
+| Band in units of the end horizon wavenumber | Sum D |
+| --- | ---: |
+| 0.005 to 20 | 7.72165 |
+| 0.0001 to 40 | 8.08976 |
+| 0.000001 to 40 | 8.10695 |
+| 0.0000001 to 40, finer grid | 8.10725 |
+
+[A second solver](oscillator_test.py) evolves eight momenta in conformal time on the same background and evaluates the final oscillator energy. The largest differences from the fixed-step calculation, scaled by the larger of the spectrum and $10^{-6}$, are below $10^{-5}$ for both species. It also checks zero production for a free mode.
+
+The old band missed about 5% relative to its own estimate. This finite-band convergence test leaves the tails unbounded. We neglect interactions of these modes and their effect on the background during production. Each saved trajectory rechecks its own radiation energy to five parts per million.
+
+## Why the heating requirement changed
+
+Let $E$ be the visible heat in the same units as $D$. Assume all the known species share it while hot, their entropy is conserved afterward, and the other waves remain free. The temperature scales as $a^{-1}g_s^{-1/3}$, where $g_s$ counts entropy. Dividing the free radiation by the energy in one neutrino species gives
+
+$$
+ \Delta N_{\rm eff}=C\frac{D}{E},\qquad C=\frac47(11/4)^{4/3}(3.909)^{4/3}(106.75)^{-1/3}=2.85783.
+$$
+
+This uses the same entropy count as the late evolution. The previous conversion used 3.38, an energy count, in that spot. With both corrections the heat needed at 0.30 rises from **60.66 to 77.23**, a 27.3% increase. The former amount would give about 0.382. The threshold is an illustrative comparison and changes with the radiation limit.
+
+The Hartree approximation replaces local interactions by an average. At ξ = 2 it gives ΔN_eff from 10.47 to 47.68 on this background. The legacy row name `published heating` means our four-component ξ = 2 run, with quartic 0.01. It uses a different expansion history from [Fujikura, Hashiba and Yokoyama](https://arxiv.org/abs/2210.05214). Interpolating the bracketed heat grid gives ξ of 5.82, 4.75, 7.82 and 6.17 for four then one component, each at quartic 0.01 then 0.001. These values depend on the approximation. The thousand-fold run is a sensitivity test. We dropped the billion-fold extrapolation because it invalidates the assumption of negligible initial radiation.
+
+## Reproduce from the repository root
+
+Use Python, NumPy, SciPy and gcc. The first block reads the saved distance results. No previous field output is needed.
 
 ~~~sh
-python3 slope/slope.py        # about six minutes; needs gcc. Writes slope.json
+export OPENBLAS_NUM_THREADS=1
+python3 slope/slope.py
+python3 slope/bounce.py
+python3 slope/radial.py
+python3 slope/radiation.py
+python3 slope/oscillator_test.py
+python3 slope/open_modes.py
+python3 slope/lattice.py
+python3 slope/window.py
 ~~~
+
+For the distance tests, fetch the data using `./fits/get_data.sh` if missing. These runs need the DESI DR2 and Union3 files and the stored CAMB table. DES-Dovekie enters through its saved parameters.
+
+~~~sh
+python3 slope/sound.py --verify > slope/sound.json
+python3 slope/feedback.py
+python3 slope/repeat.py
+python3 check.py
+~~~
+
+The last command checks the saved runs, consistency between files and claims in the text. It does not rerun the solvers.

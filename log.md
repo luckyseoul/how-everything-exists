@@ -90,8 +90,14 @@ Nothing rules these out. None of them takes a guess away, so they stay here unti
 | Dec 24 | Gemini's review, checked point by point. Two supports dropped, the energy books and the neutrinos reworded, a new fit for the neutrinos' weight, and three smaller guesses out in the open |
 | Dec 25 | Where the quantum part fits, how many dimensions the nothing has, and an ending worked out from our own fits. A Word copy for Nick |
 | Dec 25, evening | Astra 6.3's review: five claims that said too much cut back to what the evidence says, and the soonest crunch moved from 50 billion years to about 25 |
-| Dec 25, night | One slope run from the bubble to today. It passes all six targets if the heating is strong enough, and it adds a new way to prove us wrong: weigh the top quark |
+| Dec 25, night | Claude’s first run from the bubble to today. The later audit below supersedes its six-target and top-mass conclusions. |
 
 ## December 25, 2026 · Codex follow-up
 
 Nick requested a review of Claude's attempt. Codex checked the later-block distribution and separated a local scattering count from the end of the universe. A solver failure during collapse prompted a change of clock on the contracting branch. The new run preserves the rounded collapse examples. The next test is the entropy conversion in the single-field run.
+
+## December 25, 2026 · Single-field audit and new runs
+
+At Nick’s request, Codex first reproduced Claude’s nine original trajectories. Entropy dilution and a wider mode band raise the required heat by 27.3% on the reference example. A two-sided bubble solution, radial mode count, curved-space perturbations and a three-dimensional Higgs test replace the earlier estimates. The previous claim that a single top mass could decide the model is withdrawn.
+
+Codex then fed the estimated radiation back into distance fits with and without Union3. Conditional examples remain open in curvature. In the fixed-radiation scan, increasing ΔN_eff can change the preferred sign. The [calculation](slope/README.md) is a numerical research model. Turning the Higgs energy into a thermal bath and testing the full microwave sky remain open.

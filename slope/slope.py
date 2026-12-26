@@ -2,7 +2,7 @@
 """One slope for the push, run from the bubble to today.
 
 The slope is the "Exp II" alpha-attractor of Kallosh and co-authors (arXiv:2608.19781, eq. 5.1), whose floor sits at zero, with a narrow bump
-added on top, the way Linde did it for a simpler slope (hep-ph/9807493). One field does everything:
+added on top, the way Linde did it for a simpler slope (hep-ph/9807493). We test whether one field can do the following:
 
   1. it sits behind the bump (the stuck sky) and tunnels through (Coleman and De Luccia),
   2. it drives the burst from inside the new bubble, starting while the curve of space still rules,
@@ -11,7 +11,7 @@ added on top, the way Linde did it for a simpler slope (hep-ph/9807493). One fie
   5. it thaws today.
 
 Four numbers are not predicted, only matched: the strength of the ripples (height of the slope), today's push (its drop, g), how fast it fades (the
-dial, alpha) and the curve of space (where the bump sits). Everything else comes out. Writes slope.json. Takes about ten minutes; needs gcc.
+dial, alpha) and the curve of space (where the bump sits). Heating and the bump shape are additional choices. Writes slope.json. Needs gcc.
 
 Units: reduced Planck mass = 1. Lengths in comoving space are measured in the curvature radius, so the curve adds 1/a^2 to H^2.
 """
@@ -19,10 +19,12 @@ import ctypes
 import json
 import os
 import subprocess
-import sys
+from concurrent.futures import ProcessPoolExecutor
+from bounce import refine
+import radiation
 
 import numpy as np
-from scipy.integrate import quad, solve_ivp
+from scipy.integrate import solve_ivp
 from scipy.interpolate import CubicSpline, PchipInterpolator
 from scipy.optimize import brentq
 
@@ -46,7 +48,11 @@ LG = np.log(G[:, 0]/GEV)
 _ge, _gs = PchipInterpolator(LG, G[:, 1]), PchipInterpolator(LG, G[:, 2])
 ge = lambda lnT: _ge(np.clip(lnT, LG[0], LG[-1]))
 gs = lambda lnT: _gs(np.clip(lnT, LG[0], LG[-1]))
-LEFTOVER = 4/7*(11/4)**(4/3)*3.38**(4/3)*106.75**(-1/3)   # dark radiation over known radiation at the start -> extra "neutrino kinds" (arXiv:2210.05214, eq. 22)
+# Entropy (not energy) degrees of freedom relate temperatures at fixed aT.
+# Match later() exactly. Equivalently (43/7)(10.75/106.75)^(1/3) before neutrino decoupling.
+GS0, GHI = 3.909, 106.75
+LEFTOVER = 4/7*(11/4)**(4/3)*GS0**(4/3)*GHI**(-1/3)
+LIMIT = .3
 
 
 class Slope:
@@ -83,9 +89,9 @@ def bubble(S):
     """Tunnel through the bump. Shoots on where the field comes out until the far side of the bubble is smooth too."""
     top = brentq(lambda p: S.U(p)[1], S.at-.5*S.b, S.at+.8*S.b)
     H2 = S.U(top)[0]/3
-    sharp = -S.U(top)[2]/H2                                                       # has to be above 4, or there is no bubble
+    sharp = -S.U(top)[2]/H2                                                       # restrict this search to steep barriers
     if sharp < 4:
-        return None
+        raise ArithmeticError("Barrier outside steep search")
 
     def shoot(p0, dense=False):
         U0, U1, _ = S.U(p0)
@@ -102,7 +108,7 @@ def bubble(S):
         return 1 if len(s.t_events[1]) else -1 if len(s.t_events[2]) else 1 if s.y[1, -1] > 0 else -1
     grid = top-S.b*np.linspace(.02, 7, 71)
     sg = [sign(p) for p in grid]
-    i = [i for i in range(70) if sg[i] != sg[i+1]][-1]                            # the last change of sign is the plain, one-way crossing
+    i = [i for i in range(70) if sg[i] != sg[i+1]][-1]                            # use the last bracket as a seed, then check the crossing
     a, c, sa = grid[i], grid[i+1], sg[i]
     while abs(a-c) > 1e-13*abs(a):
         m = .5*(a+c)
@@ -111,14 +117,9 @@ def bubble(S):
             break
     p0 = .5*(a+c)
     s = shoot(p0, True)
-    # how rare: the action of the bubble minus that of the stuck sky, times M2 (Coleman and De Luccia)
-    t = np.linspace(s.t[0], s.t[-1], 20001)
-    ph, v, r, _ = s.sol(t)
-    U = np.array([S.U(p)[0] for p in ph])
     sky = brentq(lambda p: S.U(p)[1], S.at+1.2*S.b, S.at+(9 if S.shape == 'narrow' else 60)*S.b)
-    # on shell the action is 4 pi^2 times the integral of (r^3 U - 3 r), which for the untouched sky is -24 pi^2/U
-    B = 4*np.pi**2*np.trapezoid(r**3*U-3*r, t)+24*np.pi**2/S.U(sky)[0]
-    return dict(at=S.at, out=float(p0), far=float(ph[-1]), top=float(top), sky=float(sky), sharpness=float(sharp), rarity=float(B))
+    return refine(S, dict(at=S.at, out=float(p0), far=float(s.y[0,-1]), top=float(top),
+                          sky=float(sky), sharpness=float(sharp)))
 
 
 class Run:
@@ -138,6 +139,8 @@ class Run:
         fall.terminal = True
         end = lambda N, y: y[1]**2/2-1 if N > np.log(t)+9 else -1.                # the burst ends when space stops speeding up
         k = solve_ivp(f, (np.log(t), np.log(t)+160), [out-V1*t*t/8, -V1*t*t/4], method='LSODA', rtol=1e-10, atol=1e-13, events=[end, fall], dense_output=True)
+        if not k.success or not all(len(t) for t in k.t_events):
+            raise ArithmeticError('Did not reach the end of inflation and free fall')
         self.y, self.N0, self.Ne, self.Nf = k.sol, k.t[0], float(k.t_events[0][0]), float(k.t[-1])
         self.He = float(np.sqrt(self.H2(self.Ne)))
 
@@ -184,7 +187,7 @@ def later(run, H0, wbc, heat, dark):
     lnT = np.linspace(np.log(SKY)-1, lnTc-Ne+3, 6000)
     lna = lnTc+np.log(106.75)/3-lnT-np.log(gs(lnT))/3                             # entropy is kept
     T_of = lambda N: np.interp(N, lna[::-1], lnT[::-1])
-    today = float(lnTc+np.log(106.75)/3-np.log(SKY)-np.log(3.909)/3)              # where the sky reaches today's temperature
+    today = float(lnTc+np.log(106.75)/3-np.log(SKY)-np.log(GS0)/3)              # where the sky reaches today's temperature
     m0 = 3*wbc*H100**2*np.exp(3*today)
     nu = .06/(8.617333262e-5*2.7255*(4/11)**(1/3)*(3.044/3)**.25)
 
@@ -201,6 +204,8 @@ def later(run, H0, wbc, heat, dark):
     P1 = p*np.sqrt(run.H2(N1))*np.exp(3*N1)
     f = lambda N, y: [y[1]*P1*np.exp(-3*N)/H(N, y[0], y[1]*P1), -M2*S.U(y[0])[1]*np.exp(3*N)/H(N, y[0], y[1]*P1)/P1]
     k = solve_ivp(f, (N1, today), [ph, 1.], method='LSODA', rtol=1e-9, atol=[1e-10, 1e-14], dense_output=True, max_step=.5)
+    if not k.success:
+        raise ArithmeticError(k.message)
     ph, P = k.y[0, -1], k.y[1, -1]*P1
     K, V = .5*(P*np.exp(-3*today))**2, M2*S.U(ph)[0]
     N = np.linspace(N1, today, 40001)
@@ -208,6 +213,8 @@ def later(run, H0, wbc, heat, dark):
     kin = .5*(y[1]*P1*np.exp(-3*N))**2
     T = T_of(N)
     known = np.pi**2/30*ge(T)*np.exp(4*T)
+    if not (known[0] < kin[0] and np.any(known > kin)):
+        raise ArithmeticError('Visible versus kinetic crossing outside the computed era')
     i = int(np.argmax(known > kin))                                               # light takes over from the fall
     return dict(today=today, H=float(H(today, ph, P)), w=float((K-V)/(K+V)), field=float(ph), share=float((K+V)/3/H(today, ph, P)**2),
                 heat_GeV=float(np.exp(T[i])*GEV), fall=float(N[i]-Ne), frozen=float(y[0, int(np.argmin(abs(T-np.log(1e-9/GEV))))]))
@@ -235,6 +242,8 @@ def ripples(run, a0, k):
     a, q = np.exp(deep), p*np.exp(-deep)/np.sqrt(H2)
     R, h = 1/(a*abs(d)*np.sqrt(2*p)), 1/(a*np.sqrt(2*p))
     r = solve_ivp(f, (deep, late), np.array([R, -(1+s+1j*q)*R, h, -(1+1j*q)*h], complex), method='DOP853', rtol=1e-8, atol=1e-30)
+    if not r.success:
+        raise ArithmeticError(r.message)
     c = p**3/(2*np.pi**2)
     return c*abs(r.y[0, -1])**2, 8*c*abs(r.y[2, -1])**2
 
@@ -244,12 +253,12 @@ def start(alpha, e_folds=69., g=121.):
     return np.sqrt(1.5*alpha)*np.log(4*g*e_folds/(3*alpha))+.065
 
 
-def solve(lam, Ok, h, wbc, heat, dark, bump=(.01, .02, 'narrow')):
+def solve(lam, Ok, h, wbc, heat, dark, bump=(.01, .02, 'narrow'), multiple=None):
     """Match the ripples, today's push and the curve, and return everything that comes out. heat, dark: as in later()."""
     alpha, H0 = 2/(3*lam**2), h*H100
     M2, g, at, gap, last = 1.5e-10*alpha/1.476, 121., start(alpha), None, None
     lnaH = lambda N: N+.5*np.log(run.H2(N))
-    for turn in range(40):
+    for turn in range(50):
         S = Slope(alpha, g, at, *bump)
         if gap is None:
             B = bubble(S)
@@ -261,7 +270,15 @@ def solve(lam, Ok, h, wbc, heat, dark, bump=(.01, .02, 'narrow')):
         miss = np.log(P/AS), np.log(fut['H']/H0), fut['today']+np.log(H0*np.sqrt(Ok))
         if max(map(abs, miss)) < 1e-4:
             if B['at'] == at:
-                break
+                # Recompute on this trajectory. Refit until the energy used and the
+                # one integrated on the final background agree to 5 parts per million.
+                waves, push = radiation.check(radiation.background(run))
+                if abs((waves+push)/dark-1) < 5e-6:
+                    break
+                dark = waves+push
+                if multiple is not None:
+                    heat = multiple*LEFTOVER*dark/LIMIT
+                continue
             B = bubble(S)                                                         # settle the bubble once everything else has settled
             gap = at-B['out']
             continue
@@ -273,29 +290,41 @@ def solve(lam, Ok, h, wbc, heat, dark, bump=(.01, .02, 'narrow')):
         at -= np.clip(miss[2]*per, -.3, .3)
         if abs(miss[2]) < .5:                                                     # the size of today's push means nothing until the curve is about right
             g += np.clip(miss[1]/fut['share'], -2, 2)
+    else:
+        raise ArithmeticError(f'No fixed point, residuals {miss}')
     ks = PIVOT*np.array([.5, 1/1.5, 1.5, 2.])
     tilt = 1+np.polyfit(np.log(ks), np.log([ripples(run, a0, k)[0] for k in ks]), 1)[0]
     left = run.Ne-brentq(lambda N: lnaH(N)-np.log(PIVOT*a0), run.N0, run.Ne)      # stretches of e between the ripples we measure and the end of the burst
     big = {str(l): float(ripples(run, a0, l*H0/3.2)[0]/(P*(l*H0/3.2/PIVOT)**(tilt-1))) for l in (2, 3, 5, 10, 20, 30)}
-    return dict(lam=lam, alpha=float(alpha), g=float(g), M2=float(M2), bump=dict(at=float(at), height=bump[0], width=bump[1], shape=bump[2]), bubble=B,
+    return dict(lam=lam, radiation=dict(waves=waves, push=push), log_residuals=list(map(float, miss)),
+                alpha=float(alpha), g=float(g), M2=float(M2), bump=dict(at=float(at), height=bump[0], width=bump[1], shape=bump[2]), bubble=B,
                 leak=float(B['rarity']/M2), curve=float(1/(a0*fut['H'])**2), h=float(fut['H']/H100), w=fut['w'], tilt=float(tilt), waves=float(T/P), e_folds_left=float(left),
                 e_folds_all=float(lnaH(run.Ne)), heat=float(heat), dark=float(dark), leftover=float(LEFTOVER*dark/heat), heat_GeV=fut['heat_GeV'], fall=fut['fall'],
                 H_end_GeV=float(run.He*GEV), H_fall_GeV=float(np.sqrt(run.H2(run.Ne+1))*GEV), burst_GeV=float((3*run.H2(run.Ne-left))**.25*GEV),
                 field=dict(out=float(at-gap), end=float(run.y(run.Ne)[0]), frozen=fut['frozen'], today=fut['field']), tail_slope=float(S.smooth(fut['field'])[1]), largest=big)
 
 
-def shaken(lam):
-    """Everything the jolt makes on a slope with this dial: gravitational waves, the push's own quanta, and the Higgs field for a range of couplings."""
-    alpha = 2/(3*lam**2)
-    at = start(alpha)
-    tab = Run(Slope(alpha, 121., at), 1.5e-10*alpha/1.476, at-.065).table()
-    kd = np.geomspace(5e-3, 20, 160)
-    return tab, 2*quanta(tab, 'waves', kd, 4.5)[0], quanta(tab, 'push', kd, 4.5)[0]
+def trajectory(r):
+    b = r['bump']
+    S = Slope(r['alpha'], r['g'], b['at'], b['height'], b['width'], b['shape'])
+    return Run(S, r['M2'], r['bubble']['out'])
+
+
+def heating(job):
+    tab, xi, lh, parts = job
+    return quanta(tab, 'higgs', np.geomspace(1e-2, 25, 110), 2.4, xi, lh, parts)
+
+
+def model(job):
+    name, args, multiple = job
+    r = solve(*args, multiple=multiple)
+    show(name, r)
+    return name, r
 
 
 def show(name, r):
     print(f"{name}\n   curve {r['curve']:.4f}, w today {r['w']:.4f}, tilt {r['tilt']:.4f}, waves {r['waves']:.4f}, leftover radiation {r['leftover']:.2f}, light takes over at {r['heat_GeV']:.1e} GeV, "
-          f"{r['e_folds_left']:.1f} of {r['e_folds_all']:.1f} e-folds left at the pivot, bump at {r['bump']['at']:.2f}, largest ripples "+', '.join(f'{v:.3f}' for v in r['largest'].values()), flush=True)
+          f"{r['e_folds_left']:.1f} of {r['e_folds_all']:.1f} e-folds left at the pivot, bump at {r['bump']['at']:.2f}, flat-space comparison "+', '.join(f'{v:.3f}' for v in r['largest'].values()), flush=True)
 
 
 if __name__ == '__main__':
@@ -303,27 +332,40 @@ if __name__ == '__main__':
     fade = json.load(open(os.path.join(HERE, '..', 'fits', 'profiles.json')))['fade']['DES-Dovekie']['1']
     h, wb, wbc, Ok, lam = best['x']
     out = dict(limit=.3, fit=dict(lam=lam, curve=Ok, h=h, w=best['w0']))
-    # what the jolt makes, and how strongly the Higgs field has to feel the bending of space for the known particles to win
-    tab, waves, push = shaken(lam)
-    dark = waves+push
-    out['jolt'] = dict(gravitational_waves=waves, push=push, need=LEFTOVER*dark/out['limit'])
-    print(f"the jolt makes gravitational waves {waves:.3f} and quanta of the push {push:.2f}, in units of H_end^4, so the known particles need {out['jolt']['need']:.0f}")
-    xis, kh, out['heating'] = np.arange(2, 8.1, .75), np.geomspace(1e-2, 25, 110), []
-    for parts, lh in ((4, .01), (4, .001), (1, .01), (1, .001)):
-        e = [quanta(tab, 'higgs', kh, 2.4, x, lh, parts) for x in xis]
-        E = np.array([v[0] for v in e])
-        enough = float(np.interp(np.log(out['jolt']['need']), np.log(E), xis))
-        out['heating'].append(dict(parts=parts, self_coupling=lh, xi=xis.tolist(), energy=E.tolist(), leftover=(LEFTOVER*dark/E).tolist(), swing=[float(v[1]) for v in e], enough=enough))
-        print(f'  Higgs field, {parts} part(s), self-coupling {lh}: leftover radiation {LEFTOVER*dark/E[0]:.1f} at xi = 2, and xi has to reach {enough:.1f}', flush=True)
-    published, just = out['heating'][0]['energy'][0], out['jolt']['need']
-    out['runs'] = {}
-    for name, args in (('published heating', (lam, Ok, h, wbc, published, dark)), ('just enough heating', (lam, Ok, h, wbc, just, dark)), ('a thousand times the heating', (lam, Ok, h, wbc, 1e3*just, dark)), ('a billion times the heating', (lam, Ok, h, wbc, 1e9*just, dark)),
-                       ('a bump twice as wide', (lam, Ok, h, wbc, just, dark, (.01, .04, 'narrow'))), ('a bump ten times taller and five times wider', (lam, Ok, h, wbc, just, dark, (.1, .1, 'narrow'))),
-                       ('a bump with long skirts', (lam, Ok, h, wbc, just, dark, (.01, .02, 'skirts')))):
-        out['runs'][name] = solve(*args)
-        show(name, out['runs'][name])
-    for name, l in (('slow end of the fade', fade[0]), ('fast end of the fade', fade[1])):
-        _, a, b = shaken(l)
-        out['runs'][name] = solve(l, Ok, h, wbc, LEFTOVER*(a+b)/out['limit'], a+b)
-        show(name, out['runs'][name])
-    json.dump(out, open(os.path.join(HERE, 'slope.json'), 'w'), indent=1)
+    # Start close to the expected values. No saved slope results are read.
+    ref = solve(lam, Ok, h, wbc, LEFTOVER*8/LIMIT, 8., multiple=1.)
+    show('just enough heating', ref)
+    waves, push = ref['radiation']['waves'], ref['radiation']['push']
+    dark, just = ref['dark'], ref['heat']
+    out['jolt'] = dict(gravitational_waves=waves, push=push, need=just, conversion=LEFTOVER,
+                       convergence=radiation.convergence(ref))
+    tab = trajectory(ref).table()
+    xis, out['heating'] = np.arange(2, 8.1, .75), []
+    # Hartree is a diagnostic on the matched benchmark. The threshold is
+    # interpolated only inside a monotone, bracketed energy grid.
+    with ProcessPoolExecutor(max_workers=min(5,os.cpu_count() or 1)) as pool:
+        for parts, lh in ((4, .01), (4, .001), (1, .01), (1, .001)):
+            e = list(pool.map(heating, [(tab,x,lh,parts) for x in xis]))
+            E = np.array([v[0] for v in e])
+            if not (np.all(np.diff(E)>0) and E[0]<just<E[-1]):
+                raise ArithmeticError('Unbracketed or nonmonotone heating')
+            enough = float(np.interp(np.log(just), np.log(E), xis))
+            out['heating'].append(dict(parts=parts, self_coupling=lh, xi=xis.tolist(), energy=E.tolist(),
+                                        leftover=(LEFTOVER*dark/E).tolist(), swing=[float(v[1]) for v in e], enough=enough))
+            print(f'Hartree {parts} components, quartic {lh}, xi threshold {enough:.4f}', flush=True)
+        main = out['heating'][0]['energy']
+        common = lam, Ok, h, wbc
+        jobs = [('published heating', (*common, main[0], dark), None),
+                ('Hartree xi 6.5', (*common, main[6], dark), None),
+                ('a thousand times the heating', (*common, 1e3*just, dark), 1e3)]
+        for name, bump in [('a bump twice as wide', (.01, .04, 'narrow')),
+                           ('a bump ten times taller and five times wider', (.1, .1, 'narrow')),
+                           ('a bump with long skirts', (.01, .02, 'skirts'))]:
+            jobs.append((name, (*common, just, dark, bump), 1.))
+        for name, l in (('slow end of the fade', fade[0]), ('fast end of the fade', fade[1])):
+            jobs.append((name, (l, Ok, h, wbc, just, dark), 1.))
+        out['runs'] = {'just enough heating': ref, **dict(pool.map(model,jobs))}
+    path = os.path.join(HERE, 'slope.json')
+    with open(path+'.tmp', 'w') as f:
+        json.dump(out, f, indent=1, allow_nan=False)
+    os.replace(path+'.tmp', path)

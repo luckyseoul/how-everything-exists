@@ -32,14 +32,14 @@ Two proposed additions to the known physics are one push that fades, and three p
 | [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
 | `check.py` | Checks calculations and compares saved fit results with the text |
 | `fits/` | Dark energy and the curve of space, fitted to public data |
-| [slope/](slope/README.md) | One slope for the push, run from the bubble to today |
+| [slope/](slope/README.md) | One field from the bubble to today. Tests of tunneling, open-space ripples, heating and distance fits |
 | `first-tries/` | The first archived runs of 200 circuits score much like later ones |
 | `scan/` | The 281 paper searches, the 14,757 papers they found, and a script that finds new ones |
 | `figures/`, `graphic/` | The drawings, and the code that makes them |
 | `workings/` | Earlier calculations, kept as they were run |
 | `archive/` | The November 2026 write-up this grew out of |
 
-The easiest version to read is the [live document](https://claude.ai/artifact/722iy8jHivVK3Vc1Gi2poE). The [graphic](https://claude.ai/artifact/7vVhipaJUU14TndU6jVZz4) shows the steps from the first ripple to the first cell. Both are private.
+For the current numbers use [framework.md](framework.md). The older text is in the [live document](https://claude.ai/artifact/722iy8jHivVK3Vc1Gi2poE). The [graphic](https://claude.ai/artifact/7vVhipaJUU14TndU6jVZz4) shows the steps from the first ripple to the first cell. Both are private.
 
 A related note, on what a universe with no light would do, has [its own repo](https://github.com/luckyseoul/universe-without-light).
 
@@ -57,7 +57,8 @@ python3 fits/neutrinos.py     # how heavy the neutrinos can be if the push only 
 python3 fits/future.py        # runs the fits forward to the end; a few seconds
 python3 figures/draw.py       # redraws the chain and the chart
 
-python3 slope/slope.py        # one slope from the bubble to today; about six minutes; needs gcc
+python3 slope/slope.py        # bubble to today, including the radiation grid. Needs gcc
+# See slope/README.md for the independent checks, 3D heating runs and distance tests.
 
 ./first-tries/run.sh          # 2.2 GB of public quantum computer runs, then about two minutes
 

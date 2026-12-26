@@ -86,16 +86,32 @@ The fits (fits/results.jsonl, fits/profiles.json, fits/curves.csv)
 
 One slope, from the bubble to today (slope/slope.json)
   ok   curve, expansion and fade today match the fits: 0.0028, 0.6760, w = -0.9324
-  ok   there is a bubble, through a bump 1% high: sharpness 74, over the 4 it takes; odds of a leak e^-5e+09
-  ok   tilt of the ripples: 0.9675
+  ok   baseline parameters from the saved distance fit: DES-Dovekie, standard radiation
+  ok   regular single crossing and fitted backgrounds: 9 cases, B = 4.625e+09 at the reference
+  ok   one negative radial mode under the chosen reduction: minimum Q = 0.9271
+  ok   tilt of the ripples: 0.9674
   ok   waves from the burst: 0.0046
-  ok   the push's own ripples over each kind of gravitational wave: 51 times
-  ok   how strongly the Higgs field has to feel the bending of space, against 2: 5.5, 4.5, 7.3, 5.8
-  ok   the same in the list of gaps: 5.5, and 4.5 to 7.3
-  ok   leftover radiation with the published heating: 8 to 37
-  ok   light takes over at: 2.0e+07 GeV
-  ok   largest ripples, narrow bump and wide bump: 1.5% and 46% weaker
-  ok   expansion when the free fall starts, for the top quark limit: 7e+11 GeV
+  ok   the push's own ripples over each kind of gravitational wave: 53.2 times
+  ok   finite band and extended band: 8.106950 vs 8.107247
+  ok   heat needed at the chosen radiation boundary: 77.228
+  ok   estimated Hartree thresholds: 5.8, 4.8, 7.8, 6.2
+  ok   extra radiation at ξ = 2 on this background: 10 to 48
+  ok   visible radiation equals kinetic energy: 2.35e+07 GeV
+  ok   open-space evolution and de Sitter test: 4 bumps
+  ok   longest sampled primordial mode relative to power law: 0.98431 and 0.53249
+
+Classical heating and distance sensitivity
+  ok   classical grid, finite heat proxy: 221.176, equivalent ΔN_eff = 0.10475
+  ok   time, mesh, volume, seed and free-field controls: 25 cases
+  ok   dependence on mass inputs: stop at 172.5 and 171.3 GeV, outcome changes at higher Higgs mass
+  ok   heat remeasured after matching the background: 0.000712 relative change
+  ok   conditional distance scan at ΔN_eff = 0 and 0.30: Union3 curvature +0.00302 to -0.00093
+  ok   four-component grid at 125.2 GeV: ξ passing energy target at top input 171.3 GeV [5.0, 5.5, 6.0]
+  ok   stops among three seeds at ξ = 5, 5.5, 6, 6.5: [0, 0, 1, 3]
+  ok   feedback on the late fits, extra radiation: {'Union3 1': 0.0733, 'none 1': 0.1155, 'Union3 4': 0.0258}
+  ok   Union3 and four real components, ξ = 8: n_s = 0.96711, r = 0.00292, Ω_k = 0.00267
+  ok   Union3 retest at 171.3 GeV and ξ = 5: ΔN_eff = 0.1116
+  ok   first Union3 updates at higher coupling: growth stop at ξ = 5.5 and 6
 
 One dial, two ends
   ok   gravitational waves from the fade rate: 0.0031 to 0.0094, best 0.0046

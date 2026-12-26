@@ -132,15 +132,15 @@ Neither hint is settled. The data can’t yet fully tell a curve from a fading p
 
 **Speculative.** One push can do both jobs. [Models updated in August 2026](https://arxiv.org/abs/2608.19781) use a single field for the first burst and for today’s dark energy. In the simplest ones [a single dial sets both ends](https://arxiv.org/abs/1712.09693), so how fast the push fades today also fixes how strong the burst’s gravitational waves were.
 
-Our fit calls for waves near 0.0046 of the ripples’ power. The 1 sigma range is 0.003 to 0.009. At 2 sigma it’s wide open, from 0.002 up to today’s limit. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093).
+Using our original distance fit, with the usual amount of radiation, gives waves near 0.0046 of the ripples’ power. The 1 sigma range is 0.003 to 0.009. At 2 sigma the same estimate runs from 0.002 up to today’s limit. [Searches have reached 0.033](https://arxiv.org/abs/2612.16093). These ranges use the original fade rates. The extra radiation made by the field can move them.
 
-We’ve now run one slope the whole way, from the bubble to today. It’s [theirs](https://arxiv.org/abs/2608.19781) with a small bump added near the top, [a trick Andrei Linde used in 1998](https://arxiv.org/abs/hep-ph/9807493) to get a bubble out of a simpler slope. The stuck sky sits behind the bump. Four things are set to match the data: how strong the ripples are, how strong the push is today, how fast it fades and how much space curves. The rest comes out:
+We followed [one field](slope/README.md) from a bubble to today. We used [their slope](https://arxiv.org/abs/2608.19781) with a bump near the top, [a trick Andrei Linde used in 1998](https://arxiv.org/abs/hep-ph/9807493). We chose the slope to match the size of the ripples, today’s push, its fade rate and the curve of space. We also chose the bump’s shape and how the Higgs field feels the curve.
 
-- **The tilt and the waves fit.** They come out at 0.967 and 0.0046.
-- **The bump can be tiny.** One 1% high will do, as long as it’s narrow.
-- **The heating is the hard part.** When the push lets go it also shakes loose ripples of its own, about 50 times stronger than each kind of gravitational wave. They never turn into light, so they’d swamp it. The slope only works if the Higgs field feels the bending of space more than twice as strongly as [the published version](https://arxiv.org/abs/2210.05214) has it.
+- **The tilt and the waves.** They come out at 0.967 and 0.0046 in the example with just enough heat to meet the radiation target.
+- **The bubble.** A bump 1% high gives a smooth path through the barrier in the equations. This assumes a stuck sky to begin with.
+- **The heating is the hard part.** The push shakes loose ripples of its own. In this example they carry about 53 times the energy of each kind of gravitational wave. If they stay separate from ordinary matter, the jolt has to make a lot of heat to dilute them.
 
-So one slope can do it all, on paper. Nobody knows why it would have that shape.
+Extra radiation changes the distance light and sound could travel. When we [allowed for this](slope/sound.md), even the sign of the best fit for the curve could change. We still need to test the whole calculation against the oldest light.
 
 **Speculative.** The receipt isn’t the jitter of empty space. That jitter is the floor, the lowest any field can go. Counted in full, it would push 10¹²⁰ to 10¹²⁴ times harder than what we see, depending on where the count stops. But if forces come from things being set apart, the floor can’t push, because there’s nothing for it to be apart from. The receipt can. It’s energy still standing above the floor, and it fades as it comes down.
 
@@ -216,7 +216,7 @@ Two holes are left. The quantum rules give only the odds, and [records alone may
 
 **Speculative.** When the push let go, space changed pace suddenly. A jolt like that shakes particles out of empty space, and [cold atoms set up to mimic an expanding universe](https://arxiv.org/abs/2202.10399) do the same. [Worked through for the real one](https://arxiv.org/abs/2210.05214), the known Higgs field can fill it with light and heat, if it also feels the bending of space.
 
-On our slope it has to feel it strongly, and that has a catch. [Shaken that hard, the Higgs field would tip over for good](https://arxiv.org/abs/2402.06000) unless the top quark weighs less than about 171.5 GeV. Measured directly it’s [172.5 ± 0.3](https://arxiv.org/abs/2402.08713), and by a less direct method [170.5 ± 0.8](https://arxiv.org/abs/1904.05237).
+In [our grid test](slope/lattice.md) one choice made enough energy if it all became heat. The result depends on [how the Higgs field acts on itself](https://arxiv.org/abs/2402.06000). At a Higgs mass of 125.2 GeV, a top mass of 171.1 GeV gave a finite result. At 172.5 GeV the field grew until we stopped the calculation. This is a warning about stability. It gives no precise mass cutoff.
 
 **Supported.** Colliders knock particles out of empty space too, and some may keep a birthmark. [Collisions at Brookhaven](https://arxiv.org/abs/2506.05499) made pairs of a heavy relative of the proton and its anti-version. When the two came out close together their spins matched, the way a pair in empty space should. Farther apart the match was gone, most likely because other quarks had struck them first. [The LHC looked too](https://arxiv.org/abs/2612.33371), at far higher energy, and didn’t find the match. [One model](https://arxiv.org/abs/2606.17240) fits both, if harder collisions pull out two pairs at a time.
 
@@ -368,7 +368,7 @@ A mark would settle something else, too. Universes that each came straight out o
 Four links have a worked-out answer that is waiting for a test:
 
 1. **Why it comes apart.** Quantum mechanics describes how an existing metastable state can decay. That leaves its origin open, and published work still disagrees on whether a universe can appear from nothing ([for](https://arxiv.org/abs/1104.5229), [against](https://arxiv.org/abs/1111.0301), [for](https://arxiv.org/abs/2307.13614)).
-2. **How stuck energy became particles.** The Higgs field can do it, if it feels the bending of space strongly and the top quark is light enough. One slope now runs all the way from the bubble to today, but it needs an odd shape: a bump, a long flat stretch, a cliff and a gentle tail. Nobody knows why it would have one.
+2. **How stuck energy became particles.** One slope now runs all the way from the bubble to today. Nobody knows why it would have that shape. We still have to show that the Higgs field survives the jolt and turns its energy into heat.
 3. **Why matter won.** Heavy neutrino partners can do it, but none has been seen.
 4. **What dark matter is.** The third partner is the tidiest guess and the weakest link. [X-ray and other searches have ruled out the simplest version](https://arxiv.org/abs/2210.05214), so it needs an extra helper. [A heavier particle that feels only gravity](https://arxiv.org/abs/1903.10973) or [small black holes](https://arxiv.org/abs/2601.06024) could also do the job.
 
@@ -390,7 +390,7 @@ None of this puts the framework outside science. What has to repeat is the measu
 | Shape of space | Space curves closed, like a ball. The inside of a bubble has to curve the other way. | Leans open at 2 to 3 sigma, and [at about 2 with the newest map](https://arxiv.org/abs/2608.31136) |
 | Gravitational waves from the burst | A precise result incompatible with the fitted fade and duration would challenge the one-dial version. A ratio below 0.001 would strain the scanned fits. There is no sharp cutoff here. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
 | Weight of the three neutrinos | They total well above 0.06 electronvolts. The lightest should weigh almost nothing. | [Capped between 0.056 and 0.152](https://arxiv.org/abs/2607.24742). With a push that only fades, 0.059 is a squeeze unless space curves |
-| Weight of the top quark | It’s firmly above about 171.5 GeV. Then the jolt would have tipped the Higgs field over, and something else has to make the light. | [172.5 ± 0.3](https://arxiv.org/abs/2402.08713) measured directly, [170.5 ± 0.8](https://arxiv.org/abs/1904.05237) by a less direct method |
+| Higgs heating | If every coupling that makes enough heat also destabilizes the Higgs field for the measured masses, this route fails. | Top mass estimates include [172.5 ± 0.3 GeV](https://arxiv.org/abs/2402.08713) from direct reconstruction and [170.5 ± 0.8 GeV](https://arxiv.org/abs/1904.05237) from a pole mass fit. Their definitions matter. |
 | The floor under dark energy | It sits clearly above or below zero. By our rule it can’t push or pull. | Open. Anything from far below zero to 75% of today’s push fits about as well, whichever supernovae go in |
 | Gravity between two tiny crystals | Gravity alone can’t entangle them. Then it isn’t a balance between quantum parts. | [Experiments are designed](https://arxiv.org/abs/2509.01586) but not done |
 

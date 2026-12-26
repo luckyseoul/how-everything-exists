@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Recomputes every number framework.md calls "calculated for this document", and checks that the text still says it.
+"""Check the calculated claims and the saved numerical runs cited by framework.md.
 
 A line fails if the recomputed value is off, or if the words in quotes are no longer in framework.md. A few numbers in gaps.md
 are checked the same way.
-Exits 1 on any failure. Needs numpy and scipy. The fits themselves are in fits/; this reads their saved results.
+Exits 1 on any failure. Needs numpy and scipy. Run the programs in fits/ and slope/ separately to regenerate their saved results.
 """
 import csv
 import json
@@ -261,21 +261,154 @@ head('One slope, from the bubble to today (slope/slope.json)')
 sl = json.load(open(os.path.join(HERE, 'slope', 'slope.json')))
 one, jolt, runs = sl['runs']['just enough heating'], sl['jolt'], sl['runs']
 check('curve, expansion and fade today match the fits', f"{one['curve']:.4f}, {one['h']:.4f}, w = {one['w']:.4f}", near(one['curve'], sl['fit']['curve'], .001) and near(one['h'], sl['fit']['h'], .001) and abs(one['w']-sl['fit']['w']) < 1e-4, 'One slope now runs all the way from the bubble to today')
-check('there is a bubble, through a bump 1% high', f"sharpness {one['bubble']['sharpness']:.0f}, over the 4 it takes; odds of a leak e^-{one['leak']:.0e}", one['bubble']['sharpness'] > 4 and one['bump']['height'] == .01 and one['leak'] > 1e8, 'One 1% high will do, as long as it’s narrow')
+
+def saved_field(name):
+    with open(os.path.join(HERE, 'slope', name+'.json')) as file:
+        return json.load(file)
+
+
+def bubble_ok(row):
+    b = row['bubble']
+    return (b['out'] < b['top'] < b['far'] < b['sky'] and b['crossings'] == 1
+            and b['join_error'] < 1e-8 and b['constraint_error'] < 1e-8 and b['action_error'] < 1e-7
+            and near(row['leak'], b['rarity']/row['M2'], 1e-9) and 0 < b['rarity'] < b['hawking_moss'])
+
+
+def radial_ok(r):
+    return (r['nodes'] == 1 and r['lowest'][0] < 0 < r['lowest'][1] and
+            r['min_Q'] > 0 and r['max_change'] < 1e-4)
+
+
+def modes_ok(data, row):
+    inputs = dict(data['input'])
+    return (inputs.pop('out') == row['bubble']['out'] and all(row[k] == v for k, v in inputs.items())
+            and max(data['checks'].values()) < 1e-5 and max(map(abs, data['residuals'].values())) < 3e-4
+            and len(data['scalar_over_power_law']) == 6)
+
+
+def matched_ok(row):
+    return (max(map(abs, row['log_residuals'])) < 1e-4 and bubble_ok(row)
+            and near(sum(row['radiation'].values()), row['dark'], 5e-6)
+            and near(row['leftover'], factor*row['dark']/row['heat'], 1e-9))
+
+
+factor = 4/7*(11/4)**(4/3)*3.909**(4/3)*106.75**(-1/3)
+baseline = fits['DES-Dovekie', 'fading curved']
+check('baseline parameters from the saved distance fit', 'DES-Dovekie, standard radiation',
+      all(near(sl['fit'][k],v,1e-8) for k,v in zip(('h','curve','lam','w'),
+          (baseline['x'][0],baseline['x'][3],baseline['x'][4],baseline['w0']))))
+radial = saved_field('radial')
+check('regular single crossing and fitted backgrounds', f"{len(runs)} cases, B = {one['leak']:.4g} at the reference",
+      len(runs) == 9 and all(map(matched_ok, runs.values())) and one['bump']['height'] == .01, 'A bump 1% high')
+check('one negative radial mode under the chosen reduction', f"minimum Q = {min(r['min_Q'] for r in radial.values()):.4f}",
+      radial.keys() == runs.keys() and all(radial_ok(radial[k]) and
+      radial[k]['inputs'] == [r[t] for t in ('alpha','g','M2','bump')]+[r['bubble']['out']] for k,r in runs.items()))
 check('tilt of the ripples', f"{one['tilt']:.4f}", round(one['tilt'], 3) == .967 and abs(one['tilt']-.969) < .004, 'Our slope, further down, gives 0.967', 'They come out at 0.967 and 0.0046')
 check('waves from the burst', f"{one['waves']:.4f}", round(one['waves'], 4) == .0046, 'waves near 0.0046 of the ripples’ power')
 kind = jolt['push']/(jolt['gravitational_waves']/2)
-check("the push's own ripples over each kind of gravitational wave", f'{kind:.0f} times', round(kind, -1) == 50, 'about 50 times stronger than each kind of gravitational wave')
+check("the push's own ripples over each kind of gravitational wave", f'{kind:.1f} times', round(kind) == 53, 'about 53 times the energy of each kind of gravitational wave')
+conv = jolt['convergence']
+check('finite band and extended band', f"{conv[-2]['dark']:.6f} vs {conv[-1]['dark']:.6f}",
+      len(conv) == 6 and conv[-1]['kmin'] < conv[-2]['kmin'] and near(conv[-2]['dark'],one['dark'],5e-6)
+      and all(near(conv[-1][k],conv[-2][k],2e-4) for k in ('waves','push')))
+check('heat needed at the chosen radiation boundary', f"{jolt['need']:.3f}",
+      near(factor,jolt['conversion'],1e-12) and near(factor*one['dark']/.3, jolt['need'],1e-8)
+      and near(one['leftover'],.3,1e-8) and round(jolt['need'],2) == 77.23)
 heat = sl['heating']
 xi = [q['enough'] for q in heat]
 over = [q['leftover'][0] for q in heat]
-check('how strongly the Higgs field has to feel the bending of space, against 2', ', '.join(f'{x:.1f}' for x in xi), min(xi) > 4 and heat[0]['xi'][0] == 2, 'more than twice as strongly as the published version')
-check('the same in the list of gaps', f'{xi[0]:.1f}, and {min(xi):.1f} to {max(xi):.1f}', (round(xi[0], 1), round(min(xi), 1), round(max(xi), 1)) == (5.5, 4.5, 7.3), 'ξ of about 5.5 or more', 'from 4.5 to 7.3', page=GAPS)
-check('leftover radiation with the published heating', f'{min(over):.0f} to {max(over):.0f}', (round(min(over)), round(max(over))) == (8, 37), '8 to 37 with the published heating', page=GAPS)
-check('light takes over at', f"{one['heat_GeV']:.1e} GeV", round(one['heat_GeV']/1e7) == 2 and one['heat_GeV'] > 1e9*.004, '2 × 10⁷ GeV, billions of times more than it takes', page=GAPS)
-wide = runs['a bump ten times taller and five times wider']['largest']['2']
-check('largest ripples, narrow bump and wide bump', f"{100*max(abs(v-1) for v in one['largest'].values()):.1f}% and {100*(1-wide):.0f}% weaker", max(abs(v-1) for v in one['largest'].values()) < .02 and round(20*(1-wide)) == 9, 'change by less than 2%', 'the largest are 45% weaker', page=GAPS)
-check('expansion when the free fall starts, for the top quark limit', f"{one['H_fall_GeV']:.0e} GeV", 3e11 < one['H_fall_GeV'] < 3e12, 'weighs less than about 171.5 GeV')
+check('estimated Hartree thresholds', ', '.join(f'{x:.1f}' for x in xi),
+      (round(xi[0],1), round(min(xi),1), round(max(xi),1)) == (5.8,4.8,7.8) and
+      all(q['xi'][0] == 2 and q['leftover'][-1] < .3 < q['leftover'][0] for q in heat),
+      'at ξ = 5.8','range from 4.8 to 7.8', page=GAPS)
+check('extra radiation at ξ = 2 on this background', f'{min(over):.0f} to {max(over):.0f}',
+      (round(min(over)),round(max(over))) == (10,48), '10 to 48 at ξ = 2', page=GAPS)
+check('visible radiation equals kinetic energy', f"{one['heat_GeV']:.2e} GeV", round(one['heat_GeV']/1e7,2) == 2.35, '2.35 × 10⁷ GeV', page=GAPS)
+modes = saved_field('open_modes')
+check('open-space evolution and de Sitter test', f"{len(modes['runs'])} bumps",
+      modes['fit'] == sl['fit'] and modes['tensor_test'] < 1e-6 and len(modes['runs']) == 4 and
+      all(modes_ok(v,runs[k]) for k,v in modes['runs'].items()))
+narrow, wide = [modes['runs'][name]['scalar_over_power_law'][0] for name in ('just enough heating','a bump ten times taller and five times wider')]
+check('longest sampled primordial mode relative to power law', f'{narrow:.5f} and {wide:.5f}',
+      one['largest']['2'] > 1 and round(100*(1-narrow),1) == 1.6 and round(100*(1-wide)) == 47,
+      '1.6% below','47% below', page=GAPS)
+
+head('Classical heating and distance sensitivity')
+grid = saved_field('lattice')
+cases, tie = grid['cases'], grid['matched']
+ref = cases['reference']
+check('classical grid, finite heat proxy', f"{ref['heat']:.3f}, equivalent ΔN_eff = {ref['delta_neff']:.5f}",
+      all(one[k] == v for k,v in grid['background'].items()) and ref['params']['mt'] == 171.1 and
+      ref['params']['mh'] == 125.2 and ref['params']['xi'] == 8 and round(ref['delta_neff'],3) == .105
+      and near(factor*one['dark']/ref['heat'], ref['delta_neff'],1e-10), 'About 0.105 in one grid example at ξ = 8',page=GAPS)
+check('time, mesh, volume, seed and free-field controls', f"{len(cases)} cases",
+      len(cases) == 25 and abs(cases['free conformal']['heat']) < 1e-4 and
+      all(near(cases[k]['heat'],ref['heat'],.01) for k in ('finer','finest','half step','later')) and
+      all(near(cases[k]['heat'],ref['heat'],.08) for k in ('second seed','third seed','fourth seed','fifth seed','larger box','lower cutoff','higher cutoff'))
+      and near(cases['four fields finer']['heat'],cases['four fields']['heat'],.01)
+      and all(r['wronskian'] < 1e-5 and (r['stopped'] or r['balance_error'] < .005) for r in cases.values())
+      and abs(ref['nonminimal_late']/ref['heat']) < .005)
+check('dependence on mass inputs', 'stop at 172.5 and 171.3 GeV, outcome changes at higher Higgs mass',
+      all(cases[k]['stopped'] for k in ('mt 172.5','mt 171.3','mt 171.3 finer')) and
+      not cases['mt 171.3 higher Higgs']['stopped'] and not ref['stopped'],
+      'At a Higgs mass of 125.2 GeV, a top mass of 171.1 GeV gave a finite result', 'At 172.5 GeV the field grew')
+check('heat remeasured after matching the background', f"{tie['mismatch']:.3g} relative change",
+      matched_ok(tie['run']) and tie['lattice']['params'] == ref['params'] and
+      near(tie['lattice']['heat'],tie['run']['heat'],.001) and tie['mismatch'] < .001)
+sound = saved_field('sound')
+u0, u3 = sound['Union3'][0]['free'], sound['Union3'][-1]['free']
+check('conditional distance scan at ΔN_eff = 0 and 0.30', f"Union3 curvature {u0['Omega_k']:+.5f} to {u3['Omega_k']:+.5f}",
+      u0['Omega_k'] > 0 > u3['Omega_k'] and u3['extra'] == .3 and
+      all(abs(sound[k][0]['free']['chi2']-fits[k,'fading curved']['chi2']) < .0005 and
+          0 < sound[k][-1]['open_or_flat']['chi2']-sound[k][-1]['free']['chi2'] < 1 for k in ('Union3','none')),
+      'even the sign of the best fit for the curve could change')
+
+window = saved_field('window')
+scan = window['cases']
+def range_at(mt):
+    return [x['params']['xi'] for x in scan if x['params']['mt']==mt and not x['stopped'] and x['delta_neff'] < .3]
+
+
+check('four-component grid at 125.2 GeV', f"ξ passing energy target at top input 171.3 GeV {range_at(171.3)}",
+      window['background'] == grid['background'] and len(scan) == 27 and len(window['repeat']) == 11 and
+      range_at(171.2) == [5.,5.5,6.,6.5,8.] and range_at(171.3) == [5.,5.5,6.] and
+      sum(r['stopped'] and r['params']['mt']==172.5 for r in scan) == 9 and
+      all(r['params']['nc']==4 and r['params']['mh']==125.2 and
+          (r['stopped'] or near(factor*one['dark']/r['heat'],r['delta_neff'],1e-9)) for r in scan),
+      'all nine couplings tested at 172.5 GeV',page=GAPS)
+variation = [r for r in scan+window['repeat'] if r['params']['mt']==171.3 and r['params']['n']==48 and r['params']['end']==2.8]
+failures = [sum(r['stopped'] for r in variation if r['params']['xi']==x) for x in (5.,5.5,6.,6.5)]
+check('stops among three seeds at ξ = 5, 5.5, 6, 6.5', failures, failures == [0,0,1,3])
+
+
+def consistent(data):
+    row, field, fit = data['run'], data['field'], data['fit']
+    return (matched_ok(row) and not field['stopped'] and data['history'][-1]['error'] < .001
+            and near(row['leftover'],fit['extra'],.001) and near(field['delta_neff'],fit['extra'],.001)
+            and near(row['heat'],field['heat'],.001) and near(row['h'],fit['h'],.0003)
+            and near(row['curve'],fit['Omega_k'],.0003) and near(row['lam'],fit['slope'],.0003)
+            and modes_ok(data['modes'],row) and radial_ok(data['radial']))
+
+
+coupled = saved_field('feedback')
+check('feedback on the late fits, extra radiation', {k:round(d['run']['leftover'],4) for k,d in coupled.items()},
+      set(coupled) == {'Union3 1','Union3 4','none 1'} and all(map(consistent,coupled.values()))
+      and all(v['run']['curve'] > 0 for v in coupled.values()))
+full = coupled['Union3 4']['run']
+check('Union3 and four real components, ξ = 8', f"n_s = {full['tilt']:.5f}, r = {full['waves']:.5f}, Ω_k = {full['curve']:.5f}",
+      [round(full[k],5) for k in ('tilt','waves','curve')] == [.96711,.00292,.00267] and round(full['leftover'],4)==.0258,
+      '0.0258','0.96711','0.00292','0.00267', page=GAPS)
+
+retest = saved_field('repeat')
+candidate = retest['5.0']
+check('Union3 retest at 171.3 GeV and ξ = 5', f"ΔN_eff = {candidate['run']['leftover']:.4f}",
+      consistent(candidate) and candidate['field']['params']['mt']==171.3 and candidate['field']['params']['xi']==5.
+      and round(candidate['run']['leftover'],4)==.1116 and
+      all(not r['stopped'] and r['delta_neff'] < .3 for r in candidate['repeat'][:3]) and candidate['repeat'][3]['stopped'],
+      'ξ = 5 converged at ΔN_eff = 0.1116',page=GAPS)
+check('first Union3 updates at higher coupling', 'growth stop at ξ = 5.5 and 6',
+      all(retest[k]['field']['stopped'] and not retest[k]['history'] and
+          matched_ok(retest[k]['run']) and len(retest[k]['repeat'])==4 and all(r['stopped'] for r in retest[k]['repeat']) for k in ('5.5','6.0')))
 
 head('One dial, two ends')
 lam = prof['lambda']

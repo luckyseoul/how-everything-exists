@@ -82,8 +82,10 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Dark Energy Survey, 2026](https://arxiv.org/abs/2605.27221): a changing push at 3.0 sigma with everything combined.
 - [Popovic and co-authors, 2025](https://arxiv.org/abs/2511.07517): recalibrated supernovae bring that hint from 4.2 sigma down to 3.2.
 - [Gialamas and co-authors, 2025](https://arxiv.org/abs/2506.21542): strong evidence that dark energy is fading now, weaker evidence that it ever grew.
-- [Kallosh and co-authors, 2026](https://arxiv.org/abs/2608.19781): one field for the burst and dark energy. Our slope is theirs with a bump added. They count the push’s own ripples as no stronger than gravitational waves, and on the real slope they’re about 50 times stronger.
-- [Linde, 1998](https://arxiv.org/abs/hep-ph/9807493): the first one-field slope with a working bubble at the top. The bump is his.
+- [Kallosh and co-authors, 2026](https://arxiv.org/abs/2608.19781) give the Exp II slope for the burst and dark energy. We add the bump. Our calculation of scalar radiation uses the full transition on this example.
+- [Linde, 1998](https://arxiv.org/abs/hep-ph/9807493) used a barrier for one-field open inflation. Here we test both a Gaussian bump and one with longer skirts.
+- [Rajantie and Stopyra](https://arxiv.org/abs/1707.09175) discuss competing decay paths. [Koehn, Lavrelashvili and Lehners](https://arxiv.org/abs/1504.04334) give the radial fluctuation equations and their limits.
+- [Garriga and co-authors](https://arxiv.org/abs/astro-ph/9811257), [White, Zhang and Sasaki](https://arxiv.org/abs/1407.5816) and [Handley](https://arxiv.org/abs/1907.08524) supply the continuum states, evolution and normalization for the [open-space test](slope/open_modes.md).
 - [Akrami and co-authors, 2017](https://arxiv.org/abs/1712.09693): one dial sets both the burst’s waves and how dark energy behaves late on.
 - [Zhumabek, Denissenya and Linder, 2023](https://arxiv.org/abs/2306.03154): works out that link in full, so finding neither end would rule the model out.
 - [Borys, Masias and Scalisi, 2026](https://arxiv.org/abs/2606.02701): today’s fade rate puts the dial close to 1, where theory likes it.
@@ -96,7 +98,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Kessler and co-authors, 2026](https://arxiv.org/abs/2606.05853): a free-form reading of the data still shows a past hump.
 - [Omori and co-authors, 2026](https://arxiv.org/abs/2608.31136): a sharper map brings both hints down to about 2 sigma.
 - [Jing, Alestas and Kuroyanagi, 2026](https://arxiv.org/abs/2605.00735): the simplest one-push models leave too many gravitational waves.
-- [Eröncel and co-authors, 2025](https://arxiv.org/abs/2501.17226): after a burst like this the push’s own ripples act as extra radiation, so its free fall can only last about 10 stretches of 2.7. Ours needs strong heating to end it in time.
+- [Eröncel and co-authors, 2025](https://arxiv.org/abs/2501.17226) find that the field’s own ripples can end the free fall. Their roughly ten e-fold limit depends on the short-scale power. See their Figure 2 for different assumptions.
 - [Li and co-authors, 2026](https://arxiv.org/abs/2601.07361): dark matter and dark energy trading energy fits as well or better.
 - [Zhang, 2026](https://arxiv.org/abs/2612.04947): a review that says a changing dark energy hasn’t been detected yet.
 - [Cai and Wang, 2026](https://arxiv.org/abs/2606.20434): space near us seems to be spreading faster than this picture allows.
@@ -133,7 +135,7 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 - [Jiang and co-authors, 2024](https://arxiv.org/abs/2407.18047): with some data the cap drops below 0.05, and it gets tighter if dark energy can only fade.
 - [Rodrigues and co-authors, 2025](https://arxiv.org/abs/2503.00126): for a push that starts out steady and then fades, the cap is 0.071.
-- [Laverda and Rubio, 2024](https://arxiv.org/abs/2402.06000): a Higgs field that does the heating can tip over for good. At our burst’s energy, that takes a top quark lighter than about 171.5 GeV to prevent.
+- [Laverda and Rubio, 2024](https://arxiv.org/abs/2402.06000) test Higgs stability. We use their approximate running self-interaction in a different expansion history. Transferring a single mass cutoff between them is unjustified.
 - [ATLAS and CMS, 2024](https://arxiv.org/abs/2402.08713): the top quark weighs 172.5 ± 0.3 GeV, measured directly. [CMS, 2019](https://arxiv.org/abs/1904.05237) gets 170.5 ± 0.8 by a less direct method.
 - [CMS Collaboration, 2026](https://arxiv.org/abs/2612.33371): the LHC looked for the same matching pairs and didn’t find them.
 - [Machado and Pinheiro, 2026](https://arxiv.org/abs/2611.13629): the ordering hint comes from small preferences that partly disagree.

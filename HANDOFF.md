@@ -2,6 +2,18 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026, single-field audit and three-dimensional heating
+
+**Status is open.** This entry supersedes the six-target and top-mass claims in the earlier night entry. Codex reproduced Claude’s original nine trajectories before changing them. Run the [updated sequence](slope/README.md) to regenerate the saved outputs. The private Claude document and Word copy have not been synchronized.
+
+- All nine revised bubbles have a regular crossing and one negative mode in the radial reduction tested. The narrow bump gives a 1.6% deficit on the longest sample in open space. It gave an excess in the earlier approximation. These samples are primordial powers.
+- The wider mode band and consistent entropy count raise the reference heat needed for ΔN_eff = 0.30 from 60.66 to 77.23. The reference is set to the boundary. The grid examples estimate the heat separately.
+- A [three-dimensional scan](slope/lattice.md) with running Higgs interaction found no completed trajectory at a top input of 172.5 GeV among nine couplings. The stop detects excessive growth. It does not prove vacuum decay.
+- At 171.1 GeV and ξ = 8 the [Union3 iteration](slope/sound.md) with four components gives ΔN_eff = 0.0258, Ω_k = +0.00267 and r = 0.00292. It assumes complete conversion to heat. The iteration uses the original three-number sky prior with a rescaled sound horizon and fixed recombination and drag redshifts at each pair of matter densities. DES-Dovekie enters through the original saved fit.
+- At 171.3 GeV, three initial candidates met the energy test on the original background with seed 73. Only ξ = 5 converged in the Union3 retest. On that solution ΔN_eff = 0.1116, Ω_k = +0.00153 and r = 0.00261. Two other seeds and a finer grid also finish on that background. Both stronger couplings hit the stop on the first update.
+
+**Next test.** Track particle production, energy transfer and stability including gauge and fermion interactions. Then recompute recombination, propagate the open spectra and fit the sky and distances together. Compare the top inputs with measurements in a consistent mass convention. The old standard-radiation fit alone cannot establish agreement.
+
 ## December 25, 2026, follow-up review of a7d67cf
 
 Claude had already corrected the force ratio, expanded the floor scan and widened the tensor range. Codex retained those changes. The no-boundary comparison concerns assumed states. The first ten archived rows are ordinary relative to later blocks. The old 8 sigma comparison used the wrong reference scatter for random bits. Neither that null nor strict file ordering was tested.
