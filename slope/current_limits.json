@@ -1,0 +1,257 @@
+{
+ "48": {
+  "early": {
+   "number": 25.241592243137617,
+   "fd_distance": 0.5988587940744333,
+   "light_energy": 88.03752479541079,
+   "peak_f": 0.9144575364876923,
+   "mD": 1.1271032117958562,
+   "mean_p": 3.487709663969859,
+   "rms_shift_over_mean_p_D": 0.4316635224470907,
+   "mean_p_D": 3.005278714650075,
+   "mD_over_mean_p_D": 0.37504115884542594,
+   "susceptibility_below_mD": 0.07213778053847006,
+   "susceptibility_below_3mD": 0.6155868081230316,
+   "charge_limit_number": 6.941437866862845,
+   "charge_limit": 6.931364211143419,
+   "collective": 14.134882506726935,
+   "energy_limit_number": 18.964504973044477,
+   "energy_limit": 18.90950101728388,
+   "rms_over_limit": 0.8645817559667223
+  },
+  "late": {
+   "number": 25.237390467631755,
+   "fd_distance": 0.5988502019128965,
+   "light_energy": 88.03361825999357,
+   "peak_f": 0.914485910411465,
+   "mD": 1.1268728352737356,
+   "mean_p": 3.488158354859924,
+   "rms_shift_over_mean_p_D": 0.8508650190112971,
+   "mean_p_D": 3.006007160947317,
+   "mD_over_mean_p_D": 0.3748736363351215,
+   "susceptibility_below_mD": 0.07208687070289249,
+   "susceptibility_below_3mD": 0.6154118703512593,
+   "charge_limit_number": 6.9402823785987335,
+   "charge_limit": 6.940181300867646,
+   "collective": 54.92319539991142,
+   "energy_limit_number": 18.965944117331155,
+   "energy_limit": 18.96539168429314,
+   "rms_over_limit": 1.7017548222470558
+  },
+  "local": {
+   "energy_X": 12.68309001260939,
+   "energy_Y": 42.2401053873021,
+   "centered_energy": 33.93545309214123,
+   "bad_sites": 0.2146900318287037,
+   "bad_links": 0.38591097608024694,
+   "strong_sites": 0.8656231915509259,
+   "max_charge_over_limit": 2.5421548671870777,
+   "max_link_over_limit": 3.4541631087015174,
+   "min_number_outgoing": 33.70810168159031,
+   "min_number_center": 26.96339604463154,
+   "min_energy_volume": 119.21500312591517,
+   "min_energy_center": 106.1722580337995,
+   "min_energy_staggered": 196.80087320334175,
+   "k_charge": 3.701090573067076,
+   "k_current": 3.6639254252053,
+   "k_electric": 3.5874525289902124
+  },
+  "history": {
+   "global_limit": {
+    "first": 2.9225482389864523,
+    "persistent": 2.9225482389864523
+   },
+   "site_limit": {
+    "first": 2.486208411259157,
+    "persistent": 2.486208411259157
+   },
+   "one_link_limit": {
+    "first": 1.2146693167716434,
+    "persistent": 2.466120025998104
+   },
+   "early": {
+    "x": 2.8000443649132043,
+    "light": 88.03748381754593,
+    "collective": 14.140374303577946,
+    "max_site_ratio": 2.2701665306304295,
+    "max_link_at_least": 2.135842163292305
+   }
+  },
+  "comparison": {
+   "total": 278.77481017305115,
+   "allowed_remainder": 19.565155421776687,
+   "bookkeeping_release": 35.358039978134734,
+   "excess_over_isotropic_limit": 35.95780371561828
+  }
+ },
+ "24": {
+  "early": {
+   "number": 23.61598190382602,
+   "fd_distance": 0.587193995430868,
+   "light_energy": 81.46402927780986,
+   "peak_f": 0.9199811064850606,
+   "mD": 1.0987619594859659,
+   "mean_p": 3.4493243302406498,
+   "rms_shift_over_mean_p_D": 0.3852223643244928,
+   "mean_p_D": 2.95865386899073,
+   "mD_over_mean_p_D": 0.3713722551333052,
+   "susceptibility_below_mD": 0.06941202788383562,
+   "susceptibility_below_3mD": 0.6018179518814352,
+   "charge_limit_number": 6.494395023552157,
+   "charge_limit": 6.481518024961466,
+   "collective": 10.368672386048097,
+   "energy_limit_number": 17.467879057442477,
+   "energy_limit": 17.398677582851292,
+   "rms_over_limit": 0.7719753910103045
+  },
+  "late": {
+   "number": 23.605438100502987,
+   "fd_distance": 0.5871193118255222,
+   "light_energy": 81.44338315147535,
+   "peak_f": 0.9200096950677631,
+   "mD": 1.098386037636986,
+   "mean_p": 3.4500842069985347,
+   "rms_shift_over_mean_p_D": 0.8024722584471565,
+   "mean_p_D": 2.959357558450992,
+   "mD_over_mean_p_D": 0.37115692035940095,
+   "susceptibility_below_mD": 0.06944498364811598,
+   "susceptibility_below_3mD": 0.6015461953336106,
+   "charge_limit_number": 6.491495477638322,
+   "charge_limit": 6.491477923187986,
+   "collective": 44.985190257413834,
+   "energy_limit_number": 17.464232915817632,
+   "energy_limit": 17.464138461590277,
+   "rms_over_limit": 1.6049488570336694
+  },
+  "local": {
+   "energy_X": 10.81114837380548,
+   "energy_Y": 34.174041883608915,
+   "centered_energy": 29.33353535954194,
+   "bad_sites": 0.1847511574074074,
+   "bad_links": 0.3246527777777778,
+   "strong_sites": 0.8383246527777778,
+   "max_charge_over_limit": 2.175611096802653,
+   "max_link_over_limit": 2.662331898042949,
+   "min_number_outgoing": 29.77144435280429,
+   "min_number_center": 24.442467324126827,
+   "min_energy_volume": 100.90943491989874,
+   "min_energy_center": 93.22067795662691,
+   "min_energy_staggered": 161.2739833770034,
+   "k_charge": 5.327021925501628,
+   "k_current": 5.278747039427215,
+   "k_electric": 4.88587531199313
+  },
+  "history": {
+   "global_limit": {
+    "first": 2.988173546041812,
+    "persistent": 2.995337185879617
+   },
+   "site_limit": {
+    "first": 2.6376655396053197,
+    "persistent": 2.645908310262659
+   },
+   "one_link_limit": {
+    "first": 1.2638466582209296,
+    "persistent": 2.6297539129402856
+   },
+   "early": {
+    "x": 2.8000443649132043,
+    "light": 81.46408461384256,
+    "collective": 10.37061799434192,
+    "max_site_ratio": 1.6596613886745173,
+    "max_link_at_least": 2.017276865711171
+   }
+  },
+  "comparison": {
+   "total": 268.6089364548057,
+   "allowed_remainder": 18.59937913254073,
+   "bookkeeping_release": 26.385811124873104,
+   "excess_over_isotropic_limit": 27.521051795823556
+  }
+ },
+ "16": {
+  "early": {
+   "number": 23.441544611744433,
+   "fd_distance": 0.5941245147975646,
+   "light_energy": 80.60284873743615,
+   "peak_f": 0.9135583208417231,
+   "mD": 1.0958926780048501,
+   "mean_p": 3.4380222244585763,
+   "rms_shift_over_mean_p_D": 0.4957649100454522,
+   "mean_p_D": 2.952198516064407,
+   "mD_over_mean_p_D": 0.37121239376063064,
+   "susceptibility_below_mD": 0.06977073471741137,
+   "susceptibility_below_3mD": 0.5998863002009341,
+   "charge_limit_number": 6.446424768229719,
+   "charge_limit": 6.442236370582936,
+   "collective": 17.009178987976227,
+   "energy_limit_number": 17.301023304262383,
+   "energy_limit": 17.278548823527416,
+   "rms_over_limit": 0.9921744597666771
+  },
+  "late": {
+   "number": 23.43788237733311,
+   "fd_distance": 0.5940374554205293,
+   "light_energy": 80.58928571035372,
+   "peak_f": 0.9135862848121935,
+   "mD": 1.0957289384500597,
+   "mean_p": 3.4383622086045245,
+   "rms_shift_over_mean_p_D": 0.8838481306772746,
+   "mean_p_D": 2.952619546762905,
+   "mD_over_mean_p_D": 0.37110400479850464,
+   "susceptibility_below_mD": 0.06977973461584543,
+   "susceptibility_below_3mD": 0.599769587360608,
+   "charge_limit_number": 6.445417653766606,
+   "charge_limit": 6.445400367729515,
+   "collective": 54.06063671368943,
+   "energy_limit_number": 17.300787410510893,
+   "energy_limit": 17.300694612288055,
+   "rms_over_limit": 1.7677010021714723
+  },
+  "local": {
+   "energy_X": 12.511182933031604,
+   "energy_Y": 41.549453780657636,
+   "centered_energy": 33.40978091349896,
+   "bad_sites": 0.2490234375,
+   "bad_links": 0.42138671875,
+   "strong_sites": 0.89404296875,
+   "max_charge_over_limit": 2.0662513842008146,
+   "max_link_over_limit": 2.8397306048542066,
+   "min_number_outgoing": 32.58185126812771,
+   "min_number_center": 26.034039742916207,
+   "min_energy_volume": 113.6646720451643,
+   "min_energy_center": 101.17445165515379,
+   "min_energy_staggered": 187.59246080161537,
+   "k_charge": 3.7157741489291167,
+   "k_current": 3.6765483355683926,
+   "k_electric": 3.608773163361605
+  },
+  "history": {
+   "global_limit": {
+    "first": 2.835154624858825,
+    "persistent": 2.835154624858825
+   },
+   "site_limit": {
+    "first": 2.6440882908706724,
+    "persistent": 2.650879470798483
+   },
+   "one_link_limit": {
+    "first": 1.2602308223359884,
+    "persistent": 2.6306912164364915
+   },
+   "early": {
+    "x": 2.8000443649132043,
+    "light": 80.6042307737594,
+    "collective": 17.010767167090513,
+    "max_site_ratio": 1.7316238742242667,
+    "max_link_at_least": 1.7628375122511808
+   }
+  },
+  "comparison": {
+   "total": 262.43005666267993,
+   "allowed_remainder": 18.012374437945294,
+   "bookkeeping_release": 36.048262275744136,
+   "excess_over_isotropic_limit": 36.75994210140138
+  }
+ }
+}

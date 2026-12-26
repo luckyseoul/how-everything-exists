@@ -32,7 +32,7 @@ Two proposed additions to the known physics are one push that fades, and three p
 | [AGENTS.md](AGENTS.md) | House rules for anyone, or any AI, working in this repo |
 | `check.py` | Checks calculations and compares saved fit results with the text |
 | `fits/` | Dark energy and the curve of space, fitted to public data |
-| [slope/](slope/README.md) | One field from the bubble to today, with every test it has been through. Start with the [two candidate settings](slope/weak.md), [particle production](slope/fermions.md) and [scattering](slope/scatter.md) |
+| [slope/](slope/README.md) | One field from the bubble to today, with every test it has been through. Start with the [two candidate settings](slope/weak.md), [particle production](slope/fermions.md), [scattering](slope/scatter.md) and [the weak current](slope/dissipation.md) |
 | `first-tries/` | The first archived runs of 200 circuits score much like later ones |
 | `scan/` | The 281 paper searches, the 14,757 papers they found, and a script that finds new ones |
 | `figures/`, `graphic/` | The drawings, and the code that makes them |

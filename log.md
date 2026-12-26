@@ -124,3 +124,7 @@ Nick asked Codex to test production and screening on Claude’s two settings. [Q
 ## December 25, 2026, can collisions make enough heat?
 
 Nick asked Codex to try particle scattering at ξ = 4.5. The [gas calculation](slope/scatter.md) reaches 94.9% in one run and 81.9% with tighter Higgs scattering cuts. Following the fields longer puts more energy into weak currents. In the large box even complete conversion of everything else would require those currents to release at least 64.4% of their energy. A trial release rate can do it. We have yet to derive that rate for the actual fields. The 171.3 GeV candidate stays open.
+
+## December 25, 2026, can the particles carry the current?
+
+Nick asked Codex to derive the weak current loss rate at ξ = 4.5 and see whether the missing 64.4% can return. [Hard collisions](slope/dissipation.md) can do it in a simplified gas. On the moving grid the fields feed the current while it dissipates. More importantly, the light particles [cannot carry the assigned charge and current](slope/current_limits.md) at the assumed density and distribution. That invalidates the use of this energy store to predict the heat yield. The 171.3 GeV candidate remains open.

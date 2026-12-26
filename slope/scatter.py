@@ -135,14 +135,14 @@ class Gas:
         return dict(x=float(self.x(eta)),eta=eta,**r)
 
 
-def solve(name,grid=48,rtol=1e-7,**kwargs):
-    g=Gas(grid=grid,**kwargs)
+def solve(name,grid=48,rtol=1e-7,gas_class=Gas,onset=9.,release_budget=False,**kwargs):
+    g=gas_class(grid=grid,**kwargs)
     t=np.r_[0.,np.geomspace(1.e-2,g.dt,501)]
     start=0.
     y0=g.y
     pre=None
-    if g.scales[-1]>0:
-        start=brentq(lambda v:g.x(v)-9.,0,g.dt)
+    if g.scales[-1]>0 and onset>g.x(0.)+1.e-10:
+        start=brentq(lambda v:g.x(v)-onset,0,g.dt)
         saved=g.scales[-1]
         g.scales[-1]=0.
         pre=solve_ivp(lambda _,y:g.call(y),(0.,start),g.y,method='BDF',
@@ -188,6 +188,16 @@ def solve(name,grid=48,rtol=1e-7,**kwargs):
                 thermal=crossing(.01),strict=crossing(.001),energy_error=err,
                 min_number=check.min(),min_f=lower,max_pauli=pauli,nfev=sol.nfev+(pre.nfev if pre else 0),
                 njev=sol.njev+(pre.njev if pre else 0))
+    if release_budget:
+        # The measured charge/current/electric sector after static subtraction.
+        # Other reservoirs are disregarded only for this necessary test.
+        def surplus(v):
+            return state(v)[-1]*g.energy[-1]+g.locked-(1-g.minimum)*g.E
+        if surplus(start)>0 and surplus(g.dt)<0:
+            when=brentq(surplus,start,g.dt)
+            result['release']=g.diagnostic(state(when),when)
+        else:
+            result['release']=None
     result['extra_if_gas_thermal']=slope.LEFTOVER*(D/g.E+1-rows[-1]['gas'])/rows[-1]['gas']
     if name in ('hard','drift48','late48','contact'):
         track=[]

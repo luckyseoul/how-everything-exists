@@ -166,6 +166,16 @@ Scattering and a common gas at ξ = 4.5
   ok   delayed switch, current held or released: [0.803, 0.8325, 0.794]
   ok   48³, minimum fraction of stored current energy needed: 64.38%
 
+Weak charge and current at ξ = 4.5
+  ok   split charge and current, gauge and energy checks: [12.683, 42.24]
+  ok   48³, collective energy and isotropic capacity: [54.92, 18.97]
+  ok   angular collision response, rate per conformal time: 0.000528676
+  ok   Gauss constraint, static energy and active oscillators: 0.8938
+  ok   conditional 48³ heat shares with the drive removed, percent: [95.45, 99.68, 93.55]
+  ok   expanding grid with the hard collision term, cumulative transfer: [4.225, 2.741, 3.594]
+  ok   matched starts, fraction lost by x = 4.5: {'held': -0.12, 'fixed': 0.3216, 'tight': 0.2436, 'dynamic': 0.184, 'free': -0.1274}
+  ok   screening work paid after the switch, net release in percent: {'base': 17.78, 'tight': 11.73, 'control': -12.52}
+
 One dial, two ends
   ok   gravitational waves from the fade rate: 0.0031 to 0.0094, best 0.0046
   ok   the same from the slope itself: 0.0031 to 0.0090

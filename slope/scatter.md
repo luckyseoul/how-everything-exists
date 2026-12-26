@@ -4,6 +4,8 @@
 
 In the first 48³ test the gas passes 93% at $x=10.12$, before radiation takes over at $x=11.62$. Here $x$ counts factors of $e$ in the expansion since the end of inflation. Two changes can reverse the answer. One is to keep only harder collisions that can drain the Higgs. The other is to run the field calculation longer before switching to the gas.
 
+**Later check.** [Splitting the charge and current](dissipation.md) revealed a problem with both switch times. The simulated particles cannot carry the inferred response under the assumptions used here. The percentages below are conditional gas calculations. Do not take them as a prediction of the heat yield.
+
 ## What would count?
 
 Use the [previous budget](fermions.md) for extra radiation. Let $E$ be the energy in fields and particles at the switch, $D=7.645$ the separate wave energy and $f$ the fraction of $E$ that becomes ordinary heat. All are comoving. Assume that whatever stays out of the gas redshifts like radiation and never shares the heat. With the entropy factor $C$ from [slope.py](slope.py),

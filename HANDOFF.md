@@ -2,6 +2,17 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 25, 2026, weak current at ξ = 4.5
+
+**Open.** Nick asked Codex whether collisions can return the missing 64.4% for the 171.3 GeV candidate. [The calculation](slope/dissipation.md) finds a fast hard collision rate for a small current. The large current on the grid is outside the approximation. Keep the sky results conditional.
+
+- **What changed.** [Separating charge from current](slope/moment_grid.md) gives 12.68 and 42.24 energy units on 48³ at 3.4. If charge energy stays fixed the current has to give up 83.7%. At the saved spectrum the initial loss rate of a small current from an electric impulse is 0.000529 per unit of conformal time. It depends on which particles carry the current.
+- **Gas test.** With driving removed the [12 gas continuations](slope/recovery.json) pass. Holding charge energy fixed gives 95.45% in the gas at equality in the reference case. The static electric response test gives 99.68%. These are conditional on the starting energy and the gas model.
+- **Moving fields.** On 16³, switch collisions on after 3.4 and follow the fields through 4.5. [Paying for the change in screening](slope/screening_cost.json) leaves 17.8% net release. Holding screening fixed gives 32.2%. The fields keep supplying energy. These runs stop before radiation takes over.
+- **What fails.** [At fixed isotropic density](slope/current_limits.md) the particles can carry at most 18.97 of the 54.92 units assigned to charge and current. Local violations already occur by 2.8. We cannot call the excess heat.
+- **Next.** Replace the response before local failure with transport that evolves both the particle distribution and its weak charge. Enforce exclusion, Gauss’s law and energy exchange. Test the short waves with finer spacing. [Reproduction instructions](slope/dissipation.md#reproduce) include both the field runs and the gas tests.
+- **Documents.** The fit and top mass limit are unchanged. The separate live document, graphic and Word file were left unchanged.
+
 ## December 25, 2026, scattering at ξ = 4.5
 
 **Still open.** Nick asked Codex to test the 93% requirement for the 171.3 GeV candidate. [The six-group gas](slope/scatter.md) passes in some runs. Keep the sky results conditional. We did not change the fit or the mass limit.

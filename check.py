@@ -787,6 +787,126 @@ def check_scattering():
 
 check_scattering()
 
+
+def check_dissipation():
+    head('Weak charge and current at ξ = 4.5')
+    grid, modes = saved_field('moment_grid'), saved_field('active_modes')
+    limits = saved_field('current_limits')
+    z, a = modes['48'], limits['48']
+    check('split charge and current, gauge and energy checks', [round(z[k],3) for k in ('X','Y')],
+          set(grid)==set(modes)==set(limits)=={'16','24','48'} and all(
+              max(r['checks'].values())<1.e-8 and r['xi']==4.5 and r['seed']==73
+              and near(r['final']['collective'],modes[k]['X']+modes[k]['Y'],1.e-9)
+              and near(r['needed_Y_if_X_held'],modes[k]['need_if_X_stays'],1.e-9)
+              and r['bounds']['mD']['max_Y']<.01 for k,r in grid.items())
+          and round(100*z['required'],1)==64.4 and round(100*z['need_if_X_stays'],1)==83.7)
+    def capacity(n):
+        q = limits[n]
+        r = saved_field('match_48') if n=='48' else saved_field('handoff_gas')[n]
+        h = r['light']['dp']
+        Q = .55/2*36*h**3/(2*math.pi**2)*sum(
+            (j*j+j+1/3)*min(f,1-f) for j,f in enumerate(r['light']['f']))
+        b = q['late']
+        return (near(b['energy_limit'],Q**2/(2*r['debye2']),1.e-9)
+                and b['energy_limit']<=b['light_energy']/4<b['collective']
+                and q['local']['min_number_center']>b['number']
+                and q['local']['min_energy_volume']>b['light_energy']
+                and q['history']['global_limit']['persistent']<3.4)
+    check('48³, collective energy and isotropic capacity',
+          [round(a['late'][k],2) for k in ('collective','energy_limit')],
+          all(capacity(n) for n in limits) and round(a['late']['energy_limit'],1)==19.0
+          and round(a['late']['collective'],1)==54.9 and a['history']['site_limit']['persistent']<2.8,
+          '54.9 units', 'at most 19.0')
+    angular, rates = saved_field('angular')['runs'], saved_field('weak_rate')
+    check('angular collision response, rate per conformal time', f"{rates['48']['eight']:.6g}",
+          len(angular)==15 and all(near(r['projection'],(8*r['direct']+r['cross'])/9,1.e-10)
+              and near(r['first_leg'],r['direct'],.005)
+              and all(0<=v['free_energy']<=v['current']<=1 for v in r['depths']) for r in angular.values())
+          and all(near(r['pair']*8,r['eight'],1.e-10) and r['relative_error']<.01 for r in rates.values())
+          and near(rates['48']['independent'],rates['48']['pair'],.001)
+          and near(rates['48']['eight'],.000528676,.0001)
+          and near(rates['48']['occupancy'],.00008085,.0001)
+          and near(rates['thermal_0.05']['pair'],angular['1.50 mean']['direct'],.0003))
+    check('Gauss constraint, static energy and active oscillators', round(z['static'],4),
+          all(max(r['gauss'],r['error'],r['residual'])<1.e-8
+              and near(r['nu_over_H'],r['nu']/r['q'],1.e-10)
+              and near(r['nu_GeV'],r['nu']*saved_field('weak')['settled']['4.5']['run']['H_end_GeV']*math.exp(-3.4),1.e-10)
+              and near(r['static'],r['static_X']+r['static_E'],1.e-9)
+              and near(r['static']+r['mobile'],r['electric']+r['X']+r['Y'],1.e-9)
+              and 0<r['static']<r['cap'] and near(r['nu'],rates[k]['eight'],1.e-10)
+              and near(r['required'],1-r['cap']/(r['X']+r['Y']),1.e-9)
+              for k,r in modes.items()))
+    results = saved_field('recovery')
+    rows = results['runs']
+    def budget(r):
+        inputs = r['inputs']
+        p = modes[str(inputs['grid'])]
+        E,S = r['E'],inputs['static']
+        reserve = p['mobile'] if inputs['mode']=='block' else p['Y']
+        return (r['release'] and r['strict'] and r['energy_error']<3.e-7
+                and r['min_f']>=-1.e-6 and r['max_pauli']<=1.00001
+                and near(E*r['initial']['reservoir'][2],reserve,1.e-8)
+                and near(S+E*r['release']['reservoir'][2],p['cap'],1.e-8)
+                and r['onset']<r['release']['x']<r['strict']['x']<r['end']['x']
+                and r['end']['overlap']>=r['minimum'] and r['extra_if_gas_thermal']<=.30
+                and all(near(v['gas']+sum(v['reservoir'])+S/E,1.,1.e-7)
+                        for v in (r['initial'],r['release'],r['thermal'],r['end'])))
+    check('conditional 48³ heat shares with the drive removed, percent',
+          [round(100*rows[k]['end']['gas'],2) for k in ('current','block','held_hardest')],
+          len(rows)==12 and results['jacobian']<1.e-7 and all(budget(r) for r in rows.values())
+          and round(100*rows['current']['end']['gas'],2)==95.45
+          and round(100*rows['block']['end']['gas'],2)==99.68
+          and all(abs(rows[k]['thermal']['x']-rows['block']['thermal']['x'])<.002
+                  for k in ('points','finer')))
+    live, extended, pair = map(saved_field,('live_current','current_long','current_pair'))
+    def end_heat(r):
+        return r['series'][-1]['heat']
+    check('expanding grid with the hard collision term, cumulative transfer',
+          [round(end_heat(live[n]),3) for n in ('16','24','48')],
+          len(live)==8 and len(extended)==4 and len(pair)==5
+          and all(r['gauss']<1.e-9 and r['residual']<1.e-10 and r['energy_error']<.003
+              and r['max_field']<1. and r['peak']<=1.0000001 and min(j['rate'] for j in r['series'])>=0
+              for d in (live,extended,pair) for r in d.values())
+          and end_heat(live['none'])==0 and near(live['none']['collective'],grid['16']['final']['collective'],1.e-10)
+          and near(end_heat(live['points']),end_heat(live['16']),.01)
+          and near(end_heat(live['time']),end_heat(live['16']),.02)
+          and near(end_heat(extended['time']),end_heat(extended['base']),.01)
+          and all(live[n]['collective']>live[n]['light']/4 for n in grid))
+    check('matched starts, fraction lost by x = 4.5', {k:round(r['fraction_lost'],4) for k,r in pair.items()},
+          all(all(abs(a[k]-b[k])<1.e-9 for a,b in zip(r['series'][:7],pair['held']['series'][:7]) for k in a)
+              and (not r['fixed'] or r['work']==0)
+              and near(r['fraction_lost'],1-r['collective']/r['series'][6]['collective'],1.e-8)
+              and abs(r['net']+r['refill']+r['work']-end_heat(r))<1.e-9
+              for r in pair.values()) and pair['dynamic']['work']>0 and pair['fixed']['work']==0)
+    paid = saved_field('screening_cost')
+    def balanced(r):
+        first,last = r['series'][6],r['series'][-1]
+        U = end_heat(r)
+        return (all(abs(a[k]-b[k])<1.e-9 for a,b in zip(r['series'][:7],pair['held']['series'][:7]) for k in a)
+                and abs(last['x']-4.5)<1.e-10 and first['heat']==0
+                and r['gauss']<1.e-9 and r['residual']<1.e-10 and r['pair_balance']<1.e-10
+                and r['peak']<=1.0000001 and r['max_field']<1. and r['energy_error']<.003
+                and abs(r['work'])<1.e-7 and abs(last['total']-first['total'])<.02
+                and abs(last['work']-first['work']-r['work'])<1.e-9
+                and abs(first['collective']-last['collective']-r['net'])<1.e-9
+                and abs(r['net']/first['collective']-r['fraction_lost'])<1.e-10
+                and abs(U+r['cost']-r['gross'])<1.e-9
+                and abs(U-r['net']-r['refill']-r['work'])<1.e-9)
+    check('screening work paid after the switch, net release in percent',
+          {k:round(100*r['fraction_lost'],2) for k,r in paid.items()},
+          set(paid)=={'control','base','tight'} and all(balanced(r) for r in paid.values())
+          and paid['control']['gross']==paid['control']['cost']==0
+          and all(0<r['cost']<r['gross'] and r['pair_work']<0 and r['partners']==8
+                  for r in (paid['base'],paid['tight']))
+          and paid['control']['net']<0<paid['tight']['net']<paid['base']['net']
+          and round(100*paid['base']['fraction_lost'],1)==17.8
+          and round(100*paid['tight']['fraction_lost'],1)==11.7
+          and round(paid['base']['gross']-paid['base']['cost'],2)==39.14
+          and paid['base']['fraction_lost']<z['required'] and paid['base']['cut']==4 and paid['tight']['cut']==9)
+
+
+check_dissipation()
+
 head('One dial, two ends')
 lam = prof['lambda']
 r = {}                                                # waves against ripples
