@@ -18,6 +18,7 @@ Newest first. Add an entry when you stop, saying what changed, what you learned,
 - **Space stays open.** The change of sign in the [distance scan](slope/sound.md) came from holding the three sky numbers fixed while adding radiation. [sky_shift.py](slope/sky_shift.py) works out how they move. `feedback.py` and `repeat.py` still hold them, because later files use their saved output.
 - **Two settled histories.** Distances, trajectory and heating were repeated until they agreed. Without retuning, they score −2.95 and +1.62 on Planck, DESI DR2 and Union3 against the best flat ΛCDM, and +7.29 and +12.33 on Planck alone. That's a pass and no more.
 - The framework, the list of gaps and the papers list are back in plain words, with Codex's corrections kept. The drawing no longer calls a black hole's leak measured.
+- The live document and Nick's Word copy match this version, the drawing included.
 
 **Soft spots**
 

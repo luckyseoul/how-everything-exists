@@ -10,7 +10,7 @@ Inside, a region lets go, and the parting itself makes the forces. What breaks l
 
 Light turns into matter, gravity gathers it, and within about ten billion years simple parts have built a living cell. Black holes take some of it partway back, and it ends patch by patch, when nothing is left within reach of anything else. In this picture ours is one universe among many, and the whole is far older than our 13.8 billion years.
 
-The model has two main proposed additions to known physics.
+Only two parts of the chain are new, in the sense that nobody has seen them yet:
 
 1. **One push that fades.** It drives the first burst, and what is left of it is dark energy.
 2. **Three partners for the neutrinos.** Two heavy ones tip the scale toward matter, and a much lighter third may be dark matter.
