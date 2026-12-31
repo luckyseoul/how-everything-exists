@@ -19,7 +19,7 @@ Newest first. Add an entry when you stop, saying what changed, what you learned,
 
 - **[Neutrinos holding the push up](fits/stopped.py).** The full equation, on all five data sets. With the curve left free it's 2.3 to 8.7 points behind our fading push when supernovae go in, and level without them. In flat space it's within a point of ours on three of the four supernova sets. It would explain the size of the push, so it's the fallback if dark energy turns out to hold steady.
 - **[The twist](slope/twist.py).** The share that light from each distance should carry, if our push does it.
-- **Codex's three commits.** Rerun on a separate copy: the 35.6% and 40.4%, all seven starts, both amplified patches, the runaway at 5, and the 94.9% and 81.9%. All come back the same. The 19.0 limit and the 64.4% were also worked out a second way and agree. The paragraphs about them in framework.md are in plainer words now, and one phrase in `check.py` moved with them.
+- **Codex's three commits.** Rerun on a separate copy: the 35.6% and 40.4%, all seven starts, both amplified patches, the runaway at 5, and the 94.9% and 81.9%. All come back the same. The long run behind the 54.9 units comes back at 54.90 against 54.92, so its last digits depend on the machine it runs on. The 19.0 limit and the 64.4% were also worked out a second way and agree. The paragraphs about them in framework.md are in plainer words now, and one phrase in `check.py` moved with them.
 
 **Soft spots**
 
