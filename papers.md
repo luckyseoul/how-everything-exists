@@ -1,6 +1,6 @@
 # Papers behind each link
 
-On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14,404 papers. About 200 abstracts were read, and the dozen papers that carry the most weight were opened in full text. The ones that shaped the chain are listed here by link, with what helps it and what cuts against it. Nine more searches that evening, on what empty space does, brought the count to 14,757.
+On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14,404 papers. About 200 abstracts were read, and the dozen papers that carry the most weight were opened in full text. The ones that shaped the chain are listed here by link, with what helps it and what cuts against it. Nine more searches that evening, on what empty space does, brought the count to 14,757. The papers added on December 31 came from links Nick sent that week, and from what those led to.
 
 ## 1. Nothing and everything
 
@@ -55,7 +55,9 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Nemtinova and co-authors, 2026](https://arxiv.org/abs/2612.16093): tightens the wave limit to 0.033.
 - [Hawking, 1985](https://inspirehep.net/literature/214363): a beginning with no edge is smooth while small, which gives time its direction.
 - [Zhang and co-authors, 2026](https://arxiv.org/abs/2608.20311): pictures of quantum jitter in a sheet of atoms at its lowest state, as strong at each size as theory says.
-- [Egan and Lineweaver, 2009](https://arxiv.org/abs/0909.3983): how much disorder the universe holds now, and the most it can hold.
+- [Egan and Lineweaver, 2009](https://arxiv.org/abs/0909.3983): how much disorder the universe holds now, nearly all of it in black holes, and the most it can hold.
+- [Creminelli and Zaldarriaga, 2004](https://arxiv.org/abs/astro-ph/0407059): one push alone leaves the ripples almost perfectly random. A clear lean would rule it out.
+- [Planck, 2019](https://arxiv.org/abs/1905.05697): no lean found, at about 370 times the size our slope should leave. [SPHEREx](https://arxiv.org/abs/1412.4872) aims to test it ten times more sharply.
 
 **Cuts against**
 
@@ -104,6 +106,25 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Zhang, 2026](https://arxiv.org/abs/2612.04947): a review that says a changing dark energy hasn’t been detected yet.
 - [Cai and Wang, 2026](https://arxiv.org/abs/2606.20434): space near us seems to be spreading faster than this picture allows.
 
+**Do neutrinos hold the push up?**
+
+- [Amendola, Baldi and Wetterich, 2007](https://arxiv.org/abs/0706.3064) and [Wetterich, 2007](https://arxiv.org/abs/0706.4427): neutrinos that gain weight stop the push, so its size comes from their weight.
+- [Our fits](fits/stopped.py): held that way, the push acts almost like a constant. It lands 2 to 9 points behind our fading push with supernovae in, and level without them.
+- [Shuai and Zhang, 2026](https://arxiv.org/abs/2605.19791): one push for the burst and dark energy, stopped by neutrinos. Their start is a bounce, not a bubble.
+- [Bundeliya and co-authors, 2026](https://arxiv.org/abs/2609.25090): three versions against newer galaxy distances. None comes out ahead every time.
+- [Da Fonseca, Barreiro and Nunes, 2023](https://arxiv.org/abs/2311.01803): if the neutrinos’ weight changes, the cap on it loosens.
+- Against: [Mota and co-authors, 2008](https://arxiv.org/abs/0802.1515): the neutrinos would clump. [Casas, Pettorino and Wetterich, 2016](https://arxiv.org/abs/1608.02358) find that light ones clump and scatter again, with little harm.
+- Against: [Planck, 2015](https://arxiv.org/abs/1502.01590): a push like this can hold at most about 0.4% of the energy early on, so its slope has to be steep.
+
+**Does the push twist light?**
+
+- For: [Brüggen and co-authors, 2026](https://arxiv.org/abs/2611.31411): the oldest light arrives turned by about 0.28 degrees, at 5 sigma once 16,649 radio galaxies are added. Nearly all of that weight comes from the oldest light.
+- Against: [Lonappan, Keating and Arnold, 2026](https://arxiv.org/abs/2612.13768): set both telescopes by the same yardstick and the twist drops below 3 sigma.
+- Not yet: [Jackson and co-authors, 2026](https://arxiv.org/abs/2612.11407): a radio sample about eight times larger sees no clear twist, and can’t rule one out.
+- The test: [Naokawa, 2025](https://arxiv.org/abs/2504.06709): almost any slowly moving push gives the same pattern with distance. It takes 100,000 to a million galaxies to see it.
+- Room for it: [Sisk Reynés and co-authors, 2021](https://arxiv.org/abs/2109.03261): X-rays allow a touch between light and such a field about 40 million times stronger than the twist needs.
+- The catch: a twist needs something that tells left from right, and our push doesn’t. [Kallosh and co-authors](https://arxiv.org/abs/2608.19781) pair the push with a second field that could. [Toomey and co-authors, 2025](https://arxiv.org/abs/2511.23463) find that a moving pair like that can also look like a past hump in dark energy. We hold the second field still, and haven’t tried letting it move.
+
 **Does empty space’s own jitter push?**
 
 - No: [Volovik, 2006](https://arxiv.org/abs/gr-qc/0604062): in a quantum liquid left alone the jitter adds nothing, and only disturbances count. It goes for a settled stuck state too, which is against our stuck sky.
@@ -136,10 +157,10 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 - [Jiang and co-authors, 2024](https://arxiv.org/abs/2407.18047): with some data the cap drops below 0.05, and it gets tighter if dark energy can only fade.
 - [Rodrigues and co-authors, 2025](https://arxiv.org/abs/2503.00126): for a push that starts out steady and then fades, the cap is 0.071.
-- [Saffin and Tranberg, 2011](https://arxiv.org/abs/1111.7136) simulated quantum fermions alongside classical weak and Higgs fields. In [our simpler 3D calculation](slope/dirac.md) the late particle energy still changes strongly with grid spacing.
-- [Arnold, Moore and Yaffe](https://arxiv.org/abs/hep-ph/0209353) include collisions, splitting and joining in a weakly coupled gas. [Kurkela and Mazeliauskas](https://arxiv.org/abs/1811.03068) study how different particles come into balance. Our [simplified calculation](slope/scatter.md) can reach a common temperature while missing the energy target. Counting only harder Higgs collisions leaves 81.9% in the gas in one test.
-- [Arnold, Moore and Yaffe](https://arxiv.org/abs/hep-ph/0010177) describe the collision operator for small disturbances. In our [hard weak scattering test](slope/angular.md) the current has several relaxation times. [On the grid](slope/dissipation.md) both the size and the short wavelength of the current undermine a small, slowly varying response.
-- [Bödeker, Moore and Rummukainen, 1999](https://arxiv.org/abs/hep-ph/9907545) used extra fields to follow a plasma’s response. Our [two-moment approximation](slope/fermions.md) fails to stop the runaway in [two large patches](slope/rare.md). The ordinary starts survive, but making particles has yet to establish a hot gas.
+- [Saffin and Tranberg, 2011](https://arxiv.org/abs/1111.7136): how to put quantum particles on a grid with the Higgs and weak fields. In [our simpler version](slope/dirac.md), how much energy they end up with still depends on how fine the grid is.
+- [Arnold, Moore and Yaffe, 2002](https://arxiv.org/abs/hep-ph/0209353) and [Kurkela and Mazeliauskas, 2018](https://arxiv.org/abs/1811.03068): how a gas of colliding particles settles down. [Ours](slope/scatter.md) can settle and still hold too little of the energy. Counting only the harder hits on the Higgs field leaves 81.9% in the gas.
+- [Arnold, Moore and Yaffe, 2000](https://arxiv.org/abs/hep-ph/0010177): how collisions drain a small flow of charge. [The flows on our grid](slope/dissipation.md) are too big and too choppy for that sum.
+- [Bödeker, Moore and Rummukainen, 1999](https://arxiv.org/abs/hep-ph/9907545): a way to let a hot gas push back on the fields. [Our short version of it](slope/fermions.md) doesn’t stop the runaway in [two unusually strong patches](slope/rare.md).
 - [Enqvist and co-authors, 2015](https://arxiv.org/abs/1506.06895): how to put the Higgs field and the weak force on a grid together. We use their setup. With the weak force in, our Higgs field tips over at a setting that had looked safe.
 - [Figueroa, Rajantie and Torrentí, 2017](https://arxiv.org/abs/1709.00398): the same tipping over, after a different kind of burst. There the weak force made little difference. On our slope it lowers the strongest setting that works from 5 to 4.5.
 - [Buttazzo and co-authors, 2013](https://arxiv.org/abs/1307.3536): the Higgs field is only fully stable if the top quark weighs less than 171.5 ± 0.4 GeV. That error is about how well our own limit is known.
@@ -159,9 +180,20 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [Boyle, Finn and Turok, 2018](https://arxiv.org/abs/1803.08928): one symmetry would make a heavy third partner stable, with no helper.
 - [Koutroulis and co-authors, 2023](https://arxiv.org/abs/2310.15906): gravity’s own quantum effects could make light partners right after the burst.
 - [LUX-ZEPLIN, 2024](https://arxiv.org/abs/2410.17036): the most sensitive search of its time for heavy particles bumping into xenon found none.
+- [LUX-ZEPLIN, 2026](https://arxiv.org/abs/2609.02823): a wider search in the same tank found one hit, at 2.6 sigma, that no known impostor explains well. If it repeats, our light third partner isn’t the dark matter.
+- [Newstead and Dent, 2026](https://arxiv.org/abs/2612.25030): the published curve for how well the tank sees hits that hard has a problem. Allowing for it, the hit was probably a little softer.
+- [Lee and Randall, 2026](https://arxiv.org/abs/2609.09136): the favorite heavy particle for that hit is all but ruled out, because the Sun would have collected it. They offer another.
 - [Carr and co-authors, 2026](https://arxiv.org/abs/2601.06024): small black holes could still be all or part of it.
 - [Magaraggia and Cappelluti, 2026](https://arxiv.org/abs/2602.21295) and [Haque, Iocco and Visinelli, 2026](https://arxiv.org/abs/2603.25795): a November 2025 signal may be a black hole lighter than the Sun.
 - [LIGO, Virgo and KAGRA, 2026](https://arxiv.org/abs/2605.05444): earlier data show no such black holes, which limits how much of the dark matter they can be.
+
+**Could it be six known quarks?** Checked and set aside.
+
+- [Jung and co-authors, 2026](https://arxiv.org/abs/2612.40369): a team in Japan reports the first clear sign of a particle made of six known quarks. It’s too heavy to last.
+- [Kolb and Turner, 2018](https://arxiv.org/abs/1809.06003): even a lighter, longer-lived version would have been almost all burned off in a hot start like ours.
+- [Gal, 2024](https://arxiv.org/abs/2404.12801): one a little heavier than two neutrons would last about a day.
+- The way around: [Moore and Profumo, 2025](https://arxiv.org/abs/2512.14838): something else would have to fall apart late and make them, so it needs a helper too.
+- The link to the xenon hit: [Lee, Takahashi and Tsai, 2026](https://arxiv.org/abs/2609.12045) and [Tan and Chen, 2026](https://arxiv.org/abs/2610.25925): two neutrons in the xenon could have turned into a light, unseen one.
 
 ## 7. Black holes
 
@@ -170,6 +202,20 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 - [The same teams, 2026](https://arxiv.org/abs/2607.19293): tests of Einstein’s theory on 168 events.
 - [Steinhauer, 2015](https://arxiv.org/abs/1510.00621) and [Muñoz de Nova and co-authors, 2018](https://arxiv.org/abs/1809.00913): a stand-in made of cold atoms leaks the way black holes should.
 - [Almheiri and co-authors, 2020](https://arxiv.org/abs/2006.06872) and [Raju, 2020](https://arxiv.org/abs/2012.05770): what falls in is still recorded outside.
+- [Bousso, 2002](https://arxiv.org/abs/hep-th/0203101): a review. A region can hold only so much disorder for its size, and a black hole reaches that limit. So inside it’s the opposite of the undivided state.
+- [Sicilia and co-authors, 2021](https://arxiv.org/abs/2110.15607): a count of the black holes that stars have left behind. They hold about 1% of ordinary matter at most, over a hundred times more than the giant ones.
+
+**One that came too early**
+
+- Against us: [Juodžbalis and co-authors, 2025](https://arxiv.org/abs/2508.21748): about 50 million Suns, 750 million years in, and at least twice as heavy as the stars around it.
+- Against us: [Maiolino and co-authors, 2025](https://arxiv.org/abs/2505.22567): the gas next to it is nearly untouched by stars, which most ways of growing one struggle with.
+- [Zou and co-authors, 2026](https://arxiv.org/abs/2611.37914): a sharper look agrees on the weight, within its error. [Iani and co-authors, 2026](https://arxiv.org/abs/2611.09397) find that some models of its light want one about 300 times lighter.
+- [De Luca and co-authors, 2025](https://arxiv.org/abs/2512.19666): one that heavy couldn’t have formed whole in the first moments without marking the oldest light. A lighter one could have grown.
+
+**Does gravity always hide it?**
+
+- Claimed: [OpenAI, 2026](https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf): gravity’s own waves can run away with no black hole around them, and leave endlessly many futures open. No outside expert has checked it that we could find.
+- Claimed: [OpenAI, 2026](https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf): the light can still reach the whole sky even when a black hole does form.
 
 **How it ends**
 
@@ -227,6 +273,8 @@ On December 23, 2026, 272 searches of INSPIRE, arXiv and Europe PMC turned up 14
 
 - [Müller, 2017](https://arxiv.org/abs/1712.01826): start from a witness alone, and a world with simple laws appears around it.
 - [Smolin, 2012](https://arxiv.org/abs/1205.3707): a state that has never existed has no law to follow, and enough repeats make one. It comes with a test.
+- [Aguirre and Tegmark, 2010](https://arxiv.org/abs/1008.1066): in endless space every outcome happens somewhere, so nothing has to choose. It covers space that curves open, like the inside of a bubble.
+- Against that: [Page, 2009](https://arxiv.org/abs/0903.4888): with copies around, the usual rule for the odds stops working and needs a replacement.
 - [Blum and Furlan, 2022](https://arxiv.org/abs/2206.14664): how John Wheeler came to think that the laws of physics aren’t permanent.
 - [Murphy, Molaro and Leite, 2022](https://arxiv.org/abs/2112.05819): electromagnetism had the same strength over 8 billion years ago, to a few parts in a million. That cuts against rules that are still settling.
 - [Google and co-authors, 2019](https://www.nature.com/articles/s41586-019-1666-5): new quantum states came out as the usual rules predict. Every try is [public](https://zenodo.org/records/4458289), so we checked the first rows ourselves. Nobody can tell from them when the very first try was.

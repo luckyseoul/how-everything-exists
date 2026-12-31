@@ -1,6 +1,6 @@
 # What's still missing
 
-Updated December 25, 2026. This is the list to work from.
+Updated December 31, 2026. This is the list to work from.
 
 - [What would make it worth publishing](#what-would-make-it-worth-publishing)
 - [Order of work](#order-of-work)
@@ -44,7 +44,7 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 1. **Follow the particles into a hot gas.** The [current calculation](slope/dissipation.md) breaks down before the gas calculation starts. Follow the direction, energy and local weak charge of the particles while the fields move. Check the local charge constraint, count energy once, and refine the short waves. Then test how often large patches run away and redo the top quark limit with the full running of the forces.
 2. **A third partner with no helper.** Work out what it would have to weigh for the jolt alone to make all the dark matter. There are two leads under link 4, and if either works, the chain needs one guess less.
 3. **Try the one-dimension version.** A hidden dimension about a micron wide might take the place of both unseen parts ([a 2026 review](https://arxiv.org/abs/2610.04909)). Fit [its fading push](https://arxiv.org/abs/2507.03090) to our data with the curve left free, and see if it does as well as ours. It would need a new start, because its energy ceiling is about a million times below our burst. The full case for and against is in [log.md](log.md).
-4. **Better fits.** The full Planck maps have scored a few finished histories, and nothing has been fitted to them with the slope and the curve left free. Do that, and repeat it with the other supernova sets. The five old distance fits still use three numbers from the oldest light.
+4. **Better fits.** The full Planck maps have scored a few finished histories, and nothing has been fitted to them with the slope and the curve left free. Do that, and repeat it with the other supernova sets. The push held up by neutrinos, under gap 6, has only been fitted to distances. The five old distance fits still use three numbers from the oldest light.
 5. **Rescan every month.** Run `python3 scan/scan.py --since 2026-12-23 --add`, moving the date up to the last scan each time. Read what matters and update [papers.md](papers.md).
 
 ## Answers waiting for a test
@@ -82,9 +82,10 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 ### 4. What dark matter is
 
 - **Have:** a light third partner. [The simplest way to make it is ruled out](https://arxiv.org/abs/2210.05214), so it needs an extra helper particle.
+- **What it has to get past:** [one odd hit](https://arxiv.org/abs/2609.02823) in LZ's tank of xenon in June 2023, at 2.6 sigma. Our light third partner would hit tens of trillions of times too softly to do that, and neither of its stand-ins would show up there either. An ordinary hit that hard takes something at least about 70 times as heavy as a proton. If it's confirmed, this link is wrong. The rest of the chain would stand, because the jolt is hot enough to make a particle like that the ordinary way. We'd lose the claim that the lightest neutrino weighs almost nothing. It's still one event, and [a second look](https://arxiv.org/abs/2612.25030) found a problem in how the tank's reach was worked out.
 - **First lead:** make the third partner heavy instead. [Boyle, Finn and Turok](https://arxiv.org/abs/1803.08928) showed that one symmetry keeps it stable with no helper, and that the lightest neutrino then weighs nothing, which this chain already says. Their weight, 4.8 × 10⁸ GeV, comes from a mirror universe that we dropped, so it has to be worked out again for our jolt.
 - **A second lead:** keep it light, but let gravity's own quantum effects make it right after the burst. [Koutroulis and co-authors](https://arxiv.org/abs/2310.15906) find that this works over a wide range of weights, again with no helper.
-- **Would settle it:** an X-ray line would point to the light one. [A black hole lighter than the Sun](https://arxiv.org/abs/2603.25795) would point somewhere else entirely.
+- **Would settle it:** an X-ray line would point to the light one. A second hit like LZ's would rule it out. [A black hole lighter than the Sun](https://arxiv.org/abs/2603.25795) would point somewhere else entirely.
 - **Next:** job 2.
 
 ## No answer yet
@@ -95,6 +96,8 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 - **What it buys:** a way to ask about the first mover without an earlier time. No rule is proposed outside. That alone does not imply separation. It also fixes a contradiction. The framework said that not even a rule keeps the nothing empty, and then, in the list of gaps, that the undivided state already follows quantum rules.
 - **What it has to get past.** [Light from a gas cloud](https://arxiv.org/abs/2112.05819) that crossed it over 8 billion years ago constrains changes in electromagnetism. In [Google’s data](https://zenodo.org/records/4458289), the [first ten archived rows](first-tries/README.md) across 200 circuits scored 0.98 ± 0.12 relative to the later reference. Of 49,900 later blocks, 42.9% scored at or below that. The spread describes the later blocks. A test against random bits would need their own distribution.
 - **Missing:** why the same push gets the same odds the second time. Also why one outcome turns up and not another, which [records alone may not explain](https://arxiv.org/abs/0906.0315). [Müller](https://arxiv.org/abs/1712.01826) starts from a witness alone and finds a world with simple laws, but it takes one rule about how a witness should bet on what comes next. [Smolin](https://arxiv.org/abs/1205.3707) needs one too: do what was done before.
+- **A way around part of it:** the inside of a bubble is endless, so every way a hit can land happens in some copy of the same patch, and nothing has to choose. [Aguirre and Tegmark](https://arxiv.org/abs/1008.1066) worked it out, for space that curves open too. It adds no new part. It takes the quantum rules as given, so it doesn't say where they come from. [Page](https://arxiv.org/abs/0903.4888) shows that with copies around the usual rule for odds has to be replaced, and nobody agrees on what replaces it.
+- **The same hole in gravity, as a claim.** On December 30 OpenAI [posted a proof](https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf) that gravitational waves in empty space can collapse without making a black hole, and that falling observers then reach a point where Einstein's rules allow endlessly many futures. Every reading agrees at that point, and nothing picks one. Unlike the quantum hole, this one doesn't even come with odds. [OpenAI says](https://github.com/openai/math/blob/main/lean/docs/390.md) a computer has checked the main claims. We read the checked statements and they match the paper, but we didn't rerun the check, and we found no outside expert who has looked at it. It isn't our start, because space, time and the rules are already there. Quantum effects should step in before anything gets endlessly strong, and nobody has shown that nature sends such waves.
 - **Would settle it:** the same test on states that are known to be on their very first try. Google may have run some of these in practice first. It would also take a version of the idea that says how many tries it needs.
 - **Next:** watch for a run that logs every try from the start. Otherwise leave it until there is a new idea.
 
@@ -108,9 +111,14 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 - **What rides on it:** the ending. With the floor at zero, `fits/future.py` has space growing forever. Below zero, everything falls back together. The earliest optimum in the scan gives 37 billion years. On the deepest floor a rise of 4 in χ² allows about 25 billion. Both depend on the scan. This page said 50 at the soonest until Astra found the supernova set that broke it. [A 2025 model](https://arxiv.org/abs/2506.24011) with a different slope gets about 20 billion.
 - **Missing:** the size of what's left. Survivor bias [misses by about 500](https://arxiv.org/abs/2411.07301). A near-perfect cancellation [gets the size right](https://arxiv.org/abs/astro-ph/0209274) but [has trouble with the oldest light](https://arxiv.org/abs/2307.13743). In the one-push models it is [still put in by hand](https://arxiv.org/abs/2608.19781), as a number near 125 picked to match what we see.
 - **A lead:** let age set it. A push that had fallen steadily since the start, as one over time squared, would now be a little over ten times what we see, with nothing put in by hand ([Klinkhamer and Volovik](https://arxiv.org/abs/1102.3152)). [Maggiore's count](https://arxiv.org/abs/1004.1782) leaves a remainder that falls the same way. The catch is that ours has barely moved in the last 12 billion years. Something stopped the fall early, and nobody knows what.
+- **Tried on December 31: neutrinos as the brake.** This is one answer to what stopped the fall. [Amendola, Baldi and Wetterich](https://arxiv.org/abs/0706.3064) have the neutrinos gain weight as the push rolls down, until they hold it. [Wetterich](https://arxiv.org/abs/0706.4427) gets the weight from a heavy, unseen particle that grows lighter. `fits/stopped.py` puts it through our own distance fits.
+  - **The score.** With the curve left free it lands 2.3 to 8.7 points behind our fading push when supernovae go in, or 1.5 to 2.9 sigma. Without them the two are level. If space turns out flat, it's within a point of ours on three of the four supernova sets.
+  - **For it.** The size of the push comes from the neutrinos' weight and one number near 500, in place of one near 10¹²⁰. The neutrinos would have weighed about an eighth as much when the universe was half its size, so surveys should find them lighter than the lab does, and that's how the data lean. In flat space it beats a plain constant push by about 3 points.
+  - **Against it.** The push would stand almost still today (w = −0.998), and the data lean toward one that moves. The neutrinos would pull on each other hundreds of millions of times harder than gravity does, so [they'd clump](https://arxiv.org/abs/0802.1515), though [light ones may clump and scatter again](https://arxiv.org/abs/1608.02358) without much harm. The slope also has to be steep, or the push would hold more of the early energy than [the oldest light allows](https://arxiv.org/abs/1502.01590).
+  - **What it's good for.** If dark energy turns out to hold steady, the fading is out, and this is the version of the receipt that's left.
 - **An oddity to settle:** in [a cold-atom model](https://arxiv.org/abs/1103.4841) the stand-in for dark energy comes from the atoms knocked out of the shared state. Ours comes from the part that stayed.
 - **Would settle it:** a slope that reaches today's size on its own.
-- **Next:** once job 1 has a slope that works, give it a stretch that falls along with everything else, and see where it stops.
+- **Next:** once job 1 has a slope that works, give it a stretch that falls along with everything else, let the neutrinos stop it, and score that on the full Planck maps.
 
 ### 7. How chemistry became life
 
@@ -122,6 +130,7 @@ The link between today's fade and the burst's waves isn't ours. [Zhumabek, Denis
 ### 8. What is inside a black hole
 
 - **Have:** calculations that say [the record leaks back out](https://arxiv.org/abs/2006.06872), and [a cold-atom stand-in](https://arxiv.org/abs/1809.00913) that leaks the right way.
+- **It may not always be hidden, as a claim.** [The same December 30 papers](https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf) say gravity can run away where the whole sky can see it, and that this can stay true even when a black hole does form.
 - **Missing:** any view of the inside.
 - **Would settle it:** nothing known reaches in. Loud collisions can only test the edge.
 - **Next:** watch, with `scan.py --link 7`.
@@ -134,6 +143,8 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 
 - The heating only works if the top quark weighs about 171.3 GeV or less. The direct measurement is about 2 sigma past that.
 - On the Planck maps alone, our best history is 7 points behind flat space with a constant push.
+- [A black hole of 50 million Suns](https://arxiv.org/abs/2508.21748) was there about 750 million years in, with hardly any stars around it. Our chain builds stars first. It needs a second path, with gas falling straight in, and [that path struggles](https://arxiv.org/abs/2505.22567) when the gas is this clean.
+- One hit in a tank of xenon would end link 4 as it stands, if it's confirmed. It's under link 4.
 - The fade and the curve are 2 to 3 sigma hints. Physicists usually wait for 5.
 - The usual formula, with dark energy growing and then fading, comes out slightly ahead in four of our five fits.
 - [A sharper map](https://arxiv.org/abs/2608.31136) brought both hints down to about 2 sigma.
@@ -157,4 +168,7 @@ Our fit has space spreading at 67.6 km/s per megaparsec. Measurements close to h
 | Now on | The LHC | Better Higgs and top masses narrow the stability test. The current model gives no sharp top mass cutoff. |
 | Now on | LIGO, Virgo and KAGRA | Whether any black hole is lighter than the Sun |
 | Now on | [X-ray and laser labs](https://arxiv.org/abs/2611.04531) | Whether strong fields make empty space act on light, as they should around a magnetar |
+| Now on | [Radio galaxies](https://arxiv.org/abs/2611.31411), in two large surveys | Whether light arrives slightly twisted. The oldest light shows a twist of about 0.28 degrees, unless [the telescopes were off](https://arxiv.org/abs/2612.13768). [A larger sample](https://arxiv.org/abs/2612.11407) sees no clear twist so far. If our push did it, `slope/twist.py` says light that left 5 billion years ago should carry 57% of the full twist, 8 billion 79% and 10 billion 93%. A twist that builds up like that would back a moving push. No twist breaks nothing |
+| Now on | LZ and the other xenon tanks | Whether the odd hit repeats. If LZ kept up its pace, it has about 2.7 times as much data that nobody has reported on |
+| Now on | [SPHEREx](https://arxiv.org/abs/1412.4872) | Whether the ripples lean one way. It aims for a test ten times sharper than Planck's. A clear lean would rule out one push working alone |
 | No date yet | [Sound in chilled atoms](https://arxiv.org/abs/2609.14155) | Whether clearing out some of the jitter speeds things up. In atoms the effect should be about 10²⁸ times bigger than with light |

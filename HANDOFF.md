@@ -2,6 +2,35 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 31, 2026: nine changes from a week of links
+
+**What it is.** Nick sent several links between December 28 and 31 and said go to nine changes. The reasons for each are at the end of [log.md](log.md). Claude made them.
+
+**What changed in the text**
+
+- **A mistake fixed.** The framework called a black hole the nearest thing to the undivided state. That holds for the outside only. Inside, it's the opposite.
+- **New guess, no new part.** In endless space every outcome happens somewhere, so nothing has to choose one. Page's objection is in with it.
+- **Against us.** A black hole of 50 million Suns that was there before most of its stars. One hit in LZ's tank, which would end the dark matter step if it repeats.
+- **New rows in the table of what would prove us wrong.** How random the ripples are, and hits in xenon.
+- **Two holes widened.** OpenAI claims a proof that gravity's own rules can leave the future open, and that a runaway isn't always hidden. It's marked as a claim everywhere.
+- **Noted elsewhere.** A twist in the oldest light, as a test. Dark matter from six quarks, checked and set aside.
+
+**What was tested**
+
+- **[Neutrinos holding the push up](fits/stopped.py).** The full equation, on all five data sets. With the curve left free it's 2.3 to 8.7 points behind our fading push when supernovae go in, and level without them. In flat space it's within a point of ours on three of the four supernova sets. It would explain the size of the push, so it's the fallback if dark energy turns out to hold steady.
+- **[The twist](slope/twist.py).** The share that light from each distance should carry, if our push does it.
+- **Codex's three commits.** Rerun on a separate copy: the 35.6% and 40.4%, all seven starts, both amplified patches, the runaway at 5, and the 94.9% and 81.9%. All come back the same. The 19.0 limit and the 64.4% were also worked out a second way and agree. The paragraphs about them in framework.md are in plainer words now, and one phrase in `check.py` moved with them.
+
+**Soft spots**
+
+- The neutrino version has only been fitted to distances. It holds some energy early on, which changes the oldest light in ways the short version of that data can't see.
+- Nobody outside OpenAI has checked the gravity proof, as far as we could find on December 31. We read the statements that a computer checked. We didn't rerun it.
+- The estimate that LZ has 2.7 times more data waiting assumes it kept up its pace.
+
+**Documents.** The live document and Nick's Word copy match this version, Codex's three commits included. The usual differences remain: the author line, the picture captions and two pointers.
+
+**Next.** Job 1 in [gaps.md](gaps.md) is unchanged: follow the particles into a hot gas.
+
 ## December 25, 2026, weak current at ξ = 4.5
 
 **Open.** Nick asked Codex whether collisions can return the missing 64.4% for the 171.3 GeV candidate. [The calculation](slope/dissipation.md) finds a fast hard collision rate for a small current. The large current on the grid is outside the approximation. Keep the sky results conditional.

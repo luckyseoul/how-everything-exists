@@ -6,6 +6,7 @@ are checked the same way.
 Exits 1 on any failure. Needs numpy and scipy. Run the programs in fits/ and slope/ separately to regenerate their saved results.
 """
 import csv
+import datetime
 import json
 import math
 import os
@@ -782,7 +783,7 @@ def check_scattering():
           and hard['tight_early_fast']['thermal'] is None
           and all(near(r['end']['reservoir'][2],late48['current']*math.exp(-late48['available']*r['inputs']['drift']),.001)
                   for r in (hard[k] for k in ('late48','below','above','faint48','heavy_drift'))),
-          'at least 64% of the energy stored in weak currents')
+          'at least 64% of that back')
 
 
 check_scattering()
@@ -931,6 +932,61 @@ costs = [round(nu['push that only fades, '+k]['cost_of_lab_weight'],2) for k in 
 check('cost of 0.059 eV relative to nonnegative masses', f'{costs}, or {costs[0]**.5:.2f} and {costs[1]**.5:.2f} sigma', costs == [2.94,.67] and [round(c**.5,1) for c in costs] == [1.7,.8], 'it shrinks to about 1.7 and 0.8')
 union = next(q for q in fut['floors'] if q['set']=='Union3' and q['share']==-10)
 check('Union3 counterexample to former 50 Gyr lower bound', union['crunch'], union['crunch'] < 50 and abs(union['worse_by']) < 1)
+
+head('What if the neutrinos hold the push? (fits/stopped.json)')
+held = json.load(open(os.path.join(HERE, 'fits', 'stopped.json')))
+ours_ = {(q['sn'], q['model']): q['chi2'] for q in map(json.loads, open(os.path.join(HERE, 'fits', 'results.jsonl')))}
+theirs = {(q['sn'], q['push'], q['may_curve']): q['chi2'] for q in held['fits']}
+SETS5 = ['none', 'Pantheon+', 'Union3', 'DES-Dovekie', 'DESY5']
+check('constant push, against the earlier fits', 'ten fits', all(abs(theirs[s, 'constant', c]-ours_[s, 'constant '+k]) < .01 for s in SETS5 for c, k in ((False, 'flat'), (True, 'curved'))))
+behind = {s: [theirs[s, k, True]-ours_[s, 'fading curved'] for k in ('held', 'slope 30')] for s in SETS5}
+check('points behind our fading push, curve free', ', '.join(f'{s} {v[1]:+.1f}' for s, v in behind.items()),
+      all(2 < x < 9.5 for s, v in behind.items() if s != 'none' for x in v) and all(abs(x) < .3 for x in behind['none']),
+      'it scores 2 to 9 points behind our fading push, and without them the two are level')
+with_sn = [behind[s][1] for s in SETS5[1:]]
+check('the same in the list of gaps', f'{min(with_sn):.1f} to {max(with_sn):.1f}, or {min(with_sn)**.5:.2f} to {max(with_sn)**.5:.2f} sigma',
+      [round(min(with_sn), 1), round(max(with_sn), 1)] == [2.3, 8.7] and [int(10*v**.5)/10 for v in (min(with_sn), max(with_sn))] == [1.5, 2.9], '2.3 to 8.7 points behind', '1.5 to 2.9 sigma', page=GAPS)
+flat3 = [theirs[s, 'slope 30', False]-ours_[s, 'fading flat'] for s in SETS5[1:]]
+check('in flat space, against our fading push', ', '.join(f'{v:+.1f}' for v in flat3), sum(abs(v) < 1 for v in flat3) == 3, 'within a point of ours on three of the four supernova sets', page=GAPS)
+gain = [ours_[s, 'constant flat']-theirs[s, 'slope 30', False] for s in SETS5]
+check('in flat space, against a constant push', ', '.join(f'{v:.1f}' for v in gain), all(round(v) == 3 for v in gain), 'it beats a plain constant push by about 3 points', page=GAPS)
+h1 = held['one']
+check('how much faster the weight changes than the push', f"{h1['gamma']:.0f}", round(h1['gamma'], -2) == 500, 'about 500 times as fast as the push does')
+check('the neutrinos when space was half its size', f"{h1['weight_over_today']['1']:.3f} of today's weight", near(h1['weight_over_today']['1'], 1/8, .05), 'about an eighth as much when the universe was half its size')
+check('the push today, pressure over density', f"{h1['w_today']:.4f}", round(h1['w_today'], 3) == -.998, 'w = −0.998', page=GAPS)
+check('share of the energy early on, slope 30 and 10, against the 0.36% allowed', ', '.join(f"{100*h1[k]['share_of_matter_era']:.2f}%" for k in ('slope 30', 'slope 10')),
+      h1['slope 30']['share_of_matter_era'] < .0036 < h1['slope 10']['share_of_matter_era'])
+check('pull between neutrinos over gravity', f"{h1['slope 30']['pull_over_gravity']:.1e}", 1e8 < h1['slope 30']['pull_over_gravity'] < 1e9, 'hundreds of millions of times harder than gravity does', page=GAPS)
+
+head('A twist in the oldest light (slope/twist.json)')
+tw = saved_field('twist')
+part = {z: [100*tw[k]['share'][z] for k in ('4.5', '4.0')] for z in ('0.5', '1', '2')}
+check('share of the full twist', ', '.join(f'{v[0]:.1f}%' for v in part.values()), [[round(x) for x in v] for v in part.values()] == [[57, 57], [79, 79], [93, 93]],
+      'light that left 5 billion years ago should carry 57% of the full twist, 8 billion 79% and 10 billion 93%', page=GAPS)
+check('when that light left, billions of years ago', ', '.join(f"{tw['4.5']['billions_of_years_ago'][z]:.1f}" for z in part), [round(tw[k]['billions_of_years_ago'][z]) for k in ('4.5', '4.0') for z in part] == [5, 8, 10]*2)
+check('the field, against the full run', f"{tw['4.5']['moved']:.4f} and {tw['4.5']['moved_in_the_full_run']:.4f}", all(near(tw[k]['moved'], tw[k]['moved_in_the_full_run'], .001) and abs(tw[k]['w']-tw[k]['w_in_the_full_run']) < 1e-4 for k in ('4.5', '4.0')))
+check('room under the X-ray limit', f"{tw['4.5']['limit_over_need']:.1e}", round(tw['4.5']['limit_over_need'], -7) == 4e7)
+
+head('Ripples, xenon and an early black hole')
+lean = 5/12*(1-json.load(open(os.path.join(HERE, 'slope', 'weak.json')))['settled']['4.5']['run']['tilt'])
+check('lean in the ripples from one push, and how far off the test is', f'{lean:.4f}, {5.1/lean:.0f} times', round(5.1/lean, -1) == 370, 'about 370 times too coarse')
+xenon, fast = 131.293*.931494, (544+263)*1e3/c        # GeV, and the fastest a particle bound to our galaxy can meet Earth in June
+
+
+def hardest(m):                                       # the hardest hit on a xenon nucleus by a particle of m GeV, in keV
+    mu = m*xenon/(m+xenon)
+    return 2*(mu*fast)**2/xenon*1e6
+
+
+soft = 248/hardest(7e-6)
+check('a 7 keV partner hits this many times too softly', f'{soft:.0e}', 1e13 < soft < 1e14, 'tens of trillions of times too softly')
+least = math.sqrt((248-math.hypot(23, 23))*1e-6*xenon/2)/fast
+least = least*xenon/(xenon-least)/.938272
+check('lightest thing that can hit that hard, in protons', f'{least:.0f}', round(least, -1) == 70, 'at least about 70 times as heavy as a proton', page=GAPS)
+check('the early black hole, z = 7.04', f'{age(7.04)/1e6:.0f} million years', near(age(7.04), 7.5e8, .02), 'about 750 million years in')
+days = [datetime.date(*d).toordinal() for d in ((2023, 3, 27), (2024, 4, 1), (2026, 12, 31))]   # start and end of the published LZ run, and now
+more = (days[2]-days[1])/(days[1]-days[0])            # the published run kept 220 of its days, so the pace cancels
+check('LZ data since, at the same pace', f'{more:.1f} times', round(more, 1) == 2.7, 'about 2.7 times as much data', page=GAPS)
 
 head('Endings and odds')
 gone = 5120*math.pi*G**2*(1e11*Msun)**3/(hbar*c**4)/yr

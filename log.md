@@ -25,7 +25,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | The opposite of gravity would repel where gravity clumps | Nick | Dec 22 | Kept. Space already does this, and it is called dark energy |
 | Dark energy is the receipt, the part that never separated | Both | Dec 22 | Kept. In November the receipt was dark matter |
 | There is a limit to how heavy things get, and it means something | Nick | Dec 22 | Kept. Elements, then dead stars, then black holes |
-| Black holes return everything to the nothing | Nick | Dec 22 | Half kept. They gather, but they also leak |
+| Black holes return everything to the nothing | Nick | Dec 22 | Half kept. They gather, but they also leak. Narrowed Dec 31: only the outside looks like the nothing. Inside, a black hole has the most possible arrangements for its size, and the nothing has one |
 | Other universes go off like fireworks and may bump. Hundreds or thousands of them, over hundreds of billions of years | Nick | Dec 22 | Kept as a guess. A bump would leave a mark, and none has been seen |
 | Science needs something measurable and repeatable | Nick | Dec 22 | Kept, with one change: the measurement has to repeat, not the event |
 | Survivor bias, in layers: our universe, our solar system, our life | Nick | Dec 22 | Kept. It has one good call on record and one bad miss |
@@ -39,6 +39,7 @@ A dated record of what was proposed, by whom, and what happened to it. "Nick" is
 | The nothing has zero dimensions. A dimension is one way to be apart, so parting makes them | Nick suggested calling it the 0th dimension | Dec 25 | In, under "Outside". It also squares his first picture of the nothing, everything still and evenly spread, with everything in one spot: with no distance they're the same. Why there are four went under survivor bias |
 | We have the math to predict the end of this universe | Nick | Dec 25 | In, as "How it ends". He was right: our own fits run forward, and our count of hits runs forward with them. Each patch is over when its last record gets made. It hangs on the floor sitting at zero, and the data can't tell yet |
 | One slope, run from the bubble to today | On our list since Dec 23. Astra 6.3 picked the same job, and Nick passed its review on | Dec 25 | Works on paper, in `slope/`. The slope is Kallosh and co-authors' and the bump is Linde's. The catch is the heating: the push's own ripples would swamp the light unless the Higgs field feels the bending of space more than twice as strongly as the published recipe has it, and that takes a light top quark |
+| Every outcome happens somewhere in endless space, so nothing has to choose | Claude, from [a post on copies of us](https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse/) that Nick's links led to. Aguirre and Tegmark worked it out in 2010 | Dec 28 | In on Dec 31, as a guess. It adds no new part, because our bubble is already endless inside. Page's objection goes in with it |
 
 ## What was dropped, and why
 
@@ -61,6 +62,7 @@ Don't reopen these without new evidence.
 | Near-certain odds of a universe from nothing | A paper, misread by Claude | Dec 25 | The paper compares two states. It doesn't give odds, and its authors say it predicts nothing useful. Astra 6.3 caught it in a review that Nick ran. What stays is that nothing and any closed universe look like the same state from outside |
 | One last record that ends the whole universe | Claude | Dec 25 | From inside, space is endless, so there's no last one. It goes out patch by patch. Astra caught this too |
 | The largest ripples have to come out weaker | Claude, from the papers | Dec 25 | Only if the bump is wide. With a narrow one they change by less than 2% |
+| Dark matter made of six known quarks | Nick, from [the first sighting of such a particle](https://arxiv.org/abs/2612.40369) | Dec 29 | The one seen is 20% heavier than a proton and a neutron together and falls apart almost at once. [A hot start like ours](https://arxiv.org/abs/1809.06003) would have burned off nearly all of a lighter one, and [the way around that](https://arxiv.org/abs/2512.14838) needs a helper, so it saves no guess. What would reopen it: a sighting of the light version |
 
 ## Possible, but not in the framework
 
@@ -77,6 +79,9 @@ Nothing rules these out. None of them takes a guess away, so they stay here unti
 | A vibration at the right frequency set things off | Nick, from [the bubble that grows when you try to pop it](https://www.youtube.com/watch?v=UPRpsqS7XkU) | Dec 23 | Possible for our own universe, because an older sky already has time in it. Not for the whole, because a frequency needs seconds. On paper, [shaking in the right rhythm can push a stuck field over](https://arxiv.org/abs/1602.00483), and [fast shaking can hold one up](https://arxiv.org/abs/1712.02356). Shaking alone averages out to nothing, though. In the video, air goes in and out of the hole about equally, and the bubble grows because the liquid shuts the hole on the way out. So it takes a shake and a valve. Our chain already has both: jitter is the shake, and the witness is the valve, because a record can't be undone |
 | Other dimensions: weak and strong versions of our four, and new kinds | Nick | Dec 25 | If a dimension is one way to be apart, each has three dials: how far it goes, which way you can move in it, and what can use it. Two-way time fails the witness rule, because no record would stick. A big one open to everything [wrecks atoms](https://arxiv.org/abs/gr-qc/9702052), so extras have to be weak. Forces may be the ones we can't walk in: [Kaluza](https://arxiv.org/abs/1803.08616) got the equations for light out of gravity in 1921 by adding a dimension. [Seven extra](https://collaborate.princeton.edu/en/publications/search-for-a-realistic-kaluza-klein-theory/) cover all the forces but get the particles wrong |
 | One hidden dimension about a micron wide, in place of both unseen parts | Papers, chased from Nick's thought experiment | Dec 25 | The best lead so far for fewer guesses. [A 2026 review](https://arxiv.org/abs/2610.04909) has it supplying the fading push, the dark matter and the neutrino partners, [three of them](https://arxiv.org/abs/2512.09052). [Its size is tied to how weak dark energy is](https://arxiv.org/abs/2205.12293). Against it: its energy ceiling of 10⁹ to 10¹⁰ GeV is about a million times below our burst, it comes from the same family of rules that forbids the dark sky, nothing found so far on why matter won, and [neutrino experiments see no sign of it](https://arxiv.org/abs/2508.04274). Job 3 in [gaps.md](gaps.md#order-of-work) |
+| The neutrinos hold the push still | Papers from 2007 on, followed up by Claude from [a post on dark energy](https://bigthink.com/starts-with-a-bang/big-problem-dark-energy/) that Nick's links led to | Dec 28 | [Fitted Dec 31](fits/stopped.py). It lands 2 to 9 points behind our fading push with supernovae in, and level without them. It would say why the push is the size it is, and tie the two unseen parts together. It trades one guess for another, so it waits as the fallback if dark energy turns out to hold steady |
+| Our push twists the oldest light on its way here | Nick, by way of [a video](https://youtu.be/dEVUis_uG-Y) | Dec 29 | A test, not a new part. If the twist is real and builds up with distance the way [slope/twist.py](slope/twist.py) says, it backs a moving push. If there's no twist, nothing breaks. It would take a touch between the push and light that tells left from right, which our push doesn't have |
+| Gravity's own rules can leave the future open | Nick, from the first page of [OpenAI's paper](https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf) | Dec 31 | Noted under the hole about why the rules hold, as a claim. If it stands, the rules limit what can happen without choosing it, in plain gravity too. That fits his line that the rules are a response |
 
 ## Versions
 
@@ -91,6 +96,7 @@ Nothing rules these out. None of them takes a guess away, so they stay here unti
 | Dec 25 | Where the quantum part fits, how many dimensions the nothing has, and an ending worked out from our own fits. A Word copy for Nick |
 | Dec 25, evening | Astra 6.3's review: five claims that said too much cut back to what the evidence says, and the soonest crunch moved from 50 billion years to about 25 |
 | Dec 25, night | Claude’s first run from the bubble to today. The later audit below supersedes its six-target and top-mass conclusions. |
+| Dec 31 | Nine changes from a week of Nick's links, listed at the end of this page. Codex's three Dec 25 commits checked and carried into the live document and the Word copy |
 
 ## December 25, 2026 · Codex follow-up
 
@@ -128,3 +134,19 @@ Nick asked Codex to try particle scattering at ξ = 4.5. The [gas calculation](s
 ## December 25, 2026, can the particles carry the current?
 
 Nick asked Codex to derive the weak current loss rate at ξ = 4.5 and see whether the missing 64.4% can return. [Hard collisions](slope/dissipation.md) can do it in a simplified gas. On the moving grid the fields feed the current while it dissipates. More importantly, the light particles [cannot carry the assigned charge and current](slope/current_limits.md) at the assumed density and distribution. That invalidates the use of this energy store to predict the heat yield. The 171.3 GeV candidate remains open.
+
+## December 31, 2026, nine changes from a week of links
+
+Between December 28 and 31 Nick sent an article on how many black holes there are, asked for more from the same column, and sent the LZ hit, a video on the twist in the oldest light, the six-quark paper and OpenAI's gravity paper. Claude checked each one against the chain and Nick said go to all nine changes.
+
+1. **The black hole line was wrong.** It called a black hole the nearest thing to the undivided state. That's true of the outside only.
+2. **Copies.** In as a guess, with the objection to it.
+3. **A black hole that came too early.** In as evidence against us. Nick had flagged the same one in September.
+4. **Neutrinos holding the push.** Tested, and it does worse than our fade once supernovae go in. Kept as the fallback.
+5. **Codex's three commits.** Rerun from scratch: the 36% and 40%, both amplified patches, the runaway at 5, the 94.9% and the 81.9% all come back the same. Claude worked out the 19.0 and the 64% separately and got the same numbers. The text about them is now in plainer words.
+6. **The LZ hit.** Papers list brought up to date, and a new row in the table of what would prove us wrong.
+7. **The twist.** Logged as a test.
+8. **Six quarks.** Checked and set aside.
+9. **Gravity's own open futures.** Noted as a claim.
+
+A tenth thing came along with the third. Our slope says how random the ripples should be, and the table had no row for it. It does now.

@@ -1,6 +1,6 @@
 # How everything exists: a speculative framework
 
-Nicholas Perry · Dec 25, 2026
+Nicholas Perry · Dec 31, 2026
 
 ## Summary
 
@@ -152,6 +152,10 @@ Others have argued for much the same rule, [from quantum liquids](https://arxiv.
 
 The liquids cut both ways. The floor has moved: when the Higgs field settled, it dropped by [about 10⁵⁵ times today’s push](https://arxiv.org/abs/1205.3365). In a liquid the push goes back to zero after a drop like that, which is what the rule needs. But a liquid also stops pushing once it settles into a stuck state, and the stuck sky around our bubble has to keep pushing. On that point they’re against us.
 
+**Speculative.** Something may be holding the receipt up. [In one idea from 2007](https://arxiv.org/abs/0706.4427), the neutrinos gain weight as the push rolls down, until they’re heavy enough to stop it. That would set the size of the push by the weight of the neutrinos, which nothing in our chain does. It could also tie our two new parts together.
+
+We [fitted it](fits/stopped.py) to the same data. A push held like that acts almost like a constant. With supernovae in, it scores 2 to 9 points behind our fading push, and without them the two are level. So the data lean the other way for now. It also takes one odd number: the neutrinos’ weight has to change about 500 times as fast as the push does.
+
 ## Gravity: the pull back together
 
 **Speculative.** Things got separated, and gravity is the reaction that pulls them back together.
@@ -216,23 +220,25 @@ It’s the split between outside and inside again, only small. Whatever gets hit
 
 Two holes are left. The quantum rules give only the odds, and [records alone may not explain](https://arxiv.org/abs/0906.0315) why one option turns up and not another. And Einstein’s gravity needs everything to be somewhere definite, which is the one thing quantum rules don’t promise. The guess here is that gravity comes out of the quantum side too. A test with two tiny crystals, in the table further down, could rule that out.
 
+**Speculative.** The bubble offers a way around the first hole, and it needs no new part. From inside, space is endless, and the ripples that seeded it differ from place to place. So any patch you pick has copies out there, and each way a hit can land happens in some of them. [No choice is needed](https://arxiv.org/abs/1008.1066), and the odds just say how common each outcome is. One catch is still open. [With copies around](https://arxiv.org/abs/0903.4888), nobody can tell which one they are, so the usual rule for the odds has to be replaced.
+
 ## First matter, first atoms
 
 **Speculative.** When the push let go, space changed pace suddenly. A jolt like that shakes particles out of empty space, and [cold atoms set up to mimic an expanding universe](https://arxiv.org/abs/2202.10399) do the same. [Worked through for the real one](https://arxiv.org/abs/2210.05214), the known Higgs field can fill it with light and heat, if it also feels the bending of space.
 
 On our slope that’s a balancing act. The Higgs field has to feel the bending strongly enough to make the heat. But [shaken too hard, it tips over for good](https://arxiv.org/abs/2402.06000), and the heavier the top quark, the sooner it tips.
 
-We ran it [on a 3D grid](slope/weak.md) with the weak force left in. With a top quark of 171.3 GeV, two settings passed the first test. At 4 and 4.5 the field stored enough energy and stayed in place for seven starting patterns, including the four that broke a stronger setting. At 5 even the original pattern ran away. At 171.35 GeV none of the settings we tried passed.
+We ran it [on a 3D grid](slope/weak.md) with the weak force left in, at several settings for how strongly the Higgs field feels the bending. With a top quark of 171.3 GeV, two settings passed the first test. At 4 and 4.5 the field stored enough energy and stayed in place for seven starting patterns, including the four that broke a stronger setting. At 5 even the original pattern ran away. At 171.35 GeV none of the settings we tried passed.
 
 That makes the top quark a real test. Measured directly, it weighs [172.5 ± 0.3](https://arxiv.org/abs/2402.08713) GeV, and by a less direct method [170.5 ± 0.8](https://arxiv.org/abs/1904.05237). Our limit is only [good to about 0.4](https://arxiv.org/abs/1307.3536), which puts the direct number about 2 sigma past it.
 
-[The next test](slope/fermions.md) made quarks and other particles. They pushed back too little to stop the runaway at 5. At 4 and 4.5 all seven starts held up in the early test, but [making one patch unusually strong](slope/rare.md) broke both. We don’t know how often that would happen.
+[The next test](slope/fermions.md) let the field make quarks and other particles. They pushed back too little to stop the runaway at 5. At 4 and 4.5 all seven starts held up in the early test, but [making one patch unusually strong](slope/rare.md) broke both. We don’t know how often that would happen.
 
-At the end of our main runs, [about 36% and 40%](slope/fermions.md) of the energy was in quarks and leptons, two kinds of particles called fermions. Their energies still didn’t follow the pattern we expect in a hot gas.
+At the end of our main runs, [about 36% and 40%](slope/fermions.md) of the energy had gone into quarks and leptons, the kinds of particles matter is made of. They hadn’t settled into the spread of energies a hot gas has.
 
-**Speculative.** At 4.5 we need about 93% of the energy to reach a hot gas if the rest stays as unseen radiation. We let [the particles collide](slope/scatter.md) and take energy from the fields. In one test the gas reached 94.9%. When we counted only higher energy collisions with the Higgs field, it reached 81.9%. When we followed the fields longer before starting collisions, the gas needed at least 64% of the energy stored in weak currents in the large box.
+**Speculative.** At 4.5 we need about 93% of the energy to end up in a hot gas, if the rest stays unseen. So we let [the particles collide](slope/scatter.md) and take energy from the fields. In one test the gas reached 94.9%. In a stricter one, which counted only the harder hits on the Higgs field, it reached 81.9%.
 
-[We checked that energy store](slope/dissipation.md). The simulated weak charge and current held 54.9 units of energy. The particles in that calculation could carry at most 19.0 with their assigned distribution of momenta. Collisions can drain a small current fast enough in a simpler test. We cannot tell how much heat the actual fields produce from a current that large.
+Starting the collisions later changes the sum. By then more of the energy sits in flows of weak charge, the weak force’s version of an electric current, and the gas needs at least 64% of that back. But [those flows come out too big](slope/dissipation.md). The run gives them 54.9 units of energy, and its own particles could carry at most 19.0. Collisions would drain smaller flows fast enough. With these, the calculation breaks down before it can say how much heat comes out.
 
 **Supported.** Colliders knock particles out of empty space too, and some may keep a birthmark. [Collisions at Brookhaven](https://arxiv.org/abs/2506.05499) made pairs of a heavy relative of the proton and its anti-version. When the two came out close together their spins matched, the way a pair in empty space should. Farther apart the match was gone, most likely because other quarks had struck them first. [The LHC looked too](https://arxiv.org/abs/2612.33371), at far higher energy, and didn’t find the match. [One model](https://arxiv.org/abs/2606.17240) fits both, if harder collisions pull out two pairs at a time.
 
@@ -269,6 +275,10 @@ Seen from now, this era is squeezed almost flat. It fills 0.0027% of history so 
 That head start matters, because the Webb telescope sees bright galaxies less than 300 million years in. Ordinary matter alone couldn’t have built them in time.
 
 The first stars lit up at about 100 to 200 million years, made of nothing but hydrogen, helium and a trace of lithium. No direct sighting has been confirmed.
+
+**Measured.** One black hole doesn’t fit that order. [It weighs about 50 million Suns](https://arxiv.org/abs/2508.21748), it was there about 750 million years in, and it outweighs all the stars around it by at least two to one. [The gas next to it](https://arxiv.org/abs/2505.22567) has hardly been touched by stars. [A November 2026 check](https://arxiv.org/abs/2611.37914) agrees on the weight, within its error.
+
+That counts against us, because our chain builds stars first and black holes after. Gas may have fallen straight into a black hole, but [that struggles too](https://arxiv.org/abs/2505.22567) when the gas is this clean. The first moments didn’t make it whole, either. [Something that heavy](https://arxiv.org/abs/2512.19666) would have left a mark on the oldest light, and our slope’s ripples are far too small to do it.
 
 **Measured.** Stars reverse the cooling. Gravity squeezes gas until it is hot enough to fuse again, and each new element becomes fuel for the next:
 
@@ -310,9 +320,9 @@ The climb stops here on purpose. From the first cell on, evolution does the buil
 2. Gravity can crush a dead star into something like one giant nucleus, until that gives out at a bit over two Suns.
 3. Past that is a black hole. By the standard theory, nothing outside says what fell in, beyond its mass, spin and charge. [The loudest collision on record](https://arxiv.org/abs/2509.08099) rang the way that predicts, to within tens of percent.
 
-**Speculative.** That makes a black hole the nearest thing today to the undivided state: everything in it, and nothing to tell apart. Whatever falls in looks frozen at the edge from outside, while its own time runs normally.
+**Speculative.** From outside, that looks like the undivided state, with nothing to tell apart. Inside it’s the opposite. The undivided state can be arranged in only one way. [A black hole can be arranged in more ways](https://arxiv.org/abs/hep-th/0203101) than anything else its size, and black holes already [hold most of the disorder](https://arxiv.org/abs/0909.3983) in the part of the universe we can see. Whatever falls in looks frozen at the edge from outside, while its own time runs normally.
 
-It’s only half the way back, though. Black holes gather, then should leak away as faint light, by the same kind of leak that lets a piece out of a uranium nucleus. [A stand-in made of cold atoms](https://arxiv.org/abs/1809.00913) leaks this way, but nobody has caught a real one at it.
+It’s only half the way back, though. Black holes have gathered [at most about 1% of ordinary matter](https://arxiv.org/abs/2110.15607) so far, and then they should leak away as faint light, by the same kind of leak that lets a piece out of a uranium nucleus. [A stand-in made of cold atoms](https://arxiv.org/abs/1809.00913) leaks this way, but nobody has caught a real one at it.
 
 [Recent calculations](https://arxiv.org/abs/2006.06872) say the leak carries the record out too, scrambled, so nothing is truly erased. Space keeps spreading that light until it’s even again, and the last black holes are gone in roughly 10¹⁰⁰ years.
 
@@ -390,10 +400,10 @@ Four links have a worked-out answer that is waiting for a test:
 
 Four holes have no answer yet:
 
-1. **Why the rules hold.** Rules can be a response to the parting, so none has to sit outside it. But something makes the same push get the same odds every time, and nobody knows what. Nothing says why one outcome turns up and not another, either. The nearest tries [start from a witness alone](https://arxiv.org/abs/1712.01826) or [let the past set the odds](https://arxiv.org/abs/1205.3707), and each still needs one rule to get going.
-2. **Why the receipt is so small.** Leaving field jitter out of the count would remove the worst of the mismatch, but nobody can say why what’s left is the size it is. Survivor bias misses by about 500. [One idea treats it as the remainder of a near-perfect cancellation](https://arxiv.org/abs/astro-ph/0209274) and gets the size about right, but it [has trouble with the oldest light](https://arxiv.org/abs/2307.13743).
+1. **Why the rules hold.** Rules can be a response to the parting, so none has to sit outside it. But something makes the same push get the same odds every time, and nobody knows what. Nothing says why one outcome turns up and not another, either, unless endless space lets them all happen. The nearest tries [start from a witness alone](https://arxiv.org/abs/1712.01826) or [let the past set the odds](https://arxiv.org/abs/1205.3707), and each still needs one rule to get going. Gravity may have the same hole. On December 30, 2026, [OpenAI posted a proof](https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf) that gravity’s own waves, in empty space, can lead to a spot past which Einstein’s rules allow endlessly many futures and don’t choose. That’s a claim, not a settled result. We found no outside expert who has checked it.
+2. **Why the receipt is so small.** Leaving field jitter out of the count would remove the worst of the mismatch, but nobody can say why what’s left is the size it is. Survivor bias misses by about 500. Neutrinos holding it up would set the size, but the data lean against that so far. [One idea treats it as the remainder of a near-perfect cancellation](https://arxiv.org/abs/astro-ph/0209274) and gets the size about right, but it [has trouble with the oldest light](https://arxiv.org/abs/2307.13743).
 3. **How chemistry became life.** Many of the joints have been shown in a lab, one at a time, but never the whole run.
-4. **What is inside a black hole.** Light goes in, but none comes back to say.
+4. **What is inside a black hole.** Light goes in, but none comes back to say. The same unchecked proof says gravity can also run away with no black hole around to hide it, and light from there does get out.
 
 One known misfit isn’t helped by any of this. Space near us seems to be spreading faster than the fit allows, and [that mismatch](https://arxiv.org/abs/2606.20434) has stood for a decade.
 
@@ -401,12 +411,14 @@ None of this puts the framework outside science. What has to repeat is the measu
 
 | What to measure | What would break the framework | Where it stands |
 | --- | --- | --- |
-| Dark energy now | It holds perfectly constant. Then every new bit of space brings its own, and it isn’t a leftover. | [Leans toward fading](https://arxiv.org/abs/2605.27221), at about 3 sigma |
+| Dark energy now | It holds perfectly constant. Then every new bit of space brings its own, and it isn’t a leftover. The one way out we know is neutrinos holding it still, and then they’d have weighed about an eighth as much when the universe was half its size. | [Leans toward fading](https://arxiv.org/abs/2605.27221), at about 3 sigma |
 | Dark energy in the past | It was clearly weaker than it is today. A leftover can only run down. | [A free-form reading of the data](https://arxiv.org/abs/2606.05853) shows a past hump at about 2 sigma, but a push that only fades fits about as well |
 | Shape of space | Space curves closed, like a ball. The inside of a bubble has to curve the other way. | Leans open at 2 to 3 sigma, and [at about 2 with the newest map](https://arxiv.org/abs/2608.31136) |
 | Gravitational waves from the burst | They’re clearly outside what the fade allows, once both are measured well. Anything below about 0.001 of the ripples’ power would strain the version where one dial sets both ends. | [Nothing found down to 0.033](https://arxiv.org/abs/2612.16093) |
+| How random the ripples are | They clearly lean one way. [One push alone](https://arxiv.org/abs/astro-ph/0407059) leaves them almost perfectly random. | [No lean found](https://arxiv.org/abs/1905.05697), but the test is still about 370 times too coarse to see the tiny one our slope should leave |
 | Weight of the three neutrinos | They total well above 0.06 electronvolts. The lightest should weigh almost nothing. | [Capped between 0.056 and 0.152](https://arxiv.org/abs/2607.24742). With a push that only fades, 0.059 is a squeeze unless space curves |
 | Weight of the top quark | It’s firmly above about 171.3 GeV. Then every setting we tried either makes too little heat or tips the Higgs field over, and something else has to make the light. | [172.5 ± 0.3](https://arxiv.org/abs/2402.08713) measured directly, [170.5 ± 0.8](https://arxiv.org/abs/1904.05237) by a less direct method. Our limit is good to about 0.4 |
+| Hits in big tanks of xenon | A hit like the odd one from June 2023 turns up again. Our light third partner would hit tens of trillions of times too softly, so that step would be wrong. | [One hit, at 2.6 sigma](https://arxiv.org/abs/2609.02823), that nothing ordinary explains well. [A second look](https://arxiv.org/abs/2612.25030) found a problem in how the tank’s reach was worked out |
 | The floor under dark energy | It sits clearly above or below zero. By our rule it can’t push or pull. | Open. Anything from far below zero to 75% of today’s push fits about as well, whichever supernovae go in |
 | Gravity between two tiny crystals | Gravity alone can’t entangle them. Then it isn’t a balance between quantum parts. | [Experiments are designed](https://arxiv.org/abs/2509.01586) but not done |
 
@@ -434,4 +446,4 @@ Standard results, used without opening a page:
 - The temperatures and times for quarks, nuclei and atoms, how stars build elements up to iron, and where elements and dead stars give out.
 - The one-in-a-billion matter surplus, how carbon and oxygen depend on the nuclear glue, and the size and mass of the simplest lab-grown cell.
 
-Calculated for this document: the five fits and the dark energy curve, the slope from the bubble to today with its tilt, waves and leftover radiation, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the ending, the first tries of 200 new quantum states, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, how far off the neutrinos’ weight is with and without the curve, how long a stuck sky lasts under the two proposed rules, the drop when the Higgs field settled, and the 10¹²⁰ to 10¹²⁴.
+Calculated for this document: the five fits and the dark energy curve, the push held up by neutrinos, the slope from the bubble to today with its tilt, waves and leftover radiation, the neutrinos’ total of 0.059 and the partner weight it points to, the count of quarks and electrons in each step, the 10,000 patches, the 1.4 × 10¹⁶ GeV cap, how far the push has weakened and when it took the lead again, the energy books, the ending, the first tries of 200 new quantum states, the light shortfall table, a magnetar’s effect on light, the strikes on an electron, the photons per proton, dark matter’s head start, the room for disorder at the start, how far off the neutrinos’ weight is with and without the curve, how long a stuck sky lasts under the two proposed rules, the drop when the Higgs field settled, how softly the third partner would hit xenon, how random the ripples should be, and the 10¹²⁰ to 10¹²⁴.

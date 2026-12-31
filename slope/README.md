@@ -27,6 +27,8 @@ We set the tail rate $\lambda=\sqrt{2/(3\alpha)}$ from a distance fit. We adjust
 8. **Scattering and heat.** We saved the [initial distributions](handoff_gas.md), calculated a [weak scattering rate](hard_rate.md) and a [Higgs conversion rate](evaporation.md), then [evolved six groups of particles](scatter.md). A thermal shape can appear before enough energy gets into the gas. The outcome changes with the time we switch models and with the scattering cuts. See [how to repeat it](scatter.md#reproduce).
 9. **Weak current.** We [calculated a collision rate](dissipation.md), put it into the field simulation and checked [what the particles could carry](current_limits.md). The current grows too large for our approximation. The radiation budget remains open.
 
+10. **A twist in light.** If our push is what turns the oldest light by about 0.28 degrees, [twist.py](twist.py) gives the share that light from nearer galaxies should carry: 57% from redshift 0.5, 79% from 1 and 93% from 2, at both settings. It needs a coupling to light that nothing in this model supplies, about 40 million times below [the X-ray limit](https://arxiv.org/abs/2109.03261).
+
 The table below compares two earlier runs on the original distance background.
 
 | Quantity | Reference at the radiation limit | One real Higgs component, ξ = 8 |

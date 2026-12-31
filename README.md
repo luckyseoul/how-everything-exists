@@ -55,9 +55,11 @@ python3 fits/profiles.py      # error bars, and how strong the burst's waves sho
 python3 fits/floor.py         # could part of the push be a floor, above or below zero? About ten minutes
 python3 fits/neutrinos.py     # how heavy the neutrinos can be if the push only fades; about ten minutes
 python3 fits/future.py        # runs the fits forward to the end; a few seconds
+python3 fits/stopped.py       # what if the neutrinos hold the push up? About five minutes
 python3 figures/draw.py       # redraws the chain and the chart
 
 python3 slope/slope.py        # bubble to today, including the radiation grid. Needs gcc
+python3 slope/twist.py        # how much our push should twist light from each distance; a second
 # See slope/README.md for the independent checks, 3D heating runs, distance tests and Planck fit.
 
 ./first-tries/run.sh          # 2.2 GB of public quantum computer runs, then about two minutes
