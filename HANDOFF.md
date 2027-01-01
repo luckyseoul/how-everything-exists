@@ -2,6 +2,16 @@
 
 Newest first. Add an entry when you stop, saying what changed, what you learned, and what comes next.
 
+## December 31, 2026, night: why a simulator needs its own space and time
+
+**What it is.** Nick asked whether the collapse in OpenAI's gravity paper could do computing where there's no spacetime, and whether we could get the answer out. He had Claude log what came of it.
+
+- **What changed.** Only [log.md](log.md): one addition to the row on simulators, and a new row for his question. The chain is the same, with no guess added or taken away.
+- **What we learned.** The first OpenAI paper really does build a computer out of waves, with ones and zeros, error fixing and a universal Turing machine (chapter Vh). Each stage uses it to work out the next one, then clears it. We searched all six papers for a way to give it an outside problem and found none. That was a word search and the passages around the hits, not a full read.
+- **Still a claim.** Nobody outside OpenAI has checked the proof, as far as we could find.
+- **Documents.** The live document and the Word copy don't carry the log, so neither needed a change.
+- **Next.** Job 1 in [gaps.md](gaps.md) is unchanged: follow the particles into a hot gas.
+
 ## December 31, 2026: nine changes from a week of links
 
 **What it is.** Nick sent several links between December 28 and 31 and said go to nine changes. The reasons for each are at the end of [log.md](log.md). Claude made them.
